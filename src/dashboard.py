@@ -180,7 +180,13 @@ if st.button("Ask AI"):
             st.write(response.content)
 
         except Exception as error:
-            st.error(f"AI Assistant Error: {error}")
+            if "Connection refused" in str(error):
+                st.info(
+                    "AI Assistant is available when running the application "
+                    "locally with Ollama."
+                )
+            else:
+                st.error(f"AI Assistant Error: {error}")
     else:
         st.warning("Please enter a question.")
 
