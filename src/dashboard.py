@@ -1,5 +1,6 @@
 
 import sqlite3
+import sys
 from pathlib import Path
 
 import pandas as pd
@@ -8,6 +9,8 @@ from langchain_ollama import ChatOllama
 from langchain_core.prompts import ChatPromptTemplate
 
 BASE_DIR = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(BASE_DIR))
+
 DB_FILE = BASE_DIR / "database" / "drone_security.db"
 
 st.set_page_config(
@@ -18,6 +21,22 @@ st.set_page_config(
 
 st.title("🚁 Drone Security Analyst")
 st.caption("AI-Powered Drone Surveillance and Security Monitoring")
+
+
+# Initialize database automatically if it does not exist
+def initialize_database():
+    from database.database import (
+        create_database,
+        save_yolo_detections,
+        save_security_events
+    )
+
+    DB_FILE.parent.mkdir(parents=True, exist_ok=True)
+
+    create_database()
+    save_yolo_detections()
+    save_security_events()
+
 
 # Connect to database
 def get_database_data():
@@ -40,10 +59,15 @@ def get_database_data():
 
 # Load data
 if not DB_FILE.exists():
-    st.error("Database not found. Please run database/database.py first.")
-    st.stop()
+    try:
+        with st.spinner("Initializing security database..."):
+            initialize_database()
+    except Exception as error:
+        st.error(f"Database initialization failed: {error}")
+        st.stop()
 
 detections, events = get_database_data()
+
 
 # Dashboard metrics
 st.subheader("Security Overview")
@@ -51,15 +75,23 @@ st.subheader("Security Overview")
 col1, col2, col3, col4 = st.columns(4)
 
 col1.metric("Total Detections", len(detections))
-col2.metric("Persons Detected", len(
-    detections[detections["object_name"] == "person"]
-))
-col3.metric("Vehicles Detected", len(
-    detections[detections["object_name"].isin(["car", "truck", "bus"])]
-))
+
+col2.metric(
+    "Persons Detected",
+    len(detections[detections["object_name"] == "person"])
+)
+
+col3.metric(
+    "Vehicles Detected",
+    len(detections[
+        detections["object_name"].isin(["car", "truck", "bus"])
+    ])
+)
+
 col4.metric("Security Events", len(events))
 
 st.divider()
+
 
 # Object detection chart
 st.subheader("Object Detection Analysis")
@@ -72,6 +104,7 @@ else:
 
 st.divider()
 
+
 # Detection records
 st.subheader("Detection Records")
 
@@ -79,6 +112,7 @@ if not detections.empty:
     st.dataframe(detections, width="stretch")
 
 st.divider()
+
 
 # Security events
 st.subheader("Security Alerts")
@@ -95,6 +129,7 @@ else:
         )
 
 st.divider()
+
 
 # AI Assistant
 st.subheader("🤖 AI Security Assistant")
@@ -151,4 +186,7 @@ if st.button("Ask AI"):
 
 st.divider()
 
-st.caption("Drone Security Analyst | Powered by Python, YOLO, SQLite, LangChain and Ollama")
+st.caption(
+    "Drone Security Analyst | Powered by Python, YOLO, SQLite, "
+    "LangChain and Ollama"
+)
