@@ -1,0 +1,8 @@
+
+opencv-python
+ultralytics
+langchain
+langchain-ollama
+streamlit
+pandas
+pytest

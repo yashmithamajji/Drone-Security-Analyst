@@ -1,0 +1,57 @@
+
+{
+  "property": "Demo Security Property",
+  "drone_id": "DRONE_001",
+  "frames": [
+    {
+      "frame_id": 1,
+      "timestamp": "2026-12-01 12:00:00",
+      "description": "A blue Ford F150 pickup truck is spotted near the garage.",
+      "objects": ["blue Ford F150"],
+      "location": "Garage",
+      "latitude": 17.3850,
+      "longitude": 78.4867,
+      "altitude": 20
+    },
+    {
+      "frame_id": 2,
+      "timestamp": "2026-12-01 12:05:00",
+      "description": "A blue Ford F150 pickup truck enters through the main gate.",
+      "objects": ["blue Ford F150"],
+      "location": "Main Gate",
+      "latitude": 17.3852,
+      "longitude": 78.4869,
+      "altitude": 22
+    },
+    {
+      "frame_id": 3,
+      "timestamp": "2026-12-01 18:30:00",
+      "description": "A white car is parked near the warehouse.",
+      "objects": ["white car"],
+      "location": "Warehouse",
+      "latitude": 17.3854,
+      "longitude": 78.4871,
+      "altitude": 25
+    },
+    {
+      "frame_id": 4,
+      "timestamp": "2026-12-02 00:01:00",
+      "description": "A person is observed remaining near the main gate.",
+      "objects": ["person"],
+      "location": "Main Gate",
+      "latitude": 17.3852,
+      "longitude": 78.4869,
+      "altitude": 18
+    },
+    {
+      "frame_id": 5,
+      "timestamp": "2026-12-02 00:05:00",
+      "description": "The person is still observed near the main gate.",
+      "objects": ["person"],
+      "location": "Main Gate",
+      "latitude": 17.3852,
+      "longitude": 78.4869,
+      "altitude": 18
+    }
+  ]
+}

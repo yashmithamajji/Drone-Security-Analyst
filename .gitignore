@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+*.db
+.pytest_cache/
+extracted_frames/
+detected_frames/
+*.pt
