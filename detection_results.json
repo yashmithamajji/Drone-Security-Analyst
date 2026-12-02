@@ -1,591 +1,885 @@
 [
     {
         "frame": "frame_1.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 0.0,
+        "video_timestamp": "0.000 seconds from video start"
     },
     {
         "frame": "frame_10.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 0.3,
+        "video_timestamp": "0.300 seconds from video start"
     },
     {
         "frame": "frame_100.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 3.303,
+        "video_timestamp": "3.303 seconds from video start"
     },
     {
         "frame": "frame_101.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 3.337,
+        "video_timestamp": "3.337 seconds from video start"
     },
     {
         "frame": "frame_102.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 3.37,
+        "video_timestamp": "3.370 seconds from video start"
     },
     {
         "frame": "frame_103.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 3.403,
+        "video_timestamp": "3.403 seconds from video start"
     },
     {
         "frame": "frame_104.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 3.437,
+        "video_timestamp": "3.437 seconds from video start"
     },
     {
         "frame": "frame_105.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 3.47,
+        "video_timestamp": "3.470 seconds from video start"
     },
     {
         "frame": "frame_106.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 3.504,
+        "video_timestamp": "3.504 seconds from video start"
     },
     {
         "frame": "frame_107.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 3.537,
+        "video_timestamp": "3.537 seconds from video start"
     },
     {
         "frame": "frame_108.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 3.57,
+        "video_timestamp": "3.570 seconds from video start"
     },
     {
         "frame": "frame_109.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 3.604,
+        "video_timestamp": "3.604 seconds from video start"
     },
     {
         "frame": "frame_11.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 0.334,
+        "video_timestamp": "0.334 seconds from video start"
     },
     {
         "frame": "frame_110.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 3.637,
+        "video_timestamp": "3.637 seconds from video start"
     },
     {
         "frame": "frame_111.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 3.67,
+        "video_timestamp": "3.670 seconds from video start"
     },
     {
         "frame": "frame_112.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 3.704,
+        "video_timestamp": "3.704 seconds from video start"
     },
     {
         "frame": "frame_113.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 3.737,
+        "video_timestamp": "3.737 seconds from video start"
     },
     {
         "frame": "frame_114.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 3.77,
+        "video_timestamp": "3.770 seconds from video start"
     },
     {
         "frame": "frame_115.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 3.804,
+        "video_timestamp": "3.804 seconds from video start"
     },
     {
         "frame": "frame_116.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 3.837,
+        "video_timestamp": "3.837 seconds from video start"
     },
     {
         "frame": "frame_117.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 3.871,
+        "video_timestamp": "3.871 seconds from video start"
     },
     {
         "frame": "frame_118.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 3.904,
+        "video_timestamp": "3.904 seconds from video start"
     },
     {
         "frame": "frame_119.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 3.937,
+        "video_timestamp": "3.937 seconds from video start"
     },
     {
         "frame": "frame_12.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 0.367,
+        "video_timestamp": "0.367 seconds from video start"
     },
     {
         "frame": "frame_120.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 3.971,
+        "video_timestamp": "3.971 seconds from video start"
     },
     {
         "frame": "frame_121.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 4.004,
+        "video_timestamp": "4.004 seconds from video start"
     },
     {
         "frame": "frame_122.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 4.037,
+        "video_timestamp": "4.037 seconds from video start"
     },
     {
         "frame": "frame_123.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 4.071,
+        "video_timestamp": "4.071 seconds from video start"
     },
     {
         "frame": "frame_124.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 4.104,
+        "video_timestamp": "4.104 seconds from video start"
     },
     {
         "frame": "frame_125.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 4.137,
+        "video_timestamp": "4.137 seconds from video start"
     },
     {
         "frame": "frame_126.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 4.171,
+        "video_timestamp": "4.171 seconds from video start"
     },
     {
         "frame": "frame_127.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 4.204,
+        "video_timestamp": "4.204 seconds from video start"
     },
     {
         "frame": "frame_128.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 4.238,
+        "video_timestamp": "4.238 seconds from video start"
     },
     {
         "frame": "frame_129.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 4.271,
+        "video_timestamp": "4.271 seconds from video start"
     },
     {
         "frame": "frame_13.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 0.4,
+        "video_timestamp": "0.400 seconds from video start"
     },
     {
         "frame": "frame_130.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 4.304,
+        "video_timestamp": "4.304 seconds from video start"
     },
     {
         "frame": "frame_131.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 4.338,
+        "video_timestamp": "4.338 seconds from video start"
     },
     {
         "frame": "frame_132.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 4.371,
+        "video_timestamp": "4.371 seconds from video start"
     },
     {
         "frame": "frame_133.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 4.404,
+        "video_timestamp": "4.404 seconds from video start"
     },
     {
         "frame": "frame_134.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 4.438,
+        "video_timestamp": "4.438 seconds from video start"
     },
     {
         "frame": "frame_135.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 4.471,
+        "video_timestamp": "4.471 seconds from video start"
     },
     {
         "frame": "frame_136.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 4.505,
+        "video_timestamp": "4.505 seconds from video start"
     },
     {
         "frame": "frame_137.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 4.538,
+        "video_timestamp": "4.538 seconds from video start"
     },
     {
         "frame": "frame_138.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 4.571,
+        "video_timestamp": "4.571 seconds from video start"
     },
     {
         "frame": "frame_139.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 4.605,
+        "video_timestamp": "4.605 seconds from video start"
     },
     {
         "frame": "frame_14.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 0.434,
+        "video_timestamp": "0.434 seconds from video start"
     },
     {
         "frame": "frame_140.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 4.638,
+        "video_timestamp": "4.638 seconds from video start"
     },
     {
         "frame": "frame_141.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 4.671,
+        "video_timestamp": "4.671 seconds from video start"
     },
     {
         "frame": "frame_142.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 4.705,
+        "video_timestamp": "4.705 seconds from video start"
     },
     {
         "frame": "frame_143.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 4.738,
+        "video_timestamp": "4.738 seconds from video start"
     },
     {
         "frame": "frame_144.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 4.771,
+        "video_timestamp": "4.771 seconds from video start"
     },
     {
         "frame": "frame_145.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 4.805,
+        "video_timestamp": "4.805 seconds from video start"
     },
     {
         "frame": "frame_146.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 4.838,
+        "video_timestamp": "4.838 seconds from video start"
     },
     {
         "frame": "frame_147.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 4.872,
+        "video_timestamp": "4.872 seconds from video start"
     },
     {
         "frame": "frame_148.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 4.905,
+        "video_timestamp": "4.905 seconds from video start"
     },
     {
         "frame": "frame_149.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 4.938,
+        "video_timestamp": "4.938 seconds from video start"
     },
     {
         "frame": "frame_15.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 0.467,
+        "video_timestamp": "0.467 seconds from video start"
     },
     {
         "frame": "frame_150.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 4.972,
+        "video_timestamp": "4.972 seconds from video start"
     },
     {
         "frame": "frame_151.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 5.005,
+        "video_timestamp": "5.005 seconds from video start"
     },
     {
         "frame": "frame_152.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 5.038,
+        "video_timestamp": "5.038 seconds from video start"
     },
     {
         "frame": "frame_153.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 5.072,
+        "video_timestamp": "5.072 seconds from video start"
     },
     {
         "frame": "frame_154.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 5.105,
+        "video_timestamp": "5.105 seconds from video start"
     },
     {
         "frame": "frame_155.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 5.138,
+        "video_timestamp": "5.138 seconds from video start"
     },
     {
         "frame": "frame_156.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 5.172,
+        "video_timestamp": "5.172 seconds from video start"
     },
     {
         "frame": "frame_157.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 5.205,
+        "video_timestamp": "5.205 seconds from video start"
     },
     {
         "frame": "frame_158.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 5.239,
+        "video_timestamp": "5.239 seconds from video start"
     },
     {
         "frame": "frame_159.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 5.272,
+        "video_timestamp": "5.272 seconds from video start"
     },
     {
         "frame": "frame_16.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 0.501,
+        "video_timestamp": "0.501 seconds from video start"
     },
     {
         "frame": "frame_160.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 5.305,
+        "video_timestamp": "5.305 seconds from video start"
     },
     {
         "frame": "frame_161.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 5.339,
+        "video_timestamp": "5.339 seconds from video start"
     },
     {
         "frame": "frame_162.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 5.372,
+        "video_timestamp": "5.372 seconds from video start"
     },
     {
         "frame": "frame_163.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 5.405,
+        "video_timestamp": "5.405 seconds from video start"
     },
     {
         "frame": "frame_164.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 5.439,
+        "video_timestamp": "5.439 seconds from video start"
     },
     {
         "frame": "frame_165.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 5.472,
+        "video_timestamp": "5.472 seconds from video start"
     },
     {
         "frame": "frame_166.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 5.506,
+        "video_timestamp": "5.506 seconds from video start"
     },
     {
         "frame": "frame_167.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 5.539,
+        "video_timestamp": "5.539 seconds from video start"
     },
     {
         "frame": "frame_168.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 5.572,
+        "video_timestamp": "5.572 seconds from video start"
     },
     {
         "frame": "frame_169.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 5.606,
+        "video_timestamp": "5.606 seconds from video start"
     },
     {
         "frame": "frame_17.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 0.534,
+        "video_timestamp": "0.534 seconds from video start"
     },
     {
         "frame": "frame_170.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 5.639,
+        "video_timestamp": "5.639 seconds from video start"
     },
     {
         "frame": "frame_171.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 5.672,
+        "video_timestamp": "5.672 seconds from video start"
     },
     {
         "frame": "frame_172.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 5.706,
+        "video_timestamp": "5.706 seconds from video start"
     },
     {
         "frame": "frame_173.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 5.739,
+        "video_timestamp": "5.739 seconds from video start"
     },
     {
         "frame": "frame_174.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 5.772,
+        "video_timestamp": "5.772 seconds from video start"
     },
     {
         "frame": "frame_175.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 5.806,
+        "video_timestamp": "5.806 seconds from video start"
     },
     {
         "frame": "frame_176.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 5.839,
+        "video_timestamp": "5.839 seconds from video start"
     },
     {
         "frame": "frame_177.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 5.873,
+        "video_timestamp": "5.873 seconds from video start"
     },
     {
         "frame": "frame_178.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 5.906,
+        "video_timestamp": "5.906 seconds from video start"
     },
     {
         "frame": "frame_179.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 5.939,
+        "video_timestamp": "5.939 seconds from video start"
     },
     {
         "frame": "frame_18.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 0.567,
+        "video_timestamp": "0.567 seconds from video start"
     },
     {
         "frame": "frame_180.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 5.973,
+        "video_timestamp": "5.973 seconds from video start"
     },
     {
         "frame": "frame_181.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 6.006,
+        "video_timestamp": "6.006 seconds from video start"
     },
     {
         "frame": "frame_182.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 6.039,
+        "video_timestamp": "6.039 seconds from video start"
     },
     {
         "frame": "frame_183.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 6.073,
+        "video_timestamp": "6.073 seconds from video start"
     },
     {
         "frame": "frame_184.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 6.106,
+        "video_timestamp": "6.106 seconds from video start"
     },
     {
         "frame": "frame_185.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 6.139,
+        "video_timestamp": "6.139 seconds from video start"
     },
     {
         "frame": "frame_186.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 6.173,
+        "video_timestamp": "6.173 seconds from video start"
     },
     {
         "frame": "frame_187.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 6.206,
+        "video_timestamp": "6.206 seconds from video start"
     },
     {
         "frame": "frame_188.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 6.24,
+        "video_timestamp": "6.240 seconds from video start"
     },
     {
         "frame": "frame_189.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 6.273,
+        "video_timestamp": "6.273 seconds from video start"
     },
     {
         "frame": "frame_19.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 0.601,
+        "video_timestamp": "0.601 seconds from video start"
     },
     {
         "frame": "frame_190.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 6.306,
+        "video_timestamp": "6.306 seconds from video start"
     },
     {
         "frame": "frame_191.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 6.34,
+        "video_timestamp": "6.340 seconds from video start"
     },
     {
         "frame": "frame_192.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 6.373,
+        "video_timestamp": "6.373 seconds from video start"
     },
     {
         "frame": "frame_193.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 6.406,
+        "video_timestamp": "6.406 seconds from video start"
     },
     {
         "frame": "frame_194.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 6.44,
+        "video_timestamp": "6.440 seconds from video start"
     },
     {
         "frame": "frame_195.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 6.473,
+        "video_timestamp": "6.473 seconds from video start"
     },
     {
         "frame": "frame_196.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 6.506,
+        "video_timestamp": "6.506 seconds from video start"
     },
     {
         "frame": "frame_197.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 6.54,
+        "video_timestamp": "6.540 seconds from video start"
     },
     {
         "frame": "frame_198.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 6.573,
+        "video_timestamp": "6.573 seconds from video start"
     },
     {
         "frame": "frame_199.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 6.607,
+        "video_timestamp": "6.607 seconds from video start"
     },
     {
         "frame": "frame_2.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 0.033,
+        "video_timestamp": "0.033 seconds from video start"
     },
     {
         "frame": "frame_20.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 0.634,
+        "video_timestamp": "0.634 seconds from video start"
     },
     {
         "frame": "frame_200.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 6.64,
+        "video_timestamp": "6.640 seconds from video start"
     },
     {
         "frame": "frame_201.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 6.673,
+        "video_timestamp": "6.673 seconds from video start"
     },
     {
         "frame": "frame_202.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 6.707,
+        "video_timestamp": "6.707 seconds from video start"
     },
     {
         "frame": "frame_203.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 6.74,
+        "video_timestamp": "6.740 seconds from video start"
     },
     {
         "frame": "frame_204.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 6.773,
+        "video_timestamp": "6.773 seconds from video start"
     },
     {
         "frame": "frame_205.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 6.807,
+        "video_timestamp": "6.807 seconds from video start"
     },
     {
         "frame": "frame_206.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 6.84,
+        "video_timestamp": "6.840 seconds from video start"
     },
     {
         "frame": "frame_207.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 6.874,
+        "video_timestamp": "6.874 seconds from video start"
     },
     {
         "frame": "frame_208.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 6.907,
+        "video_timestamp": "6.907 seconds from video start"
     },
     {
         "frame": "frame_209.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 6.94,
+        "video_timestamp": "6.940 seconds from video start"
     },
     {
         "frame": "frame_21.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 0.667,
+        "video_timestamp": "0.667 seconds from video start"
     },
     {
         "frame": "frame_210.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 6.974,
+        "video_timestamp": "6.974 seconds from video start"
     },
     {
         "frame": "frame_211.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 7.007,
+        "video_timestamp": "7.007 seconds from video start"
     },
     {
         "frame": "frame_212.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 7.04,
+        "video_timestamp": "7.040 seconds from video start"
     },
     {
         "frame": "frame_213.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 7.074,
+        "video_timestamp": "7.074 seconds from video start"
     },
     {
         "frame": "frame_214.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 7.107,
+        "video_timestamp": "7.107 seconds from video start"
     },
     {
         "frame": "frame_215.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 7.14,
+        "video_timestamp": "7.140 seconds from video start"
     },
     {
         "frame": "frame_216.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 7.174,
+        "video_timestamp": "7.174 seconds from video start"
     },
     {
         "frame": "frame_217.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 7.207,
+        "video_timestamp": "7.207 seconds from video start"
     },
     {
         "frame": "frame_218.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 7.241,
+        "video_timestamp": "7.241 seconds from video start"
     },
     {
         "frame": "frame_219.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 7.274,
+        "video_timestamp": "7.274 seconds from video start"
     },
     {
         "frame": "frame_22.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 0.701,
+        "video_timestamp": "0.701 seconds from video start"
     },
     {
         "frame": "frame_220.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 7.307,
+        "video_timestamp": "7.307 seconds from video start"
     },
     {
         "frame": "frame_221.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 7.341,
+        "video_timestamp": "7.341 seconds from video start"
     },
     {
         "frame": "frame_222.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 7.374,
+        "video_timestamp": "7.374 seconds from video start"
     },
     {
         "frame": "frame_223.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 7.407,
+        "video_timestamp": "7.407 seconds from video start"
     },
     {
         "frame": "frame_224.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 7.441,
+        "video_timestamp": "7.441 seconds from video start"
     },
     {
         "frame": "frame_225.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 7.474,
+        "video_timestamp": "7.474 seconds from video start"
     },
     {
         "frame": "frame_226.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 7.508,
+        "video_timestamp": "7.508 seconds from video start"
     },
     {
         "frame": "frame_227.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 7.541,
+        "video_timestamp": "7.541 seconds from video start"
     },
     {
         "frame": "frame_228.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 7.574,
+        "video_timestamp": "7.574 seconds from video start"
     },
     {
         "frame": "frame_229.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 7.608,
+        "video_timestamp": "7.608 seconds from video start"
     },
     {
         "frame": "frame_23.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 0.734,
+        "video_timestamp": "0.734 seconds from video start"
     },
     {
         "frame": "frame_230.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 7.641,
+        "video_timestamp": "7.641 seconds from video start"
     },
     {
         "frame": "frame_231.jpg",
@@ -594,7 +888,9 @@
                 "object": "car",
                 "confidence": 0.573
             }
-        ]
+        ],
+        "elapsed_seconds": 7.674,
+        "video_timestamp": "7.674 seconds from video start"
     },
     {
         "frame": "frame_232.jpg",
@@ -603,11 +899,15 @@
                 "object": "car",
                 "confidence": 0.549
             }
-        ]
+        ],
+        "elapsed_seconds": 7.708,
+        "video_timestamp": "7.708 seconds from video start"
     },
     {
         "frame": "frame_233.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 7.741,
+        "video_timestamp": "7.741 seconds from video start"
     },
     {
         "frame": "frame_234.jpg",
@@ -616,7 +916,9 @@
                 "object": "car",
                 "confidence": 0.502
             }
-        ]
+        ],
+        "elapsed_seconds": 7.774,
+        "video_timestamp": "7.774 seconds from video start"
     },
     {
         "frame": "frame_235.jpg",
@@ -625,15 +927,21 @@
                 "object": "car",
                 "confidence": 0.512
             }
-        ]
+        ],
+        "elapsed_seconds": 7.808,
+        "video_timestamp": "7.808 seconds from video start"
     },
     {
         "frame": "frame_236.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 7.841,
+        "video_timestamp": "7.841 seconds from video start"
     },
     {
         "frame": "frame_237.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 7.875,
+        "video_timestamp": "7.875 seconds from video start"
     },
     {
         "frame": "frame_238.jpg",
@@ -642,15 +950,21 @@
                 "object": "truck",
                 "confidence": 0.515
             }
-        ]
+        ],
+        "elapsed_seconds": 7.908,
+        "video_timestamp": "7.908 seconds from video start"
     },
     {
         "frame": "frame_239.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 7.941,
+        "video_timestamp": "7.941 seconds from video start"
     },
     {
         "frame": "frame_24.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 0.767,
+        "video_timestamp": "0.767 seconds from video start"
     },
     {
         "frame": "frame_240.jpg",
@@ -659,7 +973,9 @@
                 "object": "car",
                 "confidence": 0.543
             }
-        ]
+        ],
+        "elapsed_seconds": 7.975,
+        "video_timestamp": "7.975 seconds from video start"
     },
     {
         "frame": "frame_241.jpg",
@@ -668,11 +984,15 @@
                 "object": "car",
                 "confidence": 0.514
             }
-        ]
+        ],
+        "elapsed_seconds": 8.008,
+        "video_timestamp": "8.008 seconds from video start"
     },
     {
         "frame": "frame_242.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 8.041,
+        "video_timestamp": "8.041 seconds from video start"
     },
     {
         "frame": "frame_243.jpg",
@@ -681,7 +1001,9 @@
                 "object": "car",
                 "confidence": 0.509
             }
-        ]
+        ],
+        "elapsed_seconds": 8.075,
+        "video_timestamp": "8.075 seconds from video start"
     },
     {
         "frame": "frame_244.jpg",
@@ -690,7 +1012,9 @@
                 "object": "car",
                 "confidence": 0.527
             }
-        ]
+        ],
+        "elapsed_seconds": 8.108,
+        "video_timestamp": "8.108 seconds from video start"
     },
     {
         "frame": "frame_245.jpg",
@@ -699,7 +1023,9 @@
                 "object": "car",
                 "confidence": 0.529
             }
-        ]
+        ],
+        "elapsed_seconds": 8.141,
+        "video_timestamp": "8.141 seconds from video start"
     },
     {
         "frame": "frame_246.jpg",
@@ -708,7 +1034,9 @@
                 "object": "car",
                 "confidence": 0.537
             }
-        ]
+        ],
+        "elapsed_seconds": 8.175,
+        "video_timestamp": "8.175 seconds from video start"
     },
     {
         "frame": "frame_247.jpg",
@@ -717,7 +1045,9 @@
                 "object": "car",
                 "confidence": 0.543
             }
-        ]
+        ],
+        "elapsed_seconds": 8.208,
+        "video_timestamp": "8.208 seconds from video start"
     },
     {
         "frame": "frame_248.jpg",
@@ -726,15 +1056,21 @@
                 "object": "car",
                 "confidence": 0.532
             }
-        ]
+        ],
+        "elapsed_seconds": 8.242,
+        "video_timestamp": "8.242 seconds from video start"
     },
     {
         "frame": "frame_249.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 8.275,
+        "video_timestamp": "8.275 seconds from video start"
     },
     {
         "frame": "frame_25.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 0.801,
+        "video_timestamp": "0.801 seconds from video start"
     },
     {
         "frame": "frame_250.jpg",
@@ -743,11 +1079,15 @@
                 "object": "car",
                 "confidence": 0.501
             }
-        ]
+        ],
+        "elapsed_seconds": 8.308,
+        "video_timestamp": "8.308 seconds from video start"
     },
     {
         "frame": "frame_251.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 8.342,
+        "video_timestamp": "8.342 seconds from video start"
     },
     {
         "frame": "frame_252.jpg",
@@ -756,7 +1096,9 @@
                 "object": "truck",
                 "confidence": 0.556
             }
-        ]
+        ],
+        "elapsed_seconds": 8.375,
+        "video_timestamp": "8.375 seconds from video start"
     },
     {
         "frame": "frame_253.jpg",
@@ -765,11 +1107,15 @@
                 "object": "truck",
                 "confidence": 0.549
             }
-        ]
+        ],
+        "elapsed_seconds": 8.408,
+        "video_timestamp": "8.408 seconds from video start"
     },
     {
         "frame": "frame_254.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 8.442,
+        "video_timestamp": "8.442 seconds from video start"
     },
     {
         "frame": "frame_255.jpg",
@@ -778,7 +1124,9 @@
                 "object": "car",
                 "confidence": 0.568
             }
-        ]
+        ],
+        "elapsed_seconds": 8.475,
+        "video_timestamp": "8.475 seconds from video start"
     },
     {
         "frame": "frame_256.jpg",
@@ -787,11 +1135,15 @@
                 "object": "car",
                 "confidence": 0.585
             }
-        ]
+        ],
+        "elapsed_seconds": 8.508,
+        "video_timestamp": "8.508 seconds from video start"
     },
     {
         "frame": "frame_257.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 8.542,
+        "video_timestamp": "8.542 seconds from video start"
     },
     {
         "frame": "frame_258.jpg",
@@ -800,15 +1152,21 @@
                 "object": "car",
                 "confidence": 0.51
             }
-        ]
+        ],
+        "elapsed_seconds": 8.575,
+        "video_timestamp": "8.575 seconds from video start"
     },
     {
         "frame": "frame_259.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 8.609,
+        "video_timestamp": "8.609 seconds from video start"
     },
     {
         "frame": "frame_26.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 0.834,
+        "video_timestamp": "0.834 seconds from video start"
     },
     {
         "frame": "frame_260.jpg",
@@ -817,39 +1175,57 @@
                 "object": "car",
                 "confidence": 0.513
             }
-        ]
+        ],
+        "elapsed_seconds": 8.642,
+        "video_timestamp": "8.642 seconds from video start"
     },
     {
         "frame": "frame_261.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 8.675,
+        "video_timestamp": "8.675 seconds from video start"
     },
     {
         "frame": "frame_262.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 8.709,
+        "video_timestamp": "8.709 seconds from video start"
     },
     {
         "frame": "frame_263.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 8.742,
+        "video_timestamp": "8.742 seconds from video start"
     },
     {
         "frame": "frame_264.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 8.775,
+        "video_timestamp": "8.775 seconds from video start"
     },
     {
         "frame": "frame_265.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 8.809,
+        "video_timestamp": "8.809 seconds from video start"
     },
     {
         "frame": "frame_266.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 8.842,
+        "video_timestamp": "8.842 seconds from video start"
     },
     {
         "frame": "frame_267.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 8.876,
+        "video_timestamp": "8.876 seconds from video start"
     },
     {
         "frame": "frame_268.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 8.909,
+        "video_timestamp": "8.909 seconds from video start"
     },
     {
         "frame": "frame_269.jpg",
@@ -858,47 +1234,69 @@
                 "object": "truck",
                 "confidence": 0.561
             }
-        ]
+        ],
+        "elapsed_seconds": 8.942,
+        "video_timestamp": "8.942 seconds from video start"
     },
     {
         "frame": "frame_27.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 0.868,
+        "video_timestamp": "0.868 seconds from video start"
     },
     {
         "frame": "frame_270.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 8.976,
+        "video_timestamp": "8.976 seconds from video start"
     },
     {
         "frame": "frame_271.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 9.009,
+        "video_timestamp": "9.009 seconds from video start"
     },
     {
         "frame": "frame_272.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 9.042,
+        "video_timestamp": "9.042 seconds from video start"
     },
     {
         "frame": "frame_273.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 9.076,
+        "video_timestamp": "9.076 seconds from video start"
     },
     {
         "frame": "frame_274.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 9.109,
+        "video_timestamp": "9.109 seconds from video start"
     },
     {
         "frame": "frame_275.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 9.142,
+        "video_timestamp": "9.142 seconds from video start"
     },
     {
         "frame": "frame_276.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 9.176,
+        "video_timestamp": "9.176 seconds from video start"
     },
     {
         "frame": "frame_277.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 9.209,
+        "video_timestamp": "9.209 seconds from video start"
     },
     {
         "frame": "frame_278.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 9.243,
+        "video_timestamp": "9.243 seconds from video start"
     },
     {
         "frame": "frame_279.jpg",
@@ -907,23 +1305,33 @@
                 "object": "person",
                 "confidence": 0.563
             }
-        ]
+        ],
+        "elapsed_seconds": 9.276,
+        "video_timestamp": "9.276 seconds from video start"
     },
     {
         "frame": "frame_28.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 0.901,
+        "video_timestamp": "0.901 seconds from video start"
     },
     {
         "frame": "frame_280.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 9.309,
+        "video_timestamp": "9.309 seconds from video start"
     },
     {
         "frame": "frame_281.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 9.343,
+        "video_timestamp": "9.343 seconds from video start"
     },
     {
         "frame": "frame_282.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 9.376,
+        "video_timestamp": "9.376 seconds from video start"
     },
     {
         "frame": "frame_283.jpg",
@@ -932,7 +1340,9 @@
                 "object": "person",
                 "confidence": 0.541
             }
-        ]
+        ],
+        "elapsed_seconds": 9.409,
+        "video_timestamp": "9.409 seconds from video start"
     },
     {
         "frame": "frame_284.jpg",
@@ -941,7 +1351,9 @@
                 "object": "person",
                 "confidence": 0.561
             }
-        ]
+        ],
+        "elapsed_seconds": 9.443,
+        "video_timestamp": "9.443 seconds from video start"
     },
     {
         "frame": "frame_285.jpg",
@@ -950,7 +1362,9 @@
                 "object": "person",
                 "confidence": 0.577
             }
-        ]
+        ],
+        "elapsed_seconds": 9.476,
+        "video_timestamp": "9.476 seconds from video start"
     },
     {
         "frame": "frame_286.jpg",
@@ -959,7 +1373,9 @@
                 "object": "person",
                 "confidence": 0.507
             }
-        ]
+        ],
+        "elapsed_seconds": 9.51,
+        "video_timestamp": "9.510 seconds from video start"
     },
     {
         "frame": "frame_287.jpg",
@@ -968,7 +1384,9 @@
                 "object": "person",
                 "confidence": 0.509
             }
-        ]
+        ],
+        "elapsed_seconds": 9.543,
+        "video_timestamp": "9.543 seconds from video start"
     },
     {
         "frame": "frame_288.jpg",
@@ -977,43 +1395,63 @@
                 "object": "person",
                 "confidence": 0.535
             }
-        ]
+        ],
+        "elapsed_seconds": 9.576,
+        "video_timestamp": "9.576 seconds from video start"
     },
     {
         "frame": "frame_289.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 9.61,
+        "video_timestamp": "9.610 seconds from video start"
     },
     {
         "frame": "frame_29.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 0.934,
+        "video_timestamp": "0.934 seconds from video start"
     },
     {
         "frame": "frame_290.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 9.643,
+        "video_timestamp": "9.643 seconds from video start"
     },
     {
         "frame": "frame_291.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 9.676,
+        "video_timestamp": "9.676 seconds from video start"
     },
     {
         "frame": "frame_292.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 9.71,
+        "video_timestamp": "9.710 seconds from video start"
     },
     {
         "frame": "frame_293.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 9.743,
+        "video_timestamp": "9.743 seconds from video start"
     },
     {
         "frame": "frame_294.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 9.776,
+        "video_timestamp": "9.776 seconds from video start"
     },
     {
         "frame": "frame_295.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 9.81,
+        "video_timestamp": "9.810 seconds from video start"
     },
     {
         "frame": "frame_296.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 9.843,
+        "video_timestamp": "9.843 seconds from video start"
     },
     {
         "frame": "frame_297.jpg",
@@ -1022,43 +1460,63 @@
                 "object": "truck",
                 "confidence": 0.573
             }
-        ]
+        ],
+        "elapsed_seconds": 9.877,
+        "video_timestamp": "9.877 seconds from video start"
     },
     {
         "frame": "frame_298.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 9.91,
+        "video_timestamp": "9.910 seconds from video start"
     },
     {
         "frame": "frame_299.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 9.943,
+        "video_timestamp": "9.943 seconds from video start"
     },
     {
         "frame": "frame_3.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 0.067,
+        "video_timestamp": "0.067 seconds from video start"
     },
     {
         "frame": "frame_30.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 0.968,
+        "video_timestamp": "0.968 seconds from video start"
     },
     {
         "frame": "frame_300.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 9.977,
+        "video_timestamp": "9.977 seconds from video start"
     },
     {
         "frame": "frame_301.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 10.01,
+        "video_timestamp": "10.010 seconds from video start"
     },
     {
         "frame": "frame_302.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 10.043,
+        "video_timestamp": "10.043 seconds from video start"
     },
     {
         "frame": "frame_303.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 10.077,
+        "video_timestamp": "10.077 seconds from video start"
     },
     {
         "frame": "frame_304.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 10.11,
+        "video_timestamp": "10.110 seconds from video start"
     },
     {
         "frame": "frame_305.jpg",
@@ -1067,31 +1525,45 @@
                 "object": "truck",
                 "confidence": 0.5
             }
-        ]
+        ],
+        "elapsed_seconds": 10.143,
+        "video_timestamp": "10.143 seconds from video start"
     },
     {
         "frame": "frame_306.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 10.177,
+        "video_timestamp": "10.177 seconds from video start"
     },
     {
         "frame": "frame_307.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 10.21,
+        "video_timestamp": "10.210 seconds from video start"
     },
     {
         "frame": "frame_308.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 10.244,
+        "video_timestamp": "10.244 seconds from video start"
     },
     {
         "frame": "frame_309.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 10.277,
+        "video_timestamp": "10.277 seconds from video start"
     },
     {
         "frame": "frame_31.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 1.001,
+        "video_timestamp": "1.001 seconds from video start"
     },
     {
         "frame": "frame_310.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 10.31,
+        "video_timestamp": "10.310 seconds from video start"
     },
     {
         "frame": "frame_311.jpg",
@@ -1100,11 +1572,15 @@
                 "object": "truck",
                 "confidence": 0.501
             }
-        ]
+        ],
+        "elapsed_seconds": 10.344,
+        "video_timestamp": "10.344 seconds from video start"
     },
     {
         "frame": "frame_312.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 10.377,
+        "video_timestamp": "10.377 seconds from video start"
     },
     {
         "frame": "frame_313.jpg",
@@ -1113,7 +1589,9 @@
                 "object": "car",
                 "confidence": 0.583
             }
-        ]
+        ],
+        "elapsed_seconds": 10.41,
+        "video_timestamp": "10.410 seconds from video start"
     },
     {
         "frame": "frame_314.jpg",
@@ -1122,23 +1600,33 @@
                 "object": "car",
                 "confidence": 0.517
             }
-        ]
+        ],
+        "elapsed_seconds": 10.444,
+        "video_timestamp": "10.444 seconds from video start"
     },
     {
         "frame": "frame_315.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 10.477,
+        "video_timestamp": "10.477 seconds from video start"
     },
     {
         "frame": "frame_316.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 10.511,
+        "video_timestamp": "10.511 seconds from video start"
     },
     {
         "frame": "frame_317.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 10.544,
+        "video_timestamp": "10.544 seconds from video start"
     },
     {
         "frame": "frame_318.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 10.577,
+        "video_timestamp": "10.577 seconds from video start"
     },
     {
         "frame": "frame_319.jpg",
@@ -1147,11 +1635,15 @@
                 "object": "car",
                 "confidence": 0.562
             }
-        ]
+        ],
+        "elapsed_seconds": 10.611,
+        "video_timestamp": "10.611 seconds from video start"
     },
     {
         "frame": "frame_32.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 1.034,
+        "video_timestamp": "1.034 seconds from video start"
     },
     {
         "frame": "frame_320.jpg",
@@ -1160,7 +1652,9 @@
                 "object": "truck",
                 "confidence": 0.516
             }
-        ]
+        ],
+        "elapsed_seconds": 10.644,
+        "video_timestamp": "10.644 seconds from video start"
     },
     {
         "frame": "frame_321.jpg",
@@ -1169,7 +1663,9 @@
                 "object": "truck",
                 "confidence": 0.502
             }
-        ]
+        ],
+        "elapsed_seconds": 10.677,
+        "video_timestamp": "10.677 seconds from video start"
     },
     {
         "frame": "frame_322.jpg",
@@ -1182,7 +1678,9 @@
                 "object": "truck",
                 "confidence": 0.527
             }
-        ]
+        ],
+        "elapsed_seconds": 10.711,
+        "video_timestamp": "10.711 seconds from video start"
     },
     {
         "frame": "frame_323.jpg",
@@ -1191,7 +1689,9 @@
                 "object": "truck",
                 "confidence": 0.529
             }
-        ]
+        ],
+        "elapsed_seconds": 10.744,
+        "video_timestamp": "10.744 seconds from video start"
     },
     {
         "frame": "frame_324.jpg",
@@ -1200,11 +1700,15 @@
                 "object": "truck",
                 "confidence": 0.505
             }
-        ]
+        ],
+        "elapsed_seconds": 10.777,
+        "video_timestamp": "10.777 seconds from video start"
     },
     {
         "frame": "frame_325.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 10.811,
+        "video_timestamp": "10.811 seconds from video start"
     },
     {
         "frame": "frame_326.jpg",
@@ -1213,7 +1717,9 @@
                 "object": "truck",
                 "confidence": 0.503
             }
-        ]
+        ],
+        "elapsed_seconds": 10.844,
+        "video_timestamp": "10.844 seconds from video start"
     },
     {
         "frame": "frame_327.jpg",
@@ -1222,27 +1728,39 @@
                 "object": "truck",
                 "confidence": 0.55
             }
-        ]
+        ],
+        "elapsed_seconds": 10.878,
+        "video_timestamp": "10.878 seconds from video start"
     },
     {
         "frame": "frame_328.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 10.911,
+        "video_timestamp": "10.911 seconds from video start"
     },
     {
         "frame": "frame_329.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 10.944,
+        "video_timestamp": "10.944 seconds from video start"
     },
     {
         "frame": "frame_33.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 1.068,
+        "video_timestamp": "1.068 seconds from video start"
     },
     {
         "frame": "frame_330.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 10.978,
+        "video_timestamp": "10.978 seconds from video start"
     },
     {
         "frame": "frame_331.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 11.011,
+        "video_timestamp": "11.011 seconds from video start"
     },
     {
         "frame": "frame_332.jpg",
@@ -1255,7 +1773,9 @@
                 "object": "car",
                 "confidence": 0.53
             }
-        ]
+        ],
+        "elapsed_seconds": 11.044,
+        "video_timestamp": "11.044 seconds from video start"
     },
     {
         "frame": "frame_333.jpg",
@@ -1268,7 +1788,9 @@
                 "object": "truck",
                 "confidence": 0.538
             }
-        ]
+        ],
+        "elapsed_seconds": 11.078,
+        "video_timestamp": "11.078 seconds from video start"
     },
     {
         "frame": "frame_334.jpg",
@@ -1281,7 +1803,9 @@
                 "object": "truck",
                 "confidence": 0.537
             }
-        ]
+        ],
+        "elapsed_seconds": 11.111,
+        "video_timestamp": "11.111 seconds from video start"
     },
     {
         "frame": "frame_335.jpg",
@@ -1290,39 +1814,57 @@
                 "object": "truck",
                 "confidence": 0.562
             }
-        ]
+        ],
+        "elapsed_seconds": 11.144,
+        "video_timestamp": "11.144 seconds from video start"
     },
     {
         "frame": "frame_336.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 11.178,
+        "video_timestamp": "11.178 seconds from video start"
     },
     {
         "frame": "frame_337.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 11.211,
+        "video_timestamp": "11.211 seconds from video start"
     },
     {
         "frame": "frame_338.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 11.245,
+        "video_timestamp": "11.245 seconds from video start"
     },
     {
         "frame": "frame_339.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 11.278,
+        "video_timestamp": "11.278 seconds from video start"
     },
     {
         "frame": "frame_34.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 1.101,
+        "video_timestamp": "1.101 seconds from video start"
     },
     {
         "frame": "frame_340.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 11.311,
+        "video_timestamp": "11.311 seconds from video start"
     },
     {
         "frame": "frame_341.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 11.345,
+        "video_timestamp": "11.345 seconds from video start"
     },
     {
         "frame": "frame_342.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 11.378,
+        "video_timestamp": "11.378 seconds from video start"
     },
     {
         "frame": "frame_343.jpg",
@@ -1331,7 +1873,9 @@
                 "object": "car",
                 "confidence": 0.649
             }
-        ]
+        ],
+        "elapsed_seconds": 11.411,
+        "video_timestamp": "11.411 seconds from video start"
     },
     {
         "frame": "frame_344.jpg",
@@ -1344,7 +1888,9 @@
                 "object": "truck",
                 "confidence": 0.562
             }
-        ]
+        ],
+        "elapsed_seconds": 11.445,
+        "video_timestamp": "11.445 seconds from video start"
     },
     {
         "frame": "frame_345.jpg",
@@ -1353,7 +1899,9 @@
                 "object": "truck",
                 "confidence": 0.587
             }
-        ]
+        ],
+        "elapsed_seconds": 11.478,
+        "video_timestamp": "11.478 seconds from video start"
     },
     {
         "frame": "frame_346.jpg",
@@ -1362,7 +1910,9 @@
                 "object": "truck",
                 "confidence": 0.574
             }
-        ]
+        ],
+        "elapsed_seconds": 11.511,
+        "video_timestamp": "11.511 seconds from video start"
     },
     {
         "frame": "frame_347.jpg",
@@ -1371,7 +1921,9 @@
                 "object": "truck",
                 "confidence": 0.609
             }
-        ]
+        ],
+        "elapsed_seconds": 11.545,
+        "video_timestamp": "11.545 seconds from video start"
     },
     {
         "frame": "frame_348.jpg",
@@ -1384,7 +1936,9 @@
                 "object": "car",
                 "confidence": 0.547
             }
-        ]
+        ],
+        "elapsed_seconds": 11.578,
+        "video_timestamp": "11.578 seconds from video start"
     },
     {
         "frame": "frame_349.jpg",
@@ -1397,11 +1951,15 @@
                 "object": "car",
                 "confidence": 0.562
             }
-        ]
+        ],
+        "elapsed_seconds": 11.612,
+        "video_timestamp": "11.612 seconds from video start"
     },
     {
         "frame": "frame_35.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 1.134,
+        "video_timestamp": "1.134 seconds from video start"
     },
     {
         "frame": "frame_350.jpg",
@@ -1410,7 +1968,9 @@
                 "object": "car",
                 "confidence": 0.598
             }
-        ]
+        ],
+        "elapsed_seconds": 11.645,
+        "video_timestamp": "11.645 seconds from video start"
     },
     {
         "frame": "frame_351.jpg",
@@ -1419,7 +1979,9 @@
                 "object": "car",
                 "confidence": 0.633
             }
-        ]
+        ],
+        "elapsed_seconds": 11.678,
+        "video_timestamp": "11.678 seconds from video start"
     },
     {
         "frame": "frame_352.jpg",
@@ -1432,7 +1994,9 @@
                 "object": "truck",
                 "confidence": 0.502
             }
-        ]
+        ],
+        "elapsed_seconds": 11.712,
+        "video_timestamp": "11.712 seconds from video start"
     },
     {
         "frame": "frame_353.jpg",
@@ -1441,7 +2005,9 @@
                 "object": "car",
                 "confidence": 0.643
             }
-        ]
+        ],
+        "elapsed_seconds": 11.745,
+        "video_timestamp": "11.745 seconds from video start"
     },
     {
         "frame": "frame_354.jpg",
@@ -1450,7 +2016,9 @@
                 "object": "car",
                 "confidence": 0.685
             }
-        ]
+        ],
+        "elapsed_seconds": 11.778,
+        "video_timestamp": "11.778 seconds from video start"
     },
     {
         "frame": "frame_355.jpg",
@@ -1463,7 +2031,9 @@
                 "object": "truck",
                 "confidence": 0.512
             }
-        ]
+        ],
+        "elapsed_seconds": 11.812,
+        "video_timestamp": "11.812 seconds from video start"
     },
     {
         "frame": "frame_356.jpg",
@@ -1480,7 +2050,9 @@
                 "object": "truck",
                 "confidence": 0.552
             }
-        ]
+        ],
+        "elapsed_seconds": 11.845,
+        "video_timestamp": "11.845 seconds from video start"
     },
     {
         "frame": "frame_357.jpg",
@@ -1489,11 +2061,15 @@
                 "object": "truck",
                 "confidence": 0.529
             }
-        ]
+        ],
+        "elapsed_seconds": 11.879,
+        "video_timestamp": "11.879 seconds from video start"
     },
     {
         "frame": "frame_358.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 11.912,
+        "video_timestamp": "11.912 seconds from video start"
     },
     {
         "frame": "frame_359.jpg",
@@ -1502,19 +2078,27 @@
                 "object": "car",
                 "confidence": 0.543
             }
-        ]
+        ],
+        "elapsed_seconds": 11.945,
+        "video_timestamp": "11.945 seconds from video start"
     },
     {
         "frame": "frame_36.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 1.168,
+        "video_timestamp": "1.168 seconds from video start"
     },
     {
         "frame": "frame_360.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 11.979,
+        "video_timestamp": "11.979 seconds from video start"
     },
     {
         "frame": "frame_361.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 12.012,
+        "video_timestamp": "12.012 seconds from video start"
     },
     {
         "frame": "frame_362.jpg",
@@ -1523,7 +2107,9 @@
                 "object": "car",
                 "confidence": 0.542
             }
-        ]
+        ],
+        "elapsed_seconds": 12.045,
+        "video_timestamp": "12.045 seconds from video start"
     },
     {
         "frame": "frame_363.jpg",
@@ -1532,7 +2118,9 @@
                 "object": "car",
                 "confidence": 0.604
             }
-        ]
+        ],
+        "elapsed_seconds": 12.079,
+        "video_timestamp": "12.079 seconds from video start"
     },
     {
         "frame": "frame_364.jpg",
@@ -1545,7 +2133,9 @@
                 "object": "truck",
                 "confidence": 0.515
             }
-        ]
+        ],
+        "elapsed_seconds": 12.112,
+        "video_timestamp": "12.112 seconds from video start"
     },
     {
         "frame": "frame_365.jpg",
@@ -1554,7 +2144,9 @@
                 "object": "car",
                 "confidence": 0.576
             }
-        ]
+        ],
+        "elapsed_seconds": 12.145,
+        "video_timestamp": "12.145 seconds from video start"
     },
     {
         "frame": "frame_366.jpg",
@@ -1563,7 +2155,9 @@
                 "object": "car",
                 "confidence": 0.651
             }
-        ]
+        ],
+        "elapsed_seconds": 12.179,
+        "video_timestamp": "12.179 seconds from video start"
     },
     {
         "frame": "frame_367.jpg",
@@ -1572,7 +2166,9 @@
                 "object": "truck",
                 "confidence": 0.545
             }
-        ]
+        ],
+        "elapsed_seconds": 12.212,
+        "video_timestamp": "12.212 seconds from video start"
     },
     {
         "frame": "frame_368.jpg",
@@ -1581,7 +2177,9 @@
                 "object": "truck",
                 "confidence": 0.527
             }
-        ]
+        ],
+        "elapsed_seconds": 12.246,
+        "video_timestamp": "12.246 seconds from video start"
     },
     {
         "frame": "frame_369.jpg",
@@ -1590,11 +2188,15 @@
                 "object": "truck",
                 "confidence": 0.541
             }
-        ]
+        ],
+        "elapsed_seconds": 12.279,
+        "video_timestamp": "12.279 seconds from video start"
     },
     {
         "frame": "frame_37.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 1.201,
+        "video_timestamp": "1.201 seconds from video start"
     },
     {
         "frame": "frame_370.jpg",
@@ -1603,7 +2205,9 @@
                 "object": "truck",
                 "confidence": 0.565
             }
-        ]
+        ],
+        "elapsed_seconds": 12.312,
+        "video_timestamp": "12.312 seconds from video start"
     },
     {
         "frame": "frame_371.jpg",
@@ -1616,7 +2220,9 @@
                 "object": "truck",
                 "confidence": 0.514
             }
-        ]
+        ],
+        "elapsed_seconds": 12.346,
+        "video_timestamp": "12.346 seconds from video start"
     },
     {
         "frame": "frame_372.jpg",
@@ -1633,7 +2239,9 @@
                 "object": "truck",
                 "confidence": 0.506
             }
-        ]
+        ],
+        "elapsed_seconds": 12.379,
+        "video_timestamp": "12.379 seconds from video start"
     },
     {
         "frame": "frame_373.jpg",
@@ -1646,7 +2254,9 @@
                 "object": "car",
                 "confidence": 0.542
             }
-        ]
+        ],
+        "elapsed_seconds": 12.412,
+        "video_timestamp": "12.412 seconds from video start"
     },
     {
         "frame": "frame_374.jpg",
@@ -1659,7 +2269,9 @@
                 "object": "truck",
                 "confidence": 0.52
             }
-        ]
+        ],
+        "elapsed_seconds": 12.446,
+        "video_timestamp": "12.446 seconds from video start"
     },
     {
         "frame": "frame_375.jpg",
@@ -1668,7 +2280,9 @@
                 "object": "car",
                 "confidence": 0.614
             }
-        ]
+        ],
+        "elapsed_seconds": 12.479,
+        "video_timestamp": "12.479 seconds from video start"
     },
     {
         "frame": "frame_376.jpg",
@@ -1677,7 +2291,9 @@
                 "object": "car",
                 "confidence": 0.548
             }
-        ]
+        ],
+        "elapsed_seconds": 12.513,
+        "video_timestamp": "12.513 seconds from video start"
     },
     {
         "frame": "frame_377.jpg",
@@ -1686,7 +2302,9 @@
                 "object": "truck",
                 "confidence": 0.525
             }
-        ]
+        ],
+        "elapsed_seconds": 12.546,
+        "video_timestamp": "12.546 seconds from video start"
     },
     {
         "frame": "frame_378.jpg",
@@ -1699,7 +2317,9 @@
                 "object": "truck",
                 "confidence": 0.634
             }
-        ]
+        ],
+        "elapsed_seconds": 12.579,
+        "video_timestamp": "12.579 seconds from video start"
     },
     {
         "frame": "frame_379.jpg",
@@ -1708,11 +2328,15 @@
                 "object": "truck",
                 "confidence": 0.637
             }
-        ]
+        ],
+        "elapsed_seconds": 12.613,
+        "video_timestamp": "12.613 seconds from video start"
     },
     {
         "frame": "frame_38.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 1.235,
+        "video_timestamp": "1.235 seconds from video start"
     },
     {
         "frame": "frame_380.jpg",
@@ -1725,7 +2349,9 @@
                 "object": "truck",
                 "confidence": 0.524
             }
-        ]
+        ],
+        "elapsed_seconds": 12.646,
+        "video_timestamp": "12.646 seconds from video start"
     },
     {
         "frame": "frame_381.jpg",
@@ -1734,7 +2360,9 @@
                 "object": "truck",
                 "confidence": 0.633
             }
-        ]
+        ],
+        "elapsed_seconds": 12.679,
+        "video_timestamp": "12.679 seconds from video start"
     },
     {
         "frame": "frame_382.jpg",
@@ -1743,7 +2371,9 @@
                 "object": "truck",
                 "confidence": 0.556
             }
-        ]
+        ],
+        "elapsed_seconds": 12.713,
+        "video_timestamp": "12.713 seconds from video start"
     },
     {
         "frame": "frame_383.jpg",
@@ -1756,7 +2386,9 @@
                 "object": "truck",
                 "confidence": 0.525
             }
-        ]
+        ],
+        "elapsed_seconds": 12.746,
+        "video_timestamp": "12.746 seconds from video start"
     },
     {
         "frame": "frame_384.jpg",
@@ -1765,7 +2397,9 @@
                 "object": "truck",
                 "confidence": 0.519
             }
-        ]
+        ],
+        "elapsed_seconds": 12.779,
+        "video_timestamp": "12.779 seconds from video start"
     },
     {
         "frame": "frame_385.jpg",
@@ -1778,7 +2412,9 @@
                 "object": "truck",
                 "confidence": 0.503
             }
-        ]
+        ],
+        "elapsed_seconds": 12.813,
+        "video_timestamp": "12.813 seconds from video start"
     },
     {
         "frame": "frame_386.jpg",
@@ -1787,11 +2423,15 @@
                 "object": "truck",
                 "confidence": 0.609
             }
-        ]
+        ],
+        "elapsed_seconds": 12.846,
+        "video_timestamp": "12.846 seconds from video start"
     },
     {
         "frame": "frame_387.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 12.88,
+        "video_timestamp": "12.880 seconds from video start"
     },
     {
         "frame": "frame_388.jpg",
@@ -1800,7 +2440,9 @@
                 "object": "truck",
                 "confidence": 0.658
             }
-        ]
+        ],
+        "elapsed_seconds": 12.913,
+        "video_timestamp": "12.913 seconds from video start"
     },
     {
         "frame": "frame_389.jpg",
@@ -1809,11 +2451,15 @@
                 "object": "car",
                 "confidence": 0.611
             }
-        ]
+        ],
+        "elapsed_seconds": 12.946,
+        "video_timestamp": "12.946 seconds from video start"
     },
     {
         "frame": "frame_39.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 1.268,
+        "video_timestamp": "1.268 seconds from video start"
     },
     {
         "frame": "frame_390.jpg",
@@ -1822,15 +2468,21 @@
                 "object": "car",
                 "confidence": 0.615
             }
-        ]
+        ],
+        "elapsed_seconds": 12.98,
+        "video_timestamp": "12.980 seconds from video start"
     },
     {
         "frame": "frame_391.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 13.013,
+        "video_timestamp": "13.013 seconds from video start"
     },
     {
         "frame": "frame_392.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 13.046,
+        "video_timestamp": "13.046 seconds from video start"
     },
     {
         "frame": "frame_393.jpg",
@@ -1839,7 +2491,9 @@
                 "object": "car",
                 "confidence": 0.505
             }
-        ]
+        ],
+        "elapsed_seconds": 13.08,
+        "video_timestamp": "13.080 seconds from video start"
     },
     {
         "frame": "frame_394.jpg",
@@ -1848,11 +2502,15 @@
                 "object": "truck",
                 "confidence": 0.519
             }
-        ]
+        ],
+        "elapsed_seconds": 13.113,
+        "video_timestamp": "13.113 seconds from video start"
     },
     {
         "frame": "frame_395.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 13.146,
+        "video_timestamp": "13.146 seconds from video start"
     },
     {
         "frame": "frame_396.jpg",
@@ -1861,7 +2519,9 @@
                 "object": "car",
                 "confidence": 0.635
             }
-        ]
+        ],
+        "elapsed_seconds": 13.18,
+        "video_timestamp": "13.180 seconds from video start"
     },
     {
         "frame": "frame_397.jpg",
@@ -1874,7 +2534,9 @@
                 "object": "car",
                 "confidence": 0.559
             }
-        ]
+        ],
+        "elapsed_seconds": 13.213,
+        "video_timestamp": "13.213 seconds from video start"
     },
     {
         "frame": "frame_398.jpg",
@@ -1883,7 +2545,9 @@
                 "object": "bus",
                 "confidence": 0.503
             }
-        ]
+        ],
+        "elapsed_seconds": 13.247,
+        "video_timestamp": "13.247 seconds from video start"
     },
     {
         "frame": "frame_399.jpg",
@@ -1892,15 +2556,21 @@
                 "object": "truck",
                 "confidence": 0.673
             }
-        ]
+        ],
+        "elapsed_seconds": 13.28,
+        "video_timestamp": "13.280 seconds from video start"
     },
     {
         "frame": "frame_4.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 0.1,
+        "video_timestamp": "0.100 seconds from video start"
     },
     {
         "frame": "frame_40.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 1.301,
+        "video_timestamp": "1.301 seconds from video start"
     },
     {
         "frame": "frame_400.jpg",
@@ -1909,7 +2579,9 @@
                 "object": "truck",
                 "confidence": 0.624
             }
-        ]
+        ],
+        "elapsed_seconds": 13.313,
+        "video_timestamp": "13.313 seconds from video start"
     },
     {
         "frame": "frame_401.jpg",
@@ -1918,7 +2590,9 @@
                 "object": "truck",
                 "confidence": 0.539
             }
-        ]
+        ],
+        "elapsed_seconds": 13.347,
+        "video_timestamp": "13.347 seconds from video start"
     },
     {
         "frame": "frame_402.jpg",
@@ -1927,7 +2601,9 @@
                 "object": "truck",
                 "confidence": 0.611
             }
-        ]
+        ],
+        "elapsed_seconds": 13.38,
+        "video_timestamp": "13.380 seconds from video start"
     },
     {
         "frame": "frame_403.jpg",
@@ -1940,7 +2616,9 @@
                 "object": "car",
                 "confidence": 0.623
             }
-        ]
+        ],
+        "elapsed_seconds": 13.413,
+        "video_timestamp": "13.413 seconds from video start"
     },
     {
         "frame": "frame_404.jpg",
@@ -1953,7 +2631,9 @@
                 "object": "truck",
                 "confidence": 0.559
             }
-        ]
+        ],
+        "elapsed_seconds": 13.447,
+        "video_timestamp": "13.447 seconds from video start"
     },
     {
         "frame": "frame_405.jpg",
@@ -1962,7 +2642,9 @@
                 "object": "truck",
                 "confidence": 0.641
             }
-        ]
+        ],
+        "elapsed_seconds": 13.48,
+        "video_timestamp": "13.480 seconds from video start"
     },
     {
         "frame": "frame_406.jpg",
@@ -1971,11 +2653,15 @@
                 "object": "truck",
                 "confidence": 0.606
             }
-        ]
+        ],
+        "elapsed_seconds": 13.514,
+        "video_timestamp": "13.514 seconds from video start"
     },
     {
         "frame": "frame_407.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 13.547,
+        "video_timestamp": "13.547 seconds from video start"
     },
     {
         "frame": "frame_408.jpg",
@@ -1984,7 +2670,9 @@
                 "object": "truck",
                 "confidence": 0.568
             }
-        ]
+        ],
+        "elapsed_seconds": 13.58,
+        "video_timestamp": "13.580 seconds from video start"
     },
     {
         "frame": "frame_409.jpg",
@@ -1993,11 +2681,15 @@
                 "object": "car",
                 "confidence": 0.508
             }
-        ]
+        ],
+        "elapsed_seconds": 13.614,
+        "video_timestamp": "13.614 seconds from video start"
     },
     {
         "frame": "frame_41.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 1.335,
+        "video_timestamp": "1.335 seconds from video start"
     },
     {
         "frame": "frame_410.jpg",
@@ -2010,7 +2702,9 @@
                 "object": "car",
                 "confidence": 0.501
             }
-        ]
+        ],
+        "elapsed_seconds": 13.647,
+        "video_timestamp": "13.647 seconds from video start"
     },
     {
         "frame": "frame_411.jpg",
@@ -2019,7 +2713,9 @@
                 "object": "truck",
                 "confidence": 0.533
             }
-        ]
+        ],
+        "elapsed_seconds": 13.68,
+        "video_timestamp": "13.680 seconds from video start"
     },
     {
         "frame": "frame_412.jpg",
@@ -2028,7 +2724,9 @@
                 "object": "car",
                 "confidence": 0.54
             }
-        ]
+        ],
+        "elapsed_seconds": 13.714,
+        "video_timestamp": "13.714 seconds from video start"
     },
     {
         "frame": "frame_413.jpg",
@@ -2037,23 +2735,33 @@
                 "object": "car",
                 "confidence": 0.502
             }
-        ]
+        ],
+        "elapsed_seconds": 13.747,
+        "video_timestamp": "13.747 seconds from video start"
     },
     {
         "frame": "frame_414.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 13.78,
+        "video_timestamp": "13.780 seconds from video start"
     },
     {
         "frame": "frame_415.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 13.814,
+        "video_timestamp": "13.814 seconds from video start"
     },
     {
         "frame": "frame_416.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 13.847,
+        "video_timestamp": "13.847 seconds from video start"
     },
     {
         "frame": "frame_417.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 13.881,
+        "video_timestamp": "13.881 seconds from video start"
     },
     {
         "frame": "frame_418.jpg",
@@ -2062,7 +2770,9 @@
                 "object": "truck",
                 "confidence": 0.505
             }
-        ]
+        ],
+        "elapsed_seconds": 13.914,
+        "video_timestamp": "13.914 seconds from video start"
     },
     {
         "frame": "frame_419.jpg",
@@ -2075,11 +2785,15 @@
                 "object": "car",
                 "confidence": 0.504
             }
-        ]
+        ],
+        "elapsed_seconds": 13.947,
+        "video_timestamp": "13.947 seconds from video start"
     },
     {
         "frame": "frame_42.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 1.368,
+        "video_timestamp": "1.368 seconds from video start"
     },
     {
         "frame": "frame_420.jpg",
@@ -2088,7 +2802,9 @@
                 "object": "truck",
                 "confidence": 0.509
             }
-        ]
+        ],
+        "elapsed_seconds": 13.981,
+        "video_timestamp": "13.981 seconds from video start"
     },
     {
         "frame": "frame_421.jpg",
@@ -2101,7 +2817,9 @@
                 "object": "car",
                 "confidence": 0.551
             }
-        ]
+        ],
+        "elapsed_seconds": 14.014,
+        "video_timestamp": "14.014 seconds from video start"
     },
     {
         "frame": "frame_422.jpg",
@@ -2110,7 +2828,9 @@
                 "object": "truck",
                 "confidence": 0.594
             }
-        ]
+        ],
+        "elapsed_seconds": 14.047,
+        "video_timestamp": "14.047 seconds from video start"
     },
     {
         "frame": "frame_423.jpg",
@@ -2123,7 +2843,9 @@
                 "object": "car",
                 "confidence": 0.525
             }
-        ]
+        ],
+        "elapsed_seconds": 14.081,
+        "video_timestamp": "14.081 seconds from video start"
     },
     {
         "frame": "frame_424.jpg",
@@ -2132,7 +2854,9 @@
                 "object": "truck",
                 "confidence": 0.615
             }
-        ]
+        ],
+        "elapsed_seconds": 14.114,
+        "video_timestamp": "14.114 seconds from video start"
     },
     {
         "frame": "frame_425.jpg",
@@ -2145,7 +2869,9 @@
                 "object": "truck",
                 "confidence": 0.554
             }
-        ]
+        ],
+        "elapsed_seconds": 14.147,
+        "video_timestamp": "14.147 seconds from video start"
     },
     {
         "frame": "frame_426.jpg",
@@ -2158,7 +2884,9 @@
                 "object": "car",
                 "confidence": 0.558
             }
-        ]
+        ],
+        "elapsed_seconds": 14.181,
+        "video_timestamp": "14.181 seconds from video start"
     },
     {
         "frame": "frame_427.jpg",
@@ -2171,7 +2899,9 @@
                 "object": "car",
                 "confidence": 0.5
             }
-        ]
+        ],
+        "elapsed_seconds": 14.214,
+        "video_timestamp": "14.214 seconds from video start"
     },
     {
         "frame": "frame_428.jpg",
@@ -2180,7 +2910,9 @@
                 "object": "truck",
                 "confidence": 0.522
             }
-        ]
+        ],
+        "elapsed_seconds": 14.248,
+        "video_timestamp": "14.248 seconds from video start"
     },
     {
         "frame": "frame_429.jpg",
@@ -2189,11 +2921,15 @@
                 "object": "truck",
                 "confidence": 0.687
             }
-        ]
+        ],
+        "elapsed_seconds": 14.281,
+        "video_timestamp": "14.281 seconds from video start"
     },
     {
         "frame": "frame_43.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 1.401,
+        "video_timestamp": "1.401 seconds from video start"
     },
     {
         "frame": "frame_430.jpg",
@@ -2202,7 +2938,9 @@
                 "object": "truck",
                 "confidence": 0.704
             }
-        ]
+        ],
+        "elapsed_seconds": 14.314,
+        "video_timestamp": "14.314 seconds from video start"
     },
     {
         "frame": "frame_431.jpg",
@@ -2211,7 +2949,9 @@
                 "object": "truck",
                 "confidence": 0.736
             }
-        ]
+        ],
+        "elapsed_seconds": 14.348,
+        "video_timestamp": "14.348 seconds from video start"
     },
     {
         "frame": "frame_432.jpg",
@@ -2220,7 +2960,9 @@
                 "object": "truck",
                 "confidence": 0.723
             }
-        ]
+        ],
+        "elapsed_seconds": 14.381,
+        "video_timestamp": "14.381 seconds from video start"
     },
     {
         "frame": "frame_433.jpg",
@@ -2229,7 +2971,9 @@
                 "object": "truck",
                 "confidence": 0.628
             }
-        ]
+        ],
+        "elapsed_seconds": 14.414,
+        "video_timestamp": "14.414 seconds from video start"
     },
     {
         "frame": "frame_434.jpg",
@@ -2242,7 +2986,9 @@
                 "object": "truck",
                 "confidence": 0.556
             }
-        ]
+        ],
+        "elapsed_seconds": 14.448,
+        "video_timestamp": "14.448 seconds from video start"
     },
     {
         "frame": "frame_435.jpg",
@@ -2251,7 +2997,9 @@
                 "object": "truck",
                 "confidence": 0.675
             }
-        ]
+        ],
+        "elapsed_seconds": 14.481,
+        "video_timestamp": "14.481 seconds from video start"
     },
     {
         "frame": "frame_436.jpg",
@@ -2264,7 +3012,9 @@
                 "object": "truck",
                 "confidence": 0.576
             }
-        ]
+        ],
+        "elapsed_seconds": 14.514,
+        "video_timestamp": "14.514 seconds from video start"
     },
     {
         "frame": "frame_437.jpg",
@@ -2273,7 +3023,9 @@
                 "object": "truck",
                 "confidence": 0.761
             }
-        ]
+        ],
+        "elapsed_seconds": 14.548,
+        "video_timestamp": "14.548 seconds from video start"
     },
     {
         "frame": "frame_438.jpg",
@@ -2282,7 +3034,9 @@
                 "object": "truck",
                 "confidence": 0.707
             }
-        ]
+        ],
+        "elapsed_seconds": 14.581,
+        "video_timestamp": "14.581 seconds from video start"
     },
     {
         "frame": "frame_439.jpg",
@@ -2295,11 +3049,15 @@
                 "object": "truck",
                 "confidence": 0.623
             }
-        ]
+        ],
+        "elapsed_seconds": 14.615,
+        "video_timestamp": "14.615 seconds from video start"
     },
     {
         "frame": "frame_44.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 1.435,
+        "video_timestamp": "1.435 seconds from video start"
     },
     {
         "frame": "frame_440.jpg",
@@ -2312,7 +3070,9 @@
                 "object": "truck",
                 "confidence": 0.51
             }
-        ]
+        ],
+        "elapsed_seconds": 14.648,
+        "video_timestamp": "14.648 seconds from video start"
     },
     {
         "frame": "frame_441.jpg",
@@ -2321,7 +3081,9 @@
                 "object": "truck",
                 "confidence": 0.547
             }
-        ]
+        ],
+        "elapsed_seconds": 14.681,
+        "video_timestamp": "14.681 seconds from video start"
     },
     {
         "frame": "frame_442.jpg",
@@ -2330,7 +3092,9 @@
                 "object": "truck",
                 "confidence": 0.636
             }
-        ]
+        ],
+        "elapsed_seconds": 14.715,
+        "video_timestamp": "14.715 seconds from video start"
     },
     {
         "frame": "frame_443.jpg",
@@ -2339,7 +3103,9 @@
                 "object": "truck",
                 "confidence": 0.589
             }
-        ]
+        ],
+        "elapsed_seconds": 14.748,
+        "video_timestamp": "14.748 seconds from video start"
     },
     {
         "frame": "frame_444.jpg",
@@ -2352,7 +3118,9 @@
                 "object": "truck",
                 "confidence": 0.538
             }
-        ]
+        ],
+        "elapsed_seconds": 14.781,
+        "video_timestamp": "14.781 seconds from video start"
     },
     {
         "frame": "frame_445.jpg",
@@ -2361,7 +3129,9 @@
                 "object": "truck",
                 "confidence": 0.602
             }
-        ]
+        ],
+        "elapsed_seconds": 14.815,
+        "video_timestamp": "14.815 seconds from video start"
     },
     {
         "frame": "frame_446.jpg",
@@ -2370,7 +3140,9 @@
                 "object": "truck",
                 "confidence": 0.659
             }
-        ]
+        ],
+        "elapsed_seconds": 14.848,
+        "video_timestamp": "14.848 seconds from video start"
     },
     {
         "frame": "frame_447.jpg",
@@ -2379,7 +3151,9 @@
                 "object": "truck",
                 "confidence": 0.654
             }
-        ]
+        ],
+        "elapsed_seconds": 14.882,
+        "video_timestamp": "14.882 seconds from video start"
     },
     {
         "frame": "frame_448.jpg",
@@ -2396,7 +3170,9 @@
                 "object": "car",
                 "confidence": 0.502
             }
-        ]
+        ],
+        "elapsed_seconds": 14.915,
+        "video_timestamp": "14.915 seconds from video start"
     },
     {
         "frame": "frame_449.jpg",
@@ -2409,11 +3185,15 @@
                 "object": "truck",
                 "confidence": 0.562
             }
-        ]
+        ],
+        "elapsed_seconds": 14.948,
+        "video_timestamp": "14.948 seconds from video start"
     },
     {
         "frame": "frame_45.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 1.468,
+        "video_timestamp": "1.468 seconds from video start"
     },
     {
         "frame": "frame_450.jpg",
@@ -2426,7 +3206,9 @@
                 "object": "truck",
                 "confidence": 0.553
             }
-        ]
+        ],
+        "elapsed_seconds": 14.982,
+        "video_timestamp": "14.982 seconds from video start"
     },
     {
         "frame": "frame_451.jpg",
@@ -2443,7 +3225,9 @@
                 "object": "car",
                 "confidence": 0.5
             }
-        ]
+        ],
+        "elapsed_seconds": 15.015,
+        "video_timestamp": "15.015 seconds from video start"
     },
     {
         "frame": "frame_452.jpg",
@@ -2456,7 +3240,9 @@
                 "object": "car",
                 "confidence": 0.57
             }
-        ]
+        ],
+        "elapsed_seconds": 15.048,
+        "video_timestamp": "15.048 seconds from video start"
     },
     {
         "frame": "frame_453.jpg",
@@ -2465,7 +3251,9 @@
                 "object": "truck",
                 "confidence": 0.581
             }
-        ]
+        ],
+        "elapsed_seconds": 15.082,
+        "video_timestamp": "15.082 seconds from video start"
     },
     {
         "frame": "frame_454.jpg",
@@ -2478,7 +3266,9 @@
                 "object": "car",
                 "confidence": 0.507
             }
-        ]
+        ],
+        "elapsed_seconds": 15.115,
+        "video_timestamp": "15.115 seconds from video start"
     },
     {
         "frame": "frame_455.jpg",
@@ -2491,7 +3281,9 @@
                 "object": "car",
                 "confidence": 0.514
             }
-        ]
+        ],
+        "elapsed_seconds": 15.148,
+        "video_timestamp": "15.148 seconds from video start"
     },
     {
         "frame": "frame_456.jpg",
@@ -2504,7 +3296,9 @@
                 "object": "truck",
                 "confidence": 0.577
             }
-        ]
+        ],
+        "elapsed_seconds": 15.182,
+        "video_timestamp": "15.182 seconds from video start"
     },
     {
         "frame": "frame_457.jpg",
@@ -2517,7 +3311,9 @@
                 "object": "car",
                 "confidence": 0.521
             }
-        ]
+        ],
+        "elapsed_seconds": 15.215,
+        "video_timestamp": "15.215 seconds from video start"
     },
     {
         "frame": "frame_458.jpg",
@@ -2530,7 +3326,9 @@
                 "object": "truck",
                 "confidence": 0.612
             }
-        ]
+        ],
+        "elapsed_seconds": 15.249,
+        "video_timestamp": "15.249 seconds from video start"
     },
     {
         "frame": "frame_459.jpg",
@@ -2547,11 +3345,15 @@
                 "object": "car",
                 "confidence": 0.577
             }
-        ]
+        ],
+        "elapsed_seconds": 15.282,
+        "video_timestamp": "15.282 seconds from video start"
     },
     {
         "frame": "frame_46.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 1.502,
+        "video_timestamp": "1.502 seconds from video start"
     },
     {
         "frame": "frame_460.jpg",
@@ -2568,7 +3370,9 @@
                 "object": "car",
                 "confidence": 0.576
             }
-        ]
+        ],
+        "elapsed_seconds": 15.315,
+        "video_timestamp": "15.315 seconds from video start"
     },
     {
         "frame": "frame_461.jpg",
@@ -2581,7 +3385,9 @@
                 "object": "truck",
                 "confidence": 0.555
             }
-        ]
+        ],
+        "elapsed_seconds": 15.349,
+        "video_timestamp": "15.349 seconds from video start"
     },
     {
         "frame": "frame_462.jpg",
@@ -2598,7 +3404,9 @@
                 "object": "truck",
                 "confidence": 0.53
             }
-        ]
+        ],
+        "elapsed_seconds": 15.382,
+        "video_timestamp": "15.382 seconds from video start"
     },
     {
         "frame": "frame_463.jpg",
@@ -2611,7 +3419,9 @@
                 "object": "truck",
                 "confidence": 0.538
             }
-        ]
+        ],
+        "elapsed_seconds": 15.415,
+        "video_timestamp": "15.415 seconds from video start"
     },
     {
         "frame": "frame_464.jpg",
@@ -2632,7 +3442,9 @@
                 "object": "truck",
                 "confidence": 0.507
             }
-        ]
+        ],
+        "elapsed_seconds": 15.449,
+        "video_timestamp": "15.449 seconds from video start"
     },
     {
         "frame": "frame_465.jpg",
@@ -2645,7 +3457,9 @@
                 "object": "truck",
                 "confidence": 0.54
             }
-        ]
+        ],
+        "elapsed_seconds": 15.482,
+        "video_timestamp": "15.482 seconds from video start"
     },
     {
         "frame": "frame_466.jpg",
@@ -2662,7 +3476,9 @@
                 "object": "truck",
                 "confidence": 0.521
             }
-        ]
+        ],
+        "elapsed_seconds": 15.515,
+        "video_timestamp": "15.515 seconds from video start"
     },
     {
         "frame": "frame_467.jpg",
@@ -2679,7 +3495,9 @@
                 "object": "truck",
                 "confidence": 0.509
             }
-        ]
+        ],
+        "elapsed_seconds": 15.549,
+        "video_timestamp": "15.549 seconds from video start"
     },
     {
         "frame": "frame_468.jpg",
@@ -2696,7 +3514,9 @@
                 "object": "truck",
                 "confidence": 0.506
             }
-        ]
+        ],
+        "elapsed_seconds": 15.582,
+        "video_timestamp": "15.582 seconds from video start"
     },
     {
         "frame": "frame_469.jpg",
@@ -2713,11 +3533,15 @@
                 "object": "truck",
                 "confidence": 0.513
             }
-        ]
+        ],
+        "elapsed_seconds": 15.616,
+        "video_timestamp": "15.616 seconds from video start"
     },
     {
         "frame": "frame_47.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 1.535,
+        "video_timestamp": "1.535 seconds from video start"
     },
     {
         "frame": "frame_470.jpg",
@@ -2734,7 +3558,9 @@
                 "object": "truck",
                 "confidence": 0.528
             }
-        ]
+        ],
+        "elapsed_seconds": 15.649,
+        "video_timestamp": "15.649 seconds from video start"
     },
     {
         "frame": "frame_471.jpg",
@@ -2747,7 +3573,9 @@
                 "object": "truck",
                 "confidence": 0.539
             }
-        ]
+        ],
+        "elapsed_seconds": 15.682,
+        "video_timestamp": "15.682 seconds from video start"
     },
     {
         "frame": "frame_472.jpg",
@@ -2760,7 +3588,9 @@
                 "object": "car",
                 "confidence": 0.529
             }
-        ]
+        ],
+        "elapsed_seconds": 15.716,
+        "video_timestamp": "15.716 seconds from video start"
     },
     {
         "frame": "frame_473.jpg",
@@ -2769,7 +3599,9 @@
                 "object": "truck",
                 "confidence": 0.589
             }
-        ]
+        ],
+        "elapsed_seconds": 15.749,
+        "video_timestamp": "15.749 seconds from video start"
     },
     {
         "frame": "frame_474.jpg",
@@ -2782,7 +3614,9 @@
                 "object": "car",
                 "confidence": 0.5
             }
-        ]
+        ],
+        "elapsed_seconds": 15.782,
+        "video_timestamp": "15.782 seconds from video start"
     },
     {
         "frame": "frame_475.jpg",
@@ -2795,7 +3629,9 @@
                 "object": "car",
                 "confidence": 0.535
             }
-        ]
+        ],
+        "elapsed_seconds": 15.816,
+        "video_timestamp": "15.816 seconds from video start"
     },
     {
         "frame": "frame_476.jpg",
@@ -2808,7 +3644,9 @@
                 "object": "car",
                 "confidence": 0.571
             }
-        ]
+        ],
+        "elapsed_seconds": 15.849,
+        "video_timestamp": "15.849 seconds from video start"
     },
     {
         "frame": "frame_477.jpg",
@@ -2821,7 +3659,9 @@
                 "object": "car",
                 "confidence": 0.566
             }
-        ]
+        ],
+        "elapsed_seconds": 15.883,
+        "video_timestamp": "15.883 seconds from video start"
     },
     {
         "frame": "frame_478.jpg",
@@ -2834,7 +3674,9 @@
                 "object": "car",
                 "confidence": 0.539
             }
-        ]
+        ],
+        "elapsed_seconds": 15.916,
+        "video_timestamp": "15.916 seconds from video start"
     },
     {
         "frame": "frame_479.jpg",
@@ -2847,11 +3689,15 @@
                 "object": "car",
                 "confidence": 0.522
             }
-        ]
+        ],
+        "elapsed_seconds": 15.949,
+        "video_timestamp": "15.949 seconds from video start"
     },
     {
         "frame": "frame_48.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 1.568,
+        "video_timestamp": "1.568 seconds from video start"
     },
     {
         "frame": "frame_480.jpg",
@@ -2864,7 +3710,9 @@
                 "object": "car",
                 "confidence": 0.522
             }
-        ]
+        ],
+        "elapsed_seconds": 15.983,
+        "video_timestamp": "15.983 seconds from video start"
     },
     {
         "frame": "frame_481.jpg",
@@ -2877,7 +3725,9 @@
                 "object": "car",
                 "confidence": 0.552
             }
-        ]
+        ],
+        "elapsed_seconds": 16.016,
+        "video_timestamp": "16.016 seconds from video start"
     },
     {
         "frame": "frame_482.jpg",
@@ -2890,7 +3740,9 @@
                 "object": "car",
                 "confidence": 0.524
             }
-        ]
+        ],
+        "elapsed_seconds": 16.049,
+        "video_timestamp": "16.049 seconds from video start"
     },
     {
         "frame": "frame_483.jpg",
@@ -2903,7 +3755,9 @@
                 "object": "car",
                 "confidence": 0.538
             }
-        ]
+        ],
+        "elapsed_seconds": 16.083,
+        "video_timestamp": "16.083 seconds from video start"
     },
     {
         "frame": "frame_484.jpg",
@@ -2916,7 +3770,9 @@
                 "object": "car",
                 "confidence": 0.535
             }
-        ]
+        ],
+        "elapsed_seconds": 16.116,
+        "video_timestamp": "16.116 seconds from video start"
     },
     {
         "frame": "frame_485.jpg",
@@ -2929,7 +3785,9 @@
                 "object": "car",
                 "confidence": 0.559
             }
-        ]
+        ],
+        "elapsed_seconds": 16.149,
+        "video_timestamp": "16.149 seconds from video start"
     },
     {
         "frame": "frame_486.jpg",
@@ -2942,7 +3800,9 @@
                 "object": "car",
                 "confidence": 0.514
             }
-        ]
+        ],
+        "elapsed_seconds": 16.183,
+        "video_timestamp": "16.183 seconds from video start"
     },
     {
         "frame": "frame_487.jpg",
@@ -2955,7 +3815,9 @@
                 "object": "car",
                 "confidence": 0.506
             }
-        ]
+        ],
+        "elapsed_seconds": 16.216,
+        "video_timestamp": "16.216 seconds from video start"
     },
     {
         "frame": "frame_488.jpg",
@@ -2964,7 +3826,9 @@
                 "object": "truck",
                 "confidence": 0.67
             }
-        ]
+        ],
+        "elapsed_seconds": 16.25,
+        "video_timestamp": "16.250 seconds from video start"
     },
     {
         "frame": "frame_489.jpg",
@@ -2973,11 +3837,15 @@
                 "object": "truck",
                 "confidence": 0.593
             }
-        ]
+        ],
+        "elapsed_seconds": 16.283,
+        "video_timestamp": "16.283 seconds from video start"
     },
     {
         "frame": "frame_49.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 1.602,
+        "video_timestamp": "1.602 seconds from video start"
     },
     {
         "frame": "frame_490.jpg",
@@ -2986,7 +3854,9 @@
                 "object": "truck",
                 "confidence": 0.541
             }
-        ]
+        ],
+        "elapsed_seconds": 16.316,
+        "video_timestamp": "16.316 seconds from video start"
     },
     {
         "frame": "frame_491.jpg",
@@ -2999,7 +3869,9 @@
                 "object": "truck",
                 "confidence": 0.542
             }
-        ]
+        ],
+        "elapsed_seconds": 16.35,
+        "video_timestamp": "16.350 seconds from video start"
     },
     {
         "frame": "frame_492.jpg",
@@ -3008,7 +3880,9 @@
                 "object": "truck",
                 "confidence": 0.67
             }
-        ]
+        ],
+        "elapsed_seconds": 16.383,
+        "video_timestamp": "16.383 seconds from video start"
     },
     {
         "frame": "frame_493.jpg",
@@ -3017,7 +3891,9 @@
                 "object": "truck",
                 "confidence": 0.694
             }
-        ]
+        ],
+        "elapsed_seconds": 16.416,
+        "video_timestamp": "16.416 seconds from video start"
     },
     {
         "frame": "frame_494.jpg",
@@ -3030,7 +3906,9 @@
                 "object": "car",
                 "confidence": 0.502
             }
-        ]
+        ],
+        "elapsed_seconds": 16.45,
+        "video_timestamp": "16.450 seconds from video start"
     },
     {
         "frame": "frame_495.jpg",
@@ -3039,7 +3917,9 @@
                 "object": "truck",
                 "confidence": 0.677
             }
-        ]
+        ],
+        "elapsed_seconds": 16.483,
+        "video_timestamp": "16.483 seconds from video start"
     },
     {
         "frame": "frame_496.jpg",
@@ -3048,7 +3928,9 @@
                 "object": "truck",
                 "confidence": 0.689
             }
-        ]
+        ],
+        "elapsed_seconds": 16.517,
+        "video_timestamp": "16.517 seconds from video start"
     },
     {
         "frame": "frame_497.jpg",
@@ -3061,7 +3943,9 @@
                 "object": "car",
                 "confidence": 0.557
             }
-        ]
+        ],
+        "elapsed_seconds": 16.55,
+        "video_timestamp": "16.550 seconds from video start"
     },
     {
         "frame": "frame_498.jpg",
@@ -3074,7 +3958,9 @@
                 "object": "car",
                 "confidence": 0.505
             }
-        ]
+        ],
+        "elapsed_seconds": 16.583,
+        "video_timestamp": "16.583 seconds from video start"
     },
     {
         "frame": "frame_499.jpg",
@@ -3087,15 +3973,21 @@
                 "object": "car",
                 "confidence": 0.51
             }
-        ]
+        ],
+        "elapsed_seconds": 16.617,
+        "video_timestamp": "16.617 seconds from video start"
     },
     {
         "frame": "frame_5.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 0.133,
+        "video_timestamp": "0.133 seconds from video start"
     },
     {
         "frame": "frame_50.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 1.635,
+        "video_timestamp": "1.635 seconds from video start"
     },
     {
         "frame": "frame_500.jpg",
@@ -3104,7 +3996,9 @@
                 "object": "truck",
                 "confidence": 0.61
             }
-        ]
+        ],
+        "elapsed_seconds": 16.65,
+        "video_timestamp": "16.650 seconds from video start"
     },
     {
         "frame": "frame_501.jpg",
@@ -3113,7 +4007,9 @@
                 "object": "truck",
                 "confidence": 0.618
             }
-        ]
+        ],
+        "elapsed_seconds": 16.683,
+        "video_timestamp": "16.683 seconds from video start"
     },
     {
         "frame": "frame_502.jpg",
@@ -3122,7 +4018,9 @@
                 "object": "truck",
                 "confidence": 0.625
             }
-        ]
+        ],
+        "elapsed_seconds": 16.717,
+        "video_timestamp": "16.717 seconds from video start"
     },
     {
         "frame": "frame_503.jpg",
@@ -3131,7 +4029,9 @@
                 "object": "truck",
                 "confidence": 0.638
             }
-        ]
+        ],
+        "elapsed_seconds": 16.75,
+        "video_timestamp": "16.750 seconds from video start"
     },
     {
         "frame": "frame_504.jpg",
@@ -3140,7 +4040,9 @@
                 "object": "truck",
                 "confidence": 0.651
             }
-        ]
+        ],
+        "elapsed_seconds": 16.783,
+        "video_timestamp": "16.783 seconds from video start"
     },
     {
         "frame": "frame_505.jpg",
@@ -3149,7 +4051,9 @@
                 "object": "truck",
                 "confidence": 0.642
             }
-        ]
+        ],
+        "elapsed_seconds": 16.817,
+        "video_timestamp": "16.817 seconds from video start"
     },
     {
         "frame": "frame_506.jpg",
@@ -3162,7 +4066,9 @@
                 "object": "car",
                 "confidence": 0.506
             }
-        ]
+        ],
+        "elapsed_seconds": 16.85,
+        "video_timestamp": "16.850 seconds from video start"
     },
     {
         "frame": "frame_507.jpg",
@@ -3175,7 +4081,9 @@
                 "object": "car",
                 "confidence": 0.536
             }
-        ]
+        ],
+        "elapsed_seconds": 16.884,
+        "video_timestamp": "16.884 seconds from video start"
     },
     {
         "frame": "frame_508.jpg",
@@ -3184,7 +4092,9 @@
                 "object": "truck",
                 "confidence": 0.628
             }
-        ]
+        ],
+        "elapsed_seconds": 16.917,
+        "video_timestamp": "16.917 seconds from video start"
     },
     {
         "frame": "frame_509.jpg",
@@ -3193,11 +4103,15 @@
                 "object": "truck",
                 "confidence": 0.64
             }
-        ]
+        ],
+        "elapsed_seconds": 16.95,
+        "video_timestamp": "16.950 seconds from video start"
     },
     {
         "frame": "frame_51.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 1.668,
+        "video_timestamp": "1.668 seconds from video start"
     },
     {
         "frame": "frame_510.jpg",
@@ -3210,7 +4124,9 @@
                 "object": "car",
                 "confidence": 0.5
             }
-        ]
+        ],
+        "elapsed_seconds": 16.984,
+        "video_timestamp": "16.984 seconds from video start"
     },
     {
         "frame": "frame_511.jpg",
@@ -3227,7 +4143,9 @@
                 "object": "car",
                 "confidence": 0.546
             }
-        ]
+        ],
+        "elapsed_seconds": 17.017,
+        "video_timestamp": "17.017 seconds from video start"
     },
     {
         "frame": "frame_512.jpg",
@@ -3248,7 +4166,9 @@
                 "object": "car",
                 "confidence": 0.52
             }
-        ]
+        ],
+        "elapsed_seconds": 17.05,
+        "video_timestamp": "17.050 seconds from video start"
     },
     {
         "frame": "frame_513.jpg",
@@ -3265,7 +4185,9 @@
                 "object": "car",
                 "confidence": 0.53
             }
-        ]
+        ],
+        "elapsed_seconds": 17.084,
+        "video_timestamp": "17.084 seconds from video start"
     },
     {
         "frame": "frame_514.jpg",
@@ -3278,7 +4200,9 @@
                 "object": "truck",
                 "confidence": 0.525
             }
-        ]
+        ],
+        "elapsed_seconds": 17.117,
+        "video_timestamp": "17.117 seconds from video start"
     },
     {
         "frame": "frame_515.jpg",
@@ -3291,7 +4215,9 @@
                 "object": "truck",
                 "confidence": 0.547
             }
-        ]
+        ],
+        "elapsed_seconds": 17.15,
+        "video_timestamp": "17.150 seconds from video start"
     },
     {
         "frame": "frame_516.jpg",
@@ -3304,7 +4230,9 @@
                 "object": "car",
                 "confidence": 0.559
             }
-        ]
+        ],
+        "elapsed_seconds": 17.184,
+        "video_timestamp": "17.184 seconds from video start"
     },
     {
         "frame": "frame_517.jpg",
@@ -3317,7 +4245,9 @@
                 "object": "car",
                 "confidence": 0.535
             }
-        ]
+        ],
+        "elapsed_seconds": 17.217,
+        "video_timestamp": "17.217 seconds from video start"
     },
     {
         "frame": "frame_518.jpg",
@@ -3330,7 +4260,9 @@
                 "object": "car",
                 "confidence": 0.514
             }
-        ]
+        ],
+        "elapsed_seconds": 17.251,
+        "video_timestamp": "17.251 seconds from video start"
     },
     {
         "frame": "frame_519.jpg",
@@ -3343,11 +4275,15 @@
                 "object": "truck",
                 "confidence": 0.53
             }
-        ]
+        ],
+        "elapsed_seconds": 17.284,
+        "video_timestamp": "17.284 seconds from video start"
     },
     {
         "frame": "frame_52.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 1.702,
+        "video_timestamp": "1.702 seconds from video start"
     },
     {
         "frame": "frame_520.jpg",
@@ -3364,7 +4300,9 @@
                 "object": "car",
                 "confidence": 0.504
             }
-        ]
+        ],
+        "elapsed_seconds": 17.317,
+        "video_timestamp": "17.317 seconds from video start"
     },
     {
         "frame": "frame_521.jpg",
@@ -3373,7 +4311,9 @@
                 "object": "car",
                 "confidence": 0.505
             }
-        ]
+        ],
+        "elapsed_seconds": 17.351,
+        "video_timestamp": "17.351 seconds from video start"
     },
     {
         "frame": "frame_522.jpg",
@@ -3386,7 +4326,9 @@
                 "object": "car",
                 "confidence": 0.506
             }
-        ]
+        ],
+        "elapsed_seconds": 17.384,
+        "video_timestamp": "17.384 seconds from video start"
     },
     {
         "frame": "frame_523.jpg",
@@ -3399,7 +4341,9 @@
                 "object": "car",
                 "confidence": 0.509
             }
-        ]
+        ],
+        "elapsed_seconds": 17.417,
+        "video_timestamp": "17.417 seconds from video start"
     },
     {
         "frame": "frame_524.jpg",
@@ -3412,7 +4356,9 @@
                 "object": "car",
                 "confidence": 0.567
             }
-        ]
+        ],
+        "elapsed_seconds": 17.451,
+        "video_timestamp": "17.451 seconds from video start"
     },
     {
         "frame": "frame_525.jpg",
@@ -3425,7 +4371,9 @@
                 "object": "car",
                 "confidence": 0.509
             }
-        ]
+        ],
+        "elapsed_seconds": 17.484,
+        "video_timestamp": "17.484 seconds from video start"
     },
     {
         "frame": "frame_526.jpg",
@@ -3434,7 +4382,9 @@
                 "object": "truck",
                 "confidence": 0.589
             }
-        ]
+        ],
+        "elapsed_seconds": 17.518,
+        "video_timestamp": "17.518 seconds from video start"
     },
     {
         "frame": "frame_527.jpg",
@@ -3447,7 +4397,9 @@
                 "object": "car",
                 "confidence": 0.519
             }
-        ]
+        ],
+        "elapsed_seconds": 17.551,
+        "video_timestamp": "17.551 seconds from video start"
     },
     {
         "frame": "frame_528.jpg",
@@ -3456,7 +4408,9 @@
                 "object": "truck",
                 "confidence": 0.596
             }
-        ]
+        ],
+        "elapsed_seconds": 17.584,
+        "video_timestamp": "17.584 seconds from video start"
     },
     {
         "frame": "frame_529.jpg",
@@ -3465,11 +4419,15 @@
                 "object": "truck",
                 "confidence": 0.609
             }
-        ]
+        ],
+        "elapsed_seconds": 17.618,
+        "video_timestamp": "17.618 seconds from video start"
     },
     {
         "frame": "frame_53.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 1.735,
+        "video_timestamp": "1.735 seconds from video start"
     },
     {
         "frame": "frame_530.jpg",
@@ -3478,7 +4436,9 @@
                 "object": "truck",
                 "confidence": 0.611
             }
-        ]
+        ],
+        "elapsed_seconds": 17.651,
+        "video_timestamp": "17.651 seconds from video start"
     },
     {
         "frame": "frame_531.jpg",
@@ -3487,7 +4447,9 @@
                 "object": "truck",
                 "confidence": 0.689
             }
-        ]
+        ],
+        "elapsed_seconds": 17.684,
+        "video_timestamp": "17.684 seconds from video start"
     },
     {
         "frame": "frame_532.jpg",
@@ -3496,7 +4458,9 @@
                 "object": "truck",
                 "confidence": 0.706
             }
-        ]
+        ],
+        "elapsed_seconds": 17.718,
+        "video_timestamp": "17.718 seconds from video start"
     },
     {
         "frame": "frame_533.jpg",
@@ -3505,7 +4469,9 @@
                 "object": "truck",
                 "confidence": 0.646
             }
-        ]
+        ],
+        "elapsed_seconds": 17.751,
+        "video_timestamp": "17.751 seconds from video start"
     },
     {
         "frame": "frame_534.jpg",
@@ -3514,7 +4480,9 @@
                 "object": "truck",
                 "confidence": 0.671
             }
-        ]
+        ],
+        "elapsed_seconds": 17.784,
+        "video_timestamp": "17.784 seconds from video start"
     },
     {
         "frame": "frame_535.jpg",
@@ -3523,7 +4491,9 @@
                 "object": "truck",
                 "confidence": 0.696
             }
-        ]
+        ],
+        "elapsed_seconds": 17.818,
+        "video_timestamp": "17.818 seconds from video start"
     },
     {
         "frame": "frame_536.jpg",
@@ -3532,7 +4502,9 @@
                 "object": "truck",
                 "confidence": 0.672
             }
-        ]
+        ],
+        "elapsed_seconds": 17.851,
+        "video_timestamp": "17.851 seconds from video start"
     },
     {
         "frame": "frame_537.jpg",
@@ -3545,7 +4517,9 @@
                 "object": "truck",
                 "confidence": 0.5
             }
-        ]
+        ],
+        "elapsed_seconds": 17.885,
+        "video_timestamp": "17.885 seconds from video start"
     },
     {
         "frame": "frame_538.jpg",
@@ -3558,7 +4532,9 @@
                 "object": "truck",
                 "confidence": 0.53
             }
-        ]
+        ],
+        "elapsed_seconds": 17.918,
+        "video_timestamp": "17.918 seconds from video start"
     },
     {
         "frame": "frame_539.jpg",
@@ -3571,11 +4547,15 @@
                 "object": "truck",
                 "confidence": 0.522
             }
-        ]
+        ],
+        "elapsed_seconds": 17.951,
+        "video_timestamp": "17.951 seconds from video start"
     },
     {
         "frame": "frame_54.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 1.768,
+        "video_timestamp": "1.768 seconds from video start"
     },
     {
         "frame": "frame_540.jpg",
@@ -3588,7 +4568,9 @@
                 "object": "car",
                 "confidence": 0.526
             }
-        ]
+        ],
+        "elapsed_seconds": 17.985,
+        "video_timestamp": "17.985 seconds from video start"
     },
     {
         "frame": "frame_541.jpg",
@@ -3601,7 +4583,9 @@
                 "object": "car",
                 "confidence": 0.561
             }
-        ]
+        ],
+        "elapsed_seconds": 18.018,
+        "video_timestamp": "18.018 seconds from video start"
     },
     {
         "frame": "frame_542.jpg",
@@ -3614,7 +4598,9 @@
                 "object": "car",
                 "confidence": 0.546
             }
-        ]
+        ],
+        "elapsed_seconds": 18.051,
+        "video_timestamp": "18.051 seconds from video start"
     },
     {
         "frame": "frame_543.jpg",
@@ -3627,7 +4613,9 @@
                 "object": "car",
                 "confidence": 0.54
             }
-        ]
+        ],
+        "elapsed_seconds": 18.085,
+        "video_timestamp": "18.085 seconds from video start"
     },
     {
         "frame": "frame_544.jpg",
@@ -3640,7 +4628,9 @@
                 "object": "car",
                 "confidence": 0.583
             }
-        ]
+        ],
+        "elapsed_seconds": 18.118,
+        "video_timestamp": "18.118 seconds from video start"
     },
     {
         "frame": "frame_545.jpg",
@@ -3653,7 +4643,9 @@
                 "object": "car",
                 "confidence": 0.535
             }
-        ]
+        ],
+        "elapsed_seconds": 18.151,
+        "video_timestamp": "18.151 seconds from video start"
     },
     {
         "frame": "frame_546.jpg",
@@ -3666,7 +4658,9 @@
                 "object": "car",
                 "confidence": 0.539
             }
-        ]
+        ],
+        "elapsed_seconds": 18.185,
+        "video_timestamp": "18.185 seconds from video start"
     },
     {
         "frame": "frame_547.jpg",
@@ -3679,7 +4673,9 @@
                 "object": "car",
                 "confidence": 0.535
             }
-        ]
+        ],
+        "elapsed_seconds": 18.218,
+        "video_timestamp": "18.218 seconds from video start"
     },
     {
         "frame": "frame_548.jpg",
@@ -3688,7 +4684,9 @@
                 "object": "truck",
                 "confidence": 0.646
             }
-        ]
+        ],
+        "elapsed_seconds": 18.252,
+        "video_timestamp": "18.252 seconds from video start"
     },
     {
         "frame": "frame_549.jpg",
@@ -3697,11 +4695,15 @@
                 "object": "truck",
                 "confidence": 0.649
             }
-        ]
+        ],
+        "elapsed_seconds": 18.285,
+        "video_timestamp": "18.285 seconds from video start"
     },
     {
         "frame": "frame_55.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 1.802,
+        "video_timestamp": "1.802 seconds from video start"
     },
     {
         "frame": "frame_550.jpg",
@@ -3714,7 +4716,9 @@
                 "object": "car",
                 "confidence": 0.518
             }
-        ]
+        ],
+        "elapsed_seconds": 18.318,
+        "video_timestamp": "18.318 seconds from video start"
     },
     {
         "frame": "frame_551.jpg",
@@ -3727,7 +4731,9 @@
                 "object": "car",
                 "confidence": 0.518
             }
-        ]
+        ],
+        "elapsed_seconds": 18.352,
+        "video_timestamp": "18.352 seconds from video start"
     },
     {
         "frame": "frame_552.jpg",
@@ -3736,7 +4742,9 @@
                 "object": "truck",
                 "confidence": 0.59
             }
-        ]
+        ],
+        "elapsed_seconds": 18.385,
+        "video_timestamp": "18.385 seconds from video start"
     },
     {
         "frame": "frame_553.jpg",
@@ -3749,7 +4757,9 @@
                 "object": "truck",
                 "confidence": 0.526
             }
-        ]
+        ],
+        "elapsed_seconds": 18.418,
+        "video_timestamp": "18.418 seconds from video start"
     },
     {
         "frame": "frame_554.jpg",
@@ -3762,7 +4772,9 @@
                 "object": "truck",
                 "confidence": 0.568
             }
-        ]
+        ],
+        "elapsed_seconds": 18.452,
+        "video_timestamp": "18.452 seconds from video start"
     },
     {
         "frame": "frame_555.jpg",
@@ -3771,7 +4783,9 @@
                 "object": "truck",
                 "confidence": 0.563
             }
-        ]
+        ],
+        "elapsed_seconds": 18.485,
+        "video_timestamp": "18.485 seconds from video start"
     },
     {
         "frame": "frame_556.jpg",
@@ -3780,7 +4794,9 @@
                 "object": "truck",
                 "confidence": 0.56
             }
-        ]
+        ],
+        "elapsed_seconds": 18.518,
+        "video_timestamp": "18.518 seconds from video start"
     },
     {
         "frame": "frame_557.jpg",
@@ -3789,7 +4805,9 @@
                 "object": "truck",
                 "confidence": 0.56
             }
-        ]
+        ],
+        "elapsed_seconds": 18.552,
+        "video_timestamp": "18.552 seconds from video start"
     },
     {
         "frame": "frame_558.jpg",
@@ -3806,7 +4824,9 @@
                 "object": "truck",
                 "confidence": 0.502
             }
-        ]
+        ],
+        "elapsed_seconds": 18.585,
+        "video_timestamp": "18.585 seconds from video start"
     },
     {
         "frame": "frame_559.jpg",
@@ -3819,11 +4839,15 @@
                 "object": "car",
                 "confidence": 0.512
             }
-        ]
+        ],
+        "elapsed_seconds": 18.619,
+        "video_timestamp": "18.619 seconds from video start"
     },
     {
         "frame": "frame_56.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 1.835,
+        "video_timestamp": "1.835 seconds from video start"
     },
     {
         "frame": "frame_560.jpg",
@@ -3836,7 +4860,9 @@
                 "object": "truck",
                 "confidence": 0.5
             }
-        ]
+        ],
+        "elapsed_seconds": 18.652,
+        "video_timestamp": "18.652 seconds from video start"
     },
     {
         "frame": "frame_561.jpg",
@@ -3849,7 +4875,9 @@
                 "object": "truck",
                 "confidence": 0.51
             }
-        ]
+        ],
+        "elapsed_seconds": 18.685,
+        "video_timestamp": "18.685 seconds from video start"
     },
     {
         "frame": "frame_562.jpg",
@@ -3862,7 +4890,9 @@
                 "object": "truck",
                 "confidence": 0.526
             }
-        ]
+        ],
+        "elapsed_seconds": 18.719,
+        "video_timestamp": "18.719 seconds from video start"
     },
     {
         "frame": "frame_563.jpg",
@@ -3871,7 +4901,9 @@
                 "object": "truck",
                 "confidence": 0.6
             }
-        ]
+        ],
+        "elapsed_seconds": 18.752,
+        "video_timestamp": "18.752 seconds from video start"
     },
     {
         "frame": "frame_564.jpg",
@@ -3880,7 +4912,9 @@
                 "object": "truck",
                 "confidence": 0.589
             }
-        ]
+        ],
+        "elapsed_seconds": 18.785,
+        "video_timestamp": "18.785 seconds from video start"
     },
     {
         "frame": "frame_565.jpg",
@@ -3893,7 +4927,9 @@
                 "object": "car",
                 "confidence": 0.508
             }
-        ]
+        ],
+        "elapsed_seconds": 18.819,
+        "video_timestamp": "18.819 seconds from video start"
     },
     {
         "frame": "frame_566.jpg",
@@ -3906,7 +4942,9 @@
                 "object": "car",
                 "confidence": 0.537
             }
-        ]
+        ],
+        "elapsed_seconds": 18.852,
+        "video_timestamp": "18.852 seconds from video start"
     },
     {
         "frame": "frame_567.jpg",
@@ -3915,7 +4953,9 @@
                 "object": "truck",
                 "confidence": 0.549
             }
-        ]
+        ],
+        "elapsed_seconds": 18.886,
+        "video_timestamp": "18.886 seconds from video start"
     },
     {
         "frame": "frame_568.jpg",
@@ -3928,7 +4968,9 @@
                 "object": "car",
                 "confidence": 0.511
             }
-        ]
+        ],
+        "elapsed_seconds": 18.919,
+        "video_timestamp": "18.919 seconds from video start"
     },
     {
         "frame": "frame_569.jpg",
@@ -3941,11 +4983,15 @@
                 "object": "car",
                 "confidence": 0.538
             }
-        ]
+        ],
+        "elapsed_seconds": 18.952,
+        "video_timestamp": "18.952 seconds from video start"
     },
     {
         "frame": "frame_57.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 1.869,
+        "video_timestamp": "1.869 seconds from video start"
     },
     {
         "frame": "frame_570.jpg",
@@ -3954,7 +5000,9 @@
                 "object": "truck",
                 "confidence": 0.621
             }
-        ]
+        ],
+        "elapsed_seconds": 18.986,
+        "video_timestamp": "18.986 seconds from video start"
     },
     {
         "frame": "frame_571.jpg",
@@ -3967,7 +5015,9 @@
                 "object": "car",
                 "confidence": 0.518
             }
-        ]
+        ],
+        "elapsed_seconds": 19.019,
+        "video_timestamp": "19.019 seconds from video start"
     },
     {
         "frame": "frame_572.jpg",
@@ -3980,7 +5030,9 @@
                 "object": "car",
                 "confidence": 0.514
             }
-        ]
+        ],
+        "elapsed_seconds": 19.052,
+        "video_timestamp": "19.052 seconds from video start"
     },
     {
         "frame": "frame_573.jpg",
@@ -3997,7 +5049,9 @@
                 "object": "truck",
                 "confidence": 0.508
             }
-        ]
+        ],
+        "elapsed_seconds": 19.086,
+        "video_timestamp": "19.086 seconds from video start"
     },
     {
         "frame": "frame_574.jpg",
@@ -4010,7 +5064,9 @@
                 "object": "car",
                 "confidence": 0.541
             }
-        ]
+        ],
+        "elapsed_seconds": 19.119,
+        "video_timestamp": "19.119 seconds from video start"
     },
     {
         "frame": "frame_575.jpg",
@@ -4023,7 +5079,9 @@
                 "object": "car",
                 "confidence": 0.521
             }
-        ]
+        ],
+        "elapsed_seconds": 19.152,
+        "video_timestamp": "19.152 seconds from video start"
     },
     {
         "frame": "frame_576.jpg",
@@ -4036,7 +5094,9 @@
                 "object": "truck",
                 "confidence": 0.523
             }
-        ]
+        ],
+        "elapsed_seconds": 19.186,
+        "video_timestamp": "19.186 seconds from video start"
     },
     {
         "frame": "frame_577.jpg",
@@ -4049,7 +5109,9 @@
                 "object": "truck",
                 "confidence": 0.532
             }
-        ]
+        ],
+        "elapsed_seconds": 19.219,
+        "video_timestamp": "19.219 seconds from video start"
     },
     {
         "frame": "frame_578.jpg",
@@ -4062,190 +5124,284 @@
                 "object": "truck",
                 "confidence": 0.546
             }
-        ]
+        ],
+        "elapsed_seconds": 19.253,
+        "video_timestamp": "19.253 seconds from video start"
     },
     {
         "frame": "frame_58.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 1.902,
+        "video_timestamp": "1.902 seconds from video start"
     },
     {
         "frame": "frame_59.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 1.935,
+        "video_timestamp": "1.935 seconds from video start"
     },
     {
         "frame": "frame_6.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 0.167,
+        "video_timestamp": "0.167 seconds from video start"
     },
     {
         "frame": "frame_60.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 1.969,
+        "video_timestamp": "1.969 seconds from video start"
     },
     {
         "frame": "frame_61.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 2.002,
+        "video_timestamp": "2.002 seconds from video start"
     },
     {
         "frame": "frame_62.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 2.035,
+        "video_timestamp": "2.035 seconds from video start"
     },
     {
         "frame": "frame_63.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 2.069,
+        "video_timestamp": "2.069 seconds from video start"
     },
     {
         "frame": "frame_64.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 2.102,
+        "video_timestamp": "2.102 seconds from video start"
     },
     {
         "frame": "frame_65.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 2.135,
+        "video_timestamp": "2.135 seconds from video start"
     },
     {
         "frame": "frame_66.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 2.169,
+        "video_timestamp": "2.169 seconds from video start"
     },
     {
         "frame": "frame_67.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 2.202,
+        "video_timestamp": "2.202 seconds from video start"
     },
     {
         "frame": "frame_68.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 2.236,
+        "video_timestamp": "2.236 seconds from video start"
     },
     {
         "frame": "frame_69.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 2.269,
+        "video_timestamp": "2.269 seconds from video start"
     },
     {
         "frame": "frame_7.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 0.2,
+        "video_timestamp": "0.200 seconds from video start"
     },
     {
         "frame": "frame_70.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 2.302,
+        "video_timestamp": "2.302 seconds from video start"
     },
     {
         "frame": "frame_71.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 2.336,
+        "video_timestamp": "2.336 seconds from video start"
     },
     {
         "frame": "frame_72.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 2.369,
+        "video_timestamp": "2.369 seconds from video start"
     },
     {
         "frame": "frame_73.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 2.402,
+        "video_timestamp": "2.402 seconds from video start"
     },
     {
         "frame": "frame_74.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 2.436,
+        "video_timestamp": "2.436 seconds from video start"
     },
     {
         "frame": "frame_75.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 2.469,
+        "video_timestamp": "2.469 seconds from video start"
     },
     {
         "frame": "frame_76.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 2.502,
+        "video_timestamp": "2.502 seconds from video start"
     },
     {
         "frame": "frame_77.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 2.536,
+        "video_timestamp": "2.536 seconds from video start"
     },
     {
         "frame": "frame_78.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 2.569,
+        "video_timestamp": "2.569 seconds from video start"
     },
     {
         "frame": "frame_79.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 2.603,
+        "video_timestamp": "2.603 seconds from video start"
     },
     {
         "frame": "frame_8.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 0.234,
+        "video_timestamp": "0.234 seconds from video start"
     },
     {
         "frame": "frame_80.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 2.636,
+        "video_timestamp": "2.636 seconds from video start"
     },
     {
         "frame": "frame_81.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 2.669,
+        "video_timestamp": "2.669 seconds from video start"
     },
     {
         "frame": "frame_82.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 2.703,
+        "video_timestamp": "2.703 seconds from video start"
     },
     {
         "frame": "frame_83.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 2.736,
+        "video_timestamp": "2.736 seconds from video start"
     },
     {
         "frame": "frame_84.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 2.769,
+        "video_timestamp": "2.769 seconds from video start"
     },
     {
         "frame": "frame_85.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 2.803,
+        "video_timestamp": "2.803 seconds from video start"
     },
     {
         "frame": "frame_86.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 2.836,
+        "video_timestamp": "2.836 seconds from video start"
     },
     {
         "frame": "frame_87.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 2.87,
+        "video_timestamp": "2.870 seconds from video start"
     },
     {
         "frame": "frame_88.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 2.903,
+        "video_timestamp": "2.903 seconds from video start"
     },
     {
         "frame": "frame_89.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 2.936,
+        "video_timestamp": "2.936 seconds from video start"
     },
     {
         "frame": "frame_9.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 0.267,
+        "video_timestamp": "0.267 seconds from video start"
     },
     {
         "frame": "frame_90.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 2.97,
+        "video_timestamp": "2.970 seconds from video start"
     },
     {
         "frame": "frame_91.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 3.003,
+        "video_timestamp": "3.003 seconds from video start"
     },
     {
         "frame": "frame_92.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 3.036,
+        "video_timestamp": "3.036 seconds from video start"
     },
     {
         "frame": "frame_93.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 3.07,
+        "video_timestamp": "3.070 seconds from video start"
     },
     {
         "frame": "frame_94.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 3.103,
+        "video_timestamp": "3.103 seconds from video start"
     },
     {
         "frame": "frame_95.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 3.136,
+        "video_timestamp": "3.136 seconds from video start"
     },
     {
         "frame": "frame_96.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 3.17,
+        "video_timestamp": "3.170 seconds from video start"
     },
     {
         "frame": "frame_97.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 3.203,
+        "video_timestamp": "3.203 seconds from video start"
     },
     {
         "frame": "frame_98.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 3.237,
+        "video_timestamp": "3.237 seconds from video start"
     },
     {
         "frame": "frame_99.jpg",
-        "detections": []
+        "detections": [],
+        "elapsed_seconds": 3.27,
+        "video_timestamp": "3.270 seconds from video start"
     }
 ]

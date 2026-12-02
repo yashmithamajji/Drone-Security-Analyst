@@ -1,0 +1,3470 @@
+[
+    {
+        "frame": "frame_1.jpg",
+        "frame_number": 1,
+        "elapsed_seconds": 0.0,
+        "timestamp": "0.000 seconds from video start"
+    },
+    {
+        "frame": "frame_2.jpg",
+        "frame_number": 2,
+        "elapsed_seconds": 0.033,
+        "timestamp": "0.033 seconds from video start"
+    },
+    {
+        "frame": "frame_3.jpg",
+        "frame_number": 3,
+        "elapsed_seconds": 0.067,
+        "timestamp": "0.067 seconds from video start"
+    },
+    {
+        "frame": "frame_4.jpg",
+        "frame_number": 4,
+        "elapsed_seconds": 0.1,
+        "timestamp": "0.100 seconds from video start"
+    },
+    {
+        "frame": "frame_5.jpg",
+        "frame_number": 5,
+        "elapsed_seconds": 0.133,
+        "timestamp": "0.133 seconds from video start"
+    },
+    {
+        "frame": "frame_6.jpg",
+        "frame_number": 6,
+        "elapsed_seconds": 0.167,
+        "timestamp": "0.167 seconds from video start"
+    },
+    {
+        "frame": "frame_7.jpg",
+        "frame_number": 7,
+        "elapsed_seconds": 0.2,
+        "timestamp": "0.200 seconds from video start"
+    },
+    {
+        "frame": "frame_8.jpg",
+        "frame_number": 8,
+        "elapsed_seconds": 0.234,
+        "timestamp": "0.234 seconds from video start"
+    },
+    {
+        "frame": "frame_9.jpg",
+        "frame_number": 9,
+        "elapsed_seconds": 0.267,
+        "timestamp": "0.267 seconds from video start"
+    },
+    {
+        "frame": "frame_10.jpg",
+        "frame_number": 10,
+        "elapsed_seconds": 0.3,
+        "timestamp": "0.300 seconds from video start"
+    },
+    {
+        "frame": "frame_11.jpg",
+        "frame_number": 11,
+        "elapsed_seconds": 0.334,
+        "timestamp": "0.334 seconds from video start"
+    },
+    {
+        "frame": "frame_12.jpg",
+        "frame_number": 12,
+        "elapsed_seconds": 0.367,
+        "timestamp": "0.367 seconds from video start"
+    },
+    {
+        "frame": "frame_13.jpg",
+        "frame_number": 13,
+        "elapsed_seconds": 0.4,
+        "timestamp": "0.400 seconds from video start"
+    },
+    {
+        "frame": "frame_14.jpg",
+        "frame_number": 14,
+        "elapsed_seconds": 0.434,
+        "timestamp": "0.434 seconds from video start"
+    },
+    {
+        "frame": "frame_15.jpg",
+        "frame_number": 15,
+        "elapsed_seconds": 0.467,
+        "timestamp": "0.467 seconds from video start"
+    },
+    {
+        "frame": "frame_16.jpg",
+        "frame_number": 16,
+        "elapsed_seconds": 0.501,
+        "timestamp": "0.501 seconds from video start"
+    },
+    {
+        "frame": "frame_17.jpg",
+        "frame_number": 17,
+        "elapsed_seconds": 0.534,
+        "timestamp": "0.534 seconds from video start"
+    },
+    {
+        "frame": "frame_18.jpg",
+        "frame_number": 18,
+        "elapsed_seconds": 0.567,
+        "timestamp": "0.567 seconds from video start"
+    },
+    {
+        "frame": "frame_19.jpg",
+        "frame_number": 19,
+        "elapsed_seconds": 0.601,
+        "timestamp": "0.601 seconds from video start"
+    },
+    {
+        "frame": "frame_20.jpg",
+        "frame_number": 20,
+        "elapsed_seconds": 0.634,
+        "timestamp": "0.634 seconds from video start"
+    },
+    {
+        "frame": "frame_21.jpg",
+        "frame_number": 21,
+        "elapsed_seconds": 0.667,
+        "timestamp": "0.667 seconds from video start"
+    },
+    {
+        "frame": "frame_22.jpg",
+        "frame_number": 22,
+        "elapsed_seconds": 0.701,
+        "timestamp": "0.701 seconds from video start"
+    },
+    {
+        "frame": "frame_23.jpg",
+        "frame_number": 23,
+        "elapsed_seconds": 0.734,
+        "timestamp": "0.734 seconds from video start"
+    },
+    {
+        "frame": "frame_24.jpg",
+        "frame_number": 24,
+        "elapsed_seconds": 0.767,
+        "timestamp": "0.767 seconds from video start"
+    },
+    {
+        "frame": "frame_25.jpg",
+        "frame_number": 25,
+        "elapsed_seconds": 0.801,
+        "timestamp": "0.801 seconds from video start"
+    },
+    {
+        "frame": "frame_26.jpg",
+        "frame_number": 26,
+        "elapsed_seconds": 0.834,
+        "timestamp": "0.834 seconds from video start"
+    },
+    {
+        "frame": "frame_27.jpg",
+        "frame_number": 27,
+        "elapsed_seconds": 0.868,
+        "timestamp": "0.868 seconds from video start"
+    },
+    {
+        "frame": "frame_28.jpg",
+        "frame_number": 28,
+        "elapsed_seconds": 0.901,
+        "timestamp": "0.901 seconds from video start"
+    },
+    {
+        "frame": "frame_29.jpg",
+        "frame_number": 29,
+        "elapsed_seconds": 0.934,
+        "timestamp": "0.934 seconds from video start"
+    },
+    {
+        "frame": "frame_30.jpg",
+        "frame_number": 30,
+        "elapsed_seconds": 0.968,
+        "timestamp": "0.968 seconds from video start"
+    },
+    {
+        "frame": "frame_31.jpg",
+        "frame_number": 31,
+        "elapsed_seconds": 1.001,
+        "timestamp": "1.001 seconds from video start"
+    },
+    {
+        "frame": "frame_32.jpg",
+        "frame_number": 32,
+        "elapsed_seconds": 1.034,
+        "timestamp": "1.034 seconds from video start"
+    },
+    {
+        "frame": "frame_33.jpg",
+        "frame_number": 33,
+        "elapsed_seconds": 1.068,
+        "timestamp": "1.068 seconds from video start"
+    },
+    {
+        "frame": "frame_34.jpg",
+        "frame_number": 34,
+        "elapsed_seconds": 1.101,
+        "timestamp": "1.101 seconds from video start"
+    },
+    {
+        "frame": "frame_35.jpg",
+        "frame_number": 35,
+        "elapsed_seconds": 1.134,
+        "timestamp": "1.134 seconds from video start"
+    },
+    {
+        "frame": "frame_36.jpg",
+        "frame_number": 36,
+        "elapsed_seconds": 1.168,
+        "timestamp": "1.168 seconds from video start"
+    },
+    {
+        "frame": "frame_37.jpg",
+        "frame_number": 37,
+        "elapsed_seconds": 1.201,
+        "timestamp": "1.201 seconds from video start"
+    },
+    {
+        "frame": "frame_38.jpg",
+        "frame_number": 38,
+        "elapsed_seconds": 1.235,
+        "timestamp": "1.235 seconds from video start"
+    },
+    {
+        "frame": "frame_39.jpg",
+        "frame_number": 39,
+        "elapsed_seconds": 1.268,
+        "timestamp": "1.268 seconds from video start"
+    },
+    {
+        "frame": "frame_40.jpg",
+        "frame_number": 40,
+        "elapsed_seconds": 1.301,
+        "timestamp": "1.301 seconds from video start"
+    },
+    {
+        "frame": "frame_41.jpg",
+        "frame_number": 41,
+        "elapsed_seconds": 1.335,
+        "timestamp": "1.335 seconds from video start"
+    },
+    {
+        "frame": "frame_42.jpg",
+        "frame_number": 42,
+        "elapsed_seconds": 1.368,
+        "timestamp": "1.368 seconds from video start"
+    },
+    {
+        "frame": "frame_43.jpg",
+        "frame_number": 43,
+        "elapsed_seconds": 1.401,
+        "timestamp": "1.401 seconds from video start"
+    },
+    {
+        "frame": "frame_44.jpg",
+        "frame_number": 44,
+        "elapsed_seconds": 1.435,
+        "timestamp": "1.435 seconds from video start"
+    },
+    {
+        "frame": "frame_45.jpg",
+        "frame_number": 45,
+        "elapsed_seconds": 1.468,
+        "timestamp": "1.468 seconds from video start"
+    },
+    {
+        "frame": "frame_46.jpg",
+        "frame_number": 46,
+        "elapsed_seconds": 1.502,
+        "timestamp": "1.502 seconds from video start"
+    },
+    {
+        "frame": "frame_47.jpg",
+        "frame_number": 47,
+        "elapsed_seconds": 1.535,
+        "timestamp": "1.535 seconds from video start"
+    },
+    {
+        "frame": "frame_48.jpg",
+        "frame_number": 48,
+        "elapsed_seconds": 1.568,
+        "timestamp": "1.568 seconds from video start"
+    },
+    {
+        "frame": "frame_49.jpg",
+        "frame_number": 49,
+        "elapsed_seconds": 1.602,
+        "timestamp": "1.602 seconds from video start"
+    },
+    {
+        "frame": "frame_50.jpg",
+        "frame_number": 50,
+        "elapsed_seconds": 1.635,
+        "timestamp": "1.635 seconds from video start"
+    },
+    {
+        "frame": "frame_51.jpg",
+        "frame_number": 51,
+        "elapsed_seconds": 1.668,
+        "timestamp": "1.668 seconds from video start"
+    },
+    {
+        "frame": "frame_52.jpg",
+        "frame_number": 52,
+        "elapsed_seconds": 1.702,
+        "timestamp": "1.702 seconds from video start"
+    },
+    {
+        "frame": "frame_53.jpg",
+        "frame_number": 53,
+        "elapsed_seconds": 1.735,
+        "timestamp": "1.735 seconds from video start"
+    },
+    {
+        "frame": "frame_54.jpg",
+        "frame_number": 54,
+        "elapsed_seconds": 1.768,
+        "timestamp": "1.768 seconds from video start"
+    },
+    {
+        "frame": "frame_55.jpg",
+        "frame_number": 55,
+        "elapsed_seconds": 1.802,
+        "timestamp": "1.802 seconds from video start"
+    },
+    {
+        "frame": "frame_56.jpg",
+        "frame_number": 56,
+        "elapsed_seconds": 1.835,
+        "timestamp": "1.835 seconds from video start"
+    },
+    {
+        "frame": "frame_57.jpg",
+        "frame_number": 57,
+        "elapsed_seconds": 1.869,
+        "timestamp": "1.869 seconds from video start"
+    },
+    {
+        "frame": "frame_58.jpg",
+        "frame_number": 58,
+        "elapsed_seconds": 1.902,
+        "timestamp": "1.902 seconds from video start"
+    },
+    {
+        "frame": "frame_59.jpg",
+        "frame_number": 59,
+        "elapsed_seconds": 1.935,
+        "timestamp": "1.935 seconds from video start"
+    },
+    {
+        "frame": "frame_60.jpg",
+        "frame_number": 60,
+        "elapsed_seconds": 1.969,
+        "timestamp": "1.969 seconds from video start"
+    },
+    {
+        "frame": "frame_61.jpg",
+        "frame_number": 61,
+        "elapsed_seconds": 2.002,
+        "timestamp": "2.002 seconds from video start"
+    },
+    {
+        "frame": "frame_62.jpg",
+        "frame_number": 62,
+        "elapsed_seconds": 2.035,
+        "timestamp": "2.035 seconds from video start"
+    },
+    {
+        "frame": "frame_63.jpg",
+        "frame_number": 63,
+        "elapsed_seconds": 2.069,
+        "timestamp": "2.069 seconds from video start"
+    },
+    {
+        "frame": "frame_64.jpg",
+        "frame_number": 64,
+        "elapsed_seconds": 2.102,
+        "timestamp": "2.102 seconds from video start"
+    },
+    {
+        "frame": "frame_65.jpg",
+        "frame_number": 65,
+        "elapsed_seconds": 2.135,
+        "timestamp": "2.135 seconds from video start"
+    },
+    {
+        "frame": "frame_66.jpg",
+        "frame_number": 66,
+        "elapsed_seconds": 2.169,
+        "timestamp": "2.169 seconds from video start"
+    },
+    {
+        "frame": "frame_67.jpg",
+        "frame_number": 67,
+        "elapsed_seconds": 2.202,
+        "timestamp": "2.202 seconds from video start"
+    },
+    {
+        "frame": "frame_68.jpg",
+        "frame_number": 68,
+        "elapsed_seconds": 2.236,
+        "timestamp": "2.236 seconds from video start"
+    },
+    {
+        "frame": "frame_69.jpg",
+        "frame_number": 69,
+        "elapsed_seconds": 2.269,
+        "timestamp": "2.269 seconds from video start"
+    },
+    {
+        "frame": "frame_70.jpg",
+        "frame_number": 70,
+        "elapsed_seconds": 2.302,
+        "timestamp": "2.302 seconds from video start"
+    },
+    {
+        "frame": "frame_71.jpg",
+        "frame_number": 71,
+        "elapsed_seconds": 2.336,
+        "timestamp": "2.336 seconds from video start"
+    },
+    {
+        "frame": "frame_72.jpg",
+        "frame_number": 72,
+        "elapsed_seconds": 2.369,
+        "timestamp": "2.369 seconds from video start"
+    },
+    {
+        "frame": "frame_73.jpg",
+        "frame_number": 73,
+        "elapsed_seconds": 2.402,
+        "timestamp": "2.402 seconds from video start"
+    },
+    {
+        "frame": "frame_74.jpg",
+        "frame_number": 74,
+        "elapsed_seconds": 2.436,
+        "timestamp": "2.436 seconds from video start"
+    },
+    {
+        "frame": "frame_75.jpg",
+        "frame_number": 75,
+        "elapsed_seconds": 2.469,
+        "timestamp": "2.469 seconds from video start"
+    },
+    {
+        "frame": "frame_76.jpg",
+        "frame_number": 76,
+        "elapsed_seconds": 2.502,
+        "timestamp": "2.502 seconds from video start"
+    },
+    {
+        "frame": "frame_77.jpg",
+        "frame_number": 77,
+        "elapsed_seconds": 2.536,
+        "timestamp": "2.536 seconds from video start"
+    },
+    {
+        "frame": "frame_78.jpg",
+        "frame_number": 78,
+        "elapsed_seconds": 2.569,
+        "timestamp": "2.569 seconds from video start"
+    },
+    {
+        "frame": "frame_79.jpg",
+        "frame_number": 79,
+        "elapsed_seconds": 2.603,
+        "timestamp": "2.603 seconds from video start"
+    },
+    {
+        "frame": "frame_80.jpg",
+        "frame_number": 80,
+        "elapsed_seconds": 2.636,
+        "timestamp": "2.636 seconds from video start"
+    },
+    {
+        "frame": "frame_81.jpg",
+        "frame_number": 81,
+        "elapsed_seconds": 2.669,
+        "timestamp": "2.669 seconds from video start"
+    },
+    {
+        "frame": "frame_82.jpg",
+        "frame_number": 82,
+        "elapsed_seconds": 2.703,
+        "timestamp": "2.703 seconds from video start"
+    },
+    {
+        "frame": "frame_83.jpg",
+        "frame_number": 83,
+        "elapsed_seconds": 2.736,
+        "timestamp": "2.736 seconds from video start"
+    },
+    {
+        "frame": "frame_84.jpg",
+        "frame_number": 84,
+        "elapsed_seconds": 2.769,
+        "timestamp": "2.769 seconds from video start"
+    },
+    {
+        "frame": "frame_85.jpg",
+        "frame_number": 85,
+        "elapsed_seconds": 2.803,
+        "timestamp": "2.803 seconds from video start"
+    },
+    {
+        "frame": "frame_86.jpg",
+        "frame_number": 86,
+        "elapsed_seconds": 2.836,
+        "timestamp": "2.836 seconds from video start"
+    },
+    {
+        "frame": "frame_87.jpg",
+        "frame_number": 87,
+        "elapsed_seconds": 2.87,
+        "timestamp": "2.870 seconds from video start"
+    },
+    {
+        "frame": "frame_88.jpg",
+        "frame_number": 88,
+        "elapsed_seconds": 2.903,
+        "timestamp": "2.903 seconds from video start"
+    },
+    {
+        "frame": "frame_89.jpg",
+        "frame_number": 89,
+        "elapsed_seconds": 2.936,
+        "timestamp": "2.936 seconds from video start"
+    },
+    {
+        "frame": "frame_90.jpg",
+        "frame_number": 90,
+        "elapsed_seconds": 2.97,
+        "timestamp": "2.970 seconds from video start"
+    },
+    {
+        "frame": "frame_91.jpg",
+        "frame_number": 91,
+        "elapsed_seconds": 3.003,
+        "timestamp": "3.003 seconds from video start"
+    },
+    {
+        "frame": "frame_92.jpg",
+        "frame_number": 92,
+        "elapsed_seconds": 3.036,
+        "timestamp": "3.036 seconds from video start"
+    },
+    {
+        "frame": "frame_93.jpg",
+        "frame_number": 93,
+        "elapsed_seconds": 3.07,
+        "timestamp": "3.070 seconds from video start"
+    },
+    {
+        "frame": "frame_94.jpg",
+        "frame_number": 94,
+        "elapsed_seconds": 3.103,
+        "timestamp": "3.103 seconds from video start"
+    },
+    {
+        "frame": "frame_95.jpg",
+        "frame_number": 95,
+        "elapsed_seconds": 3.136,
+        "timestamp": "3.136 seconds from video start"
+    },
+    {
+        "frame": "frame_96.jpg",
+        "frame_number": 96,
+        "elapsed_seconds": 3.17,
+        "timestamp": "3.170 seconds from video start"
+    },
+    {
+        "frame": "frame_97.jpg",
+        "frame_number": 97,
+        "elapsed_seconds": 3.203,
+        "timestamp": "3.203 seconds from video start"
+    },
+    {
+        "frame": "frame_98.jpg",
+        "frame_number": 98,
+        "elapsed_seconds": 3.237,
+        "timestamp": "3.237 seconds from video start"
+    },
+    {
+        "frame": "frame_99.jpg",
+        "frame_number": 99,
+        "elapsed_seconds": 3.27,
+        "timestamp": "3.270 seconds from video start"
+    },
+    {
+        "frame": "frame_100.jpg",
+        "frame_number": 100,
+        "elapsed_seconds": 3.303,
+        "timestamp": "3.303 seconds from video start"
+    },
+    {
+        "frame": "frame_101.jpg",
+        "frame_number": 101,
+        "elapsed_seconds": 3.337,
+        "timestamp": "3.337 seconds from video start"
+    },
+    {
+        "frame": "frame_102.jpg",
+        "frame_number": 102,
+        "elapsed_seconds": 3.37,
+        "timestamp": "3.370 seconds from video start"
+    },
+    {
+        "frame": "frame_103.jpg",
+        "frame_number": 103,
+        "elapsed_seconds": 3.403,
+        "timestamp": "3.403 seconds from video start"
+    },
+    {
+        "frame": "frame_104.jpg",
+        "frame_number": 104,
+        "elapsed_seconds": 3.437,
+        "timestamp": "3.437 seconds from video start"
+    },
+    {
+        "frame": "frame_105.jpg",
+        "frame_number": 105,
+        "elapsed_seconds": 3.47,
+        "timestamp": "3.470 seconds from video start"
+    },
+    {
+        "frame": "frame_106.jpg",
+        "frame_number": 106,
+        "elapsed_seconds": 3.504,
+        "timestamp": "3.504 seconds from video start"
+    },
+    {
+        "frame": "frame_107.jpg",
+        "frame_number": 107,
+        "elapsed_seconds": 3.537,
+        "timestamp": "3.537 seconds from video start"
+    },
+    {
+        "frame": "frame_108.jpg",
+        "frame_number": 108,
+        "elapsed_seconds": 3.57,
+        "timestamp": "3.570 seconds from video start"
+    },
+    {
+        "frame": "frame_109.jpg",
+        "frame_number": 109,
+        "elapsed_seconds": 3.604,
+        "timestamp": "3.604 seconds from video start"
+    },
+    {
+        "frame": "frame_110.jpg",
+        "frame_number": 110,
+        "elapsed_seconds": 3.637,
+        "timestamp": "3.637 seconds from video start"
+    },
+    {
+        "frame": "frame_111.jpg",
+        "frame_number": 111,
+        "elapsed_seconds": 3.67,
+        "timestamp": "3.670 seconds from video start"
+    },
+    {
+        "frame": "frame_112.jpg",
+        "frame_number": 112,
+        "elapsed_seconds": 3.704,
+        "timestamp": "3.704 seconds from video start"
+    },
+    {
+        "frame": "frame_113.jpg",
+        "frame_number": 113,
+        "elapsed_seconds": 3.737,
+        "timestamp": "3.737 seconds from video start"
+    },
+    {
+        "frame": "frame_114.jpg",
+        "frame_number": 114,
+        "elapsed_seconds": 3.77,
+        "timestamp": "3.770 seconds from video start"
+    },
+    {
+        "frame": "frame_115.jpg",
+        "frame_number": 115,
+        "elapsed_seconds": 3.804,
+        "timestamp": "3.804 seconds from video start"
+    },
+    {
+        "frame": "frame_116.jpg",
+        "frame_number": 116,
+        "elapsed_seconds": 3.837,
+        "timestamp": "3.837 seconds from video start"
+    },
+    {
+        "frame": "frame_117.jpg",
+        "frame_number": 117,
+        "elapsed_seconds": 3.871,
+        "timestamp": "3.871 seconds from video start"
+    },
+    {
+        "frame": "frame_118.jpg",
+        "frame_number": 118,
+        "elapsed_seconds": 3.904,
+        "timestamp": "3.904 seconds from video start"
+    },
+    {
+        "frame": "frame_119.jpg",
+        "frame_number": 119,
+        "elapsed_seconds": 3.937,
+        "timestamp": "3.937 seconds from video start"
+    },
+    {
+        "frame": "frame_120.jpg",
+        "frame_number": 120,
+        "elapsed_seconds": 3.971,
+        "timestamp": "3.971 seconds from video start"
+    },
+    {
+        "frame": "frame_121.jpg",
+        "frame_number": 121,
+        "elapsed_seconds": 4.004,
+        "timestamp": "4.004 seconds from video start"
+    },
+    {
+        "frame": "frame_122.jpg",
+        "frame_number": 122,
+        "elapsed_seconds": 4.037,
+        "timestamp": "4.037 seconds from video start"
+    },
+    {
+        "frame": "frame_123.jpg",
+        "frame_number": 123,
+        "elapsed_seconds": 4.071,
+        "timestamp": "4.071 seconds from video start"
+    },
+    {
+        "frame": "frame_124.jpg",
+        "frame_number": 124,
+        "elapsed_seconds": 4.104,
+        "timestamp": "4.104 seconds from video start"
+    },
+    {
+        "frame": "frame_125.jpg",
+        "frame_number": 125,
+        "elapsed_seconds": 4.137,
+        "timestamp": "4.137 seconds from video start"
+    },
+    {
+        "frame": "frame_126.jpg",
+        "frame_number": 126,
+        "elapsed_seconds": 4.171,
+        "timestamp": "4.171 seconds from video start"
+    },
+    {
+        "frame": "frame_127.jpg",
+        "frame_number": 127,
+        "elapsed_seconds": 4.204,
+        "timestamp": "4.204 seconds from video start"
+    },
+    {
+        "frame": "frame_128.jpg",
+        "frame_number": 128,
+        "elapsed_seconds": 4.238,
+        "timestamp": "4.238 seconds from video start"
+    },
+    {
+        "frame": "frame_129.jpg",
+        "frame_number": 129,
+        "elapsed_seconds": 4.271,
+        "timestamp": "4.271 seconds from video start"
+    },
+    {
+        "frame": "frame_130.jpg",
+        "frame_number": 130,
+        "elapsed_seconds": 4.304,
+        "timestamp": "4.304 seconds from video start"
+    },
+    {
+        "frame": "frame_131.jpg",
+        "frame_number": 131,
+        "elapsed_seconds": 4.338,
+        "timestamp": "4.338 seconds from video start"
+    },
+    {
+        "frame": "frame_132.jpg",
+        "frame_number": 132,
+        "elapsed_seconds": 4.371,
+        "timestamp": "4.371 seconds from video start"
+    },
+    {
+        "frame": "frame_133.jpg",
+        "frame_number": 133,
+        "elapsed_seconds": 4.404,
+        "timestamp": "4.404 seconds from video start"
+    },
+    {
+        "frame": "frame_134.jpg",
+        "frame_number": 134,
+        "elapsed_seconds": 4.438,
+        "timestamp": "4.438 seconds from video start"
+    },
+    {
+        "frame": "frame_135.jpg",
+        "frame_number": 135,
+        "elapsed_seconds": 4.471,
+        "timestamp": "4.471 seconds from video start"
+    },
+    {
+        "frame": "frame_136.jpg",
+        "frame_number": 136,
+        "elapsed_seconds": 4.505,
+        "timestamp": "4.505 seconds from video start"
+    },
+    {
+        "frame": "frame_137.jpg",
+        "frame_number": 137,
+        "elapsed_seconds": 4.538,
+        "timestamp": "4.538 seconds from video start"
+    },
+    {
+        "frame": "frame_138.jpg",
+        "frame_number": 138,
+        "elapsed_seconds": 4.571,
+        "timestamp": "4.571 seconds from video start"
+    },
+    {
+        "frame": "frame_139.jpg",
+        "frame_number": 139,
+        "elapsed_seconds": 4.605,
+        "timestamp": "4.605 seconds from video start"
+    },
+    {
+        "frame": "frame_140.jpg",
+        "frame_number": 140,
+        "elapsed_seconds": 4.638,
+        "timestamp": "4.638 seconds from video start"
+    },
+    {
+        "frame": "frame_141.jpg",
+        "frame_number": 141,
+        "elapsed_seconds": 4.671,
+        "timestamp": "4.671 seconds from video start"
+    },
+    {
+        "frame": "frame_142.jpg",
+        "frame_number": 142,
+        "elapsed_seconds": 4.705,
+        "timestamp": "4.705 seconds from video start"
+    },
+    {
+        "frame": "frame_143.jpg",
+        "frame_number": 143,
+        "elapsed_seconds": 4.738,
+        "timestamp": "4.738 seconds from video start"
+    },
+    {
+        "frame": "frame_144.jpg",
+        "frame_number": 144,
+        "elapsed_seconds": 4.771,
+        "timestamp": "4.771 seconds from video start"
+    },
+    {
+        "frame": "frame_145.jpg",
+        "frame_number": 145,
+        "elapsed_seconds": 4.805,
+        "timestamp": "4.805 seconds from video start"
+    },
+    {
+        "frame": "frame_146.jpg",
+        "frame_number": 146,
+        "elapsed_seconds": 4.838,
+        "timestamp": "4.838 seconds from video start"
+    },
+    {
+        "frame": "frame_147.jpg",
+        "frame_number": 147,
+        "elapsed_seconds": 4.872,
+        "timestamp": "4.872 seconds from video start"
+    },
+    {
+        "frame": "frame_148.jpg",
+        "frame_number": 148,
+        "elapsed_seconds": 4.905,
+        "timestamp": "4.905 seconds from video start"
+    },
+    {
+        "frame": "frame_149.jpg",
+        "frame_number": 149,
+        "elapsed_seconds": 4.938,
+        "timestamp": "4.938 seconds from video start"
+    },
+    {
+        "frame": "frame_150.jpg",
+        "frame_number": 150,
+        "elapsed_seconds": 4.972,
+        "timestamp": "4.972 seconds from video start"
+    },
+    {
+        "frame": "frame_151.jpg",
+        "frame_number": 151,
+        "elapsed_seconds": 5.005,
+        "timestamp": "5.005 seconds from video start"
+    },
+    {
+        "frame": "frame_152.jpg",
+        "frame_number": 152,
+        "elapsed_seconds": 5.038,
+        "timestamp": "5.038 seconds from video start"
+    },
+    {
+        "frame": "frame_153.jpg",
+        "frame_number": 153,
+        "elapsed_seconds": 5.072,
+        "timestamp": "5.072 seconds from video start"
+    },
+    {
+        "frame": "frame_154.jpg",
+        "frame_number": 154,
+        "elapsed_seconds": 5.105,
+        "timestamp": "5.105 seconds from video start"
+    },
+    {
+        "frame": "frame_155.jpg",
+        "frame_number": 155,
+        "elapsed_seconds": 5.138,
+        "timestamp": "5.138 seconds from video start"
+    },
+    {
+        "frame": "frame_156.jpg",
+        "frame_number": 156,
+        "elapsed_seconds": 5.172,
+        "timestamp": "5.172 seconds from video start"
+    },
+    {
+        "frame": "frame_157.jpg",
+        "frame_number": 157,
+        "elapsed_seconds": 5.205,
+        "timestamp": "5.205 seconds from video start"
+    },
+    {
+        "frame": "frame_158.jpg",
+        "frame_number": 158,
+        "elapsed_seconds": 5.239,
+        "timestamp": "5.239 seconds from video start"
+    },
+    {
+        "frame": "frame_159.jpg",
+        "frame_number": 159,
+        "elapsed_seconds": 5.272,
+        "timestamp": "5.272 seconds from video start"
+    },
+    {
+        "frame": "frame_160.jpg",
+        "frame_number": 160,
+        "elapsed_seconds": 5.305,
+        "timestamp": "5.305 seconds from video start"
+    },
+    {
+        "frame": "frame_161.jpg",
+        "frame_number": 161,
+        "elapsed_seconds": 5.339,
+        "timestamp": "5.339 seconds from video start"
+    },
+    {
+        "frame": "frame_162.jpg",
+        "frame_number": 162,
+        "elapsed_seconds": 5.372,
+        "timestamp": "5.372 seconds from video start"
+    },
+    {
+        "frame": "frame_163.jpg",
+        "frame_number": 163,
+        "elapsed_seconds": 5.405,
+        "timestamp": "5.405 seconds from video start"
+    },
+    {
+        "frame": "frame_164.jpg",
+        "frame_number": 164,
+        "elapsed_seconds": 5.439,
+        "timestamp": "5.439 seconds from video start"
+    },
+    {
+        "frame": "frame_165.jpg",
+        "frame_number": 165,
+        "elapsed_seconds": 5.472,
+        "timestamp": "5.472 seconds from video start"
+    },
+    {
+        "frame": "frame_166.jpg",
+        "frame_number": 166,
+        "elapsed_seconds": 5.506,
+        "timestamp": "5.506 seconds from video start"
+    },
+    {
+        "frame": "frame_167.jpg",
+        "frame_number": 167,
+        "elapsed_seconds": 5.539,
+        "timestamp": "5.539 seconds from video start"
+    },
+    {
+        "frame": "frame_168.jpg",
+        "frame_number": 168,
+        "elapsed_seconds": 5.572,
+        "timestamp": "5.572 seconds from video start"
+    },
+    {
+        "frame": "frame_169.jpg",
+        "frame_number": 169,
+        "elapsed_seconds": 5.606,
+        "timestamp": "5.606 seconds from video start"
+    },
+    {
+        "frame": "frame_170.jpg",
+        "frame_number": 170,
+        "elapsed_seconds": 5.639,
+        "timestamp": "5.639 seconds from video start"
+    },
+    {
+        "frame": "frame_171.jpg",
+        "frame_number": 171,
+        "elapsed_seconds": 5.672,
+        "timestamp": "5.672 seconds from video start"
+    },
+    {
+        "frame": "frame_172.jpg",
+        "frame_number": 172,
+        "elapsed_seconds": 5.706,
+        "timestamp": "5.706 seconds from video start"
+    },
+    {
+        "frame": "frame_173.jpg",
+        "frame_number": 173,
+        "elapsed_seconds": 5.739,
+        "timestamp": "5.739 seconds from video start"
+    },
+    {
+        "frame": "frame_174.jpg",
+        "frame_number": 174,
+        "elapsed_seconds": 5.772,
+        "timestamp": "5.772 seconds from video start"
+    },
+    {
+        "frame": "frame_175.jpg",
+        "frame_number": 175,
+        "elapsed_seconds": 5.806,
+        "timestamp": "5.806 seconds from video start"
+    },
+    {
+        "frame": "frame_176.jpg",
+        "frame_number": 176,
+        "elapsed_seconds": 5.839,
+        "timestamp": "5.839 seconds from video start"
+    },
+    {
+        "frame": "frame_177.jpg",
+        "frame_number": 177,
+        "elapsed_seconds": 5.873,
+        "timestamp": "5.873 seconds from video start"
+    },
+    {
+        "frame": "frame_178.jpg",
+        "frame_number": 178,
+        "elapsed_seconds": 5.906,
+        "timestamp": "5.906 seconds from video start"
+    },
+    {
+        "frame": "frame_179.jpg",
+        "frame_number": 179,
+        "elapsed_seconds": 5.939,
+        "timestamp": "5.939 seconds from video start"
+    },
+    {
+        "frame": "frame_180.jpg",
+        "frame_number": 180,
+        "elapsed_seconds": 5.973,
+        "timestamp": "5.973 seconds from video start"
+    },
+    {
+        "frame": "frame_181.jpg",
+        "frame_number": 181,
+        "elapsed_seconds": 6.006,
+        "timestamp": "6.006 seconds from video start"
+    },
+    {
+        "frame": "frame_182.jpg",
+        "frame_number": 182,
+        "elapsed_seconds": 6.039,
+        "timestamp": "6.039 seconds from video start"
+    },
+    {
+        "frame": "frame_183.jpg",
+        "frame_number": 183,
+        "elapsed_seconds": 6.073,
+        "timestamp": "6.073 seconds from video start"
+    },
+    {
+        "frame": "frame_184.jpg",
+        "frame_number": 184,
+        "elapsed_seconds": 6.106,
+        "timestamp": "6.106 seconds from video start"
+    },
+    {
+        "frame": "frame_185.jpg",
+        "frame_number": 185,
+        "elapsed_seconds": 6.139,
+        "timestamp": "6.139 seconds from video start"
+    },
+    {
+        "frame": "frame_186.jpg",
+        "frame_number": 186,
+        "elapsed_seconds": 6.173,
+        "timestamp": "6.173 seconds from video start"
+    },
+    {
+        "frame": "frame_187.jpg",
+        "frame_number": 187,
+        "elapsed_seconds": 6.206,
+        "timestamp": "6.206 seconds from video start"
+    },
+    {
+        "frame": "frame_188.jpg",
+        "frame_number": 188,
+        "elapsed_seconds": 6.24,
+        "timestamp": "6.240 seconds from video start"
+    },
+    {
+        "frame": "frame_189.jpg",
+        "frame_number": 189,
+        "elapsed_seconds": 6.273,
+        "timestamp": "6.273 seconds from video start"
+    },
+    {
+        "frame": "frame_190.jpg",
+        "frame_number": 190,
+        "elapsed_seconds": 6.306,
+        "timestamp": "6.306 seconds from video start"
+    },
+    {
+        "frame": "frame_191.jpg",
+        "frame_number": 191,
+        "elapsed_seconds": 6.34,
+        "timestamp": "6.340 seconds from video start"
+    },
+    {
+        "frame": "frame_192.jpg",
+        "frame_number": 192,
+        "elapsed_seconds": 6.373,
+        "timestamp": "6.373 seconds from video start"
+    },
+    {
+        "frame": "frame_193.jpg",
+        "frame_number": 193,
+        "elapsed_seconds": 6.406,
+        "timestamp": "6.406 seconds from video start"
+    },
+    {
+        "frame": "frame_194.jpg",
+        "frame_number": 194,
+        "elapsed_seconds": 6.44,
+        "timestamp": "6.440 seconds from video start"
+    },
+    {
+        "frame": "frame_195.jpg",
+        "frame_number": 195,
+        "elapsed_seconds": 6.473,
+        "timestamp": "6.473 seconds from video start"
+    },
+    {
+        "frame": "frame_196.jpg",
+        "frame_number": 196,
+        "elapsed_seconds": 6.506,
+        "timestamp": "6.506 seconds from video start"
+    },
+    {
+        "frame": "frame_197.jpg",
+        "frame_number": 197,
+        "elapsed_seconds": 6.54,
+        "timestamp": "6.540 seconds from video start"
+    },
+    {
+        "frame": "frame_198.jpg",
+        "frame_number": 198,
+        "elapsed_seconds": 6.573,
+        "timestamp": "6.573 seconds from video start"
+    },
+    {
+        "frame": "frame_199.jpg",
+        "frame_number": 199,
+        "elapsed_seconds": 6.607,
+        "timestamp": "6.607 seconds from video start"
+    },
+    {
+        "frame": "frame_200.jpg",
+        "frame_number": 200,
+        "elapsed_seconds": 6.64,
+        "timestamp": "6.640 seconds from video start"
+    },
+    {
+        "frame": "frame_201.jpg",
+        "frame_number": 201,
+        "elapsed_seconds": 6.673,
+        "timestamp": "6.673 seconds from video start"
+    },
+    {
+        "frame": "frame_202.jpg",
+        "frame_number": 202,
+        "elapsed_seconds": 6.707,
+        "timestamp": "6.707 seconds from video start"
+    },
+    {
+        "frame": "frame_203.jpg",
+        "frame_number": 203,
+        "elapsed_seconds": 6.74,
+        "timestamp": "6.740 seconds from video start"
+    },
+    {
+        "frame": "frame_204.jpg",
+        "frame_number": 204,
+        "elapsed_seconds": 6.773,
+        "timestamp": "6.773 seconds from video start"
+    },
+    {
+        "frame": "frame_205.jpg",
+        "frame_number": 205,
+        "elapsed_seconds": 6.807,
+        "timestamp": "6.807 seconds from video start"
+    },
+    {
+        "frame": "frame_206.jpg",
+        "frame_number": 206,
+        "elapsed_seconds": 6.84,
+        "timestamp": "6.840 seconds from video start"
+    },
+    {
+        "frame": "frame_207.jpg",
+        "frame_number": 207,
+        "elapsed_seconds": 6.874,
+        "timestamp": "6.874 seconds from video start"
+    },
+    {
+        "frame": "frame_208.jpg",
+        "frame_number": 208,
+        "elapsed_seconds": 6.907,
+        "timestamp": "6.907 seconds from video start"
+    },
+    {
+        "frame": "frame_209.jpg",
+        "frame_number": 209,
+        "elapsed_seconds": 6.94,
+        "timestamp": "6.940 seconds from video start"
+    },
+    {
+        "frame": "frame_210.jpg",
+        "frame_number": 210,
+        "elapsed_seconds": 6.974,
+        "timestamp": "6.974 seconds from video start"
+    },
+    {
+        "frame": "frame_211.jpg",
+        "frame_number": 211,
+        "elapsed_seconds": 7.007,
+        "timestamp": "7.007 seconds from video start"
+    },
+    {
+        "frame": "frame_212.jpg",
+        "frame_number": 212,
+        "elapsed_seconds": 7.04,
+        "timestamp": "7.040 seconds from video start"
+    },
+    {
+        "frame": "frame_213.jpg",
+        "frame_number": 213,
+        "elapsed_seconds": 7.074,
+        "timestamp": "7.074 seconds from video start"
+    },
+    {
+        "frame": "frame_214.jpg",
+        "frame_number": 214,
+        "elapsed_seconds": 7.107,
+        "timestamp": "7.107 seconds from video start"
+    },
+    {
+        "frame": "frame_215.jpg",
+        "frame_number": 215,
+        "elapsed_seconds": 7.14,
+        "timestamp": "7.140 seconds from video start"
+    },
+    {
+        "frame": "frame_216.jpg",
+        "frame_number": 216,
+        "elapsed_seconds": 7.174,
+        "timestamp": "7.174 seconds from video start"
+    },
+    {
+        "frame": "frame_217.jpg",
+        "frame_number": 217,
+        "elapsed_seconds": 7.207,
+        "timestamp": "7.207 seconds from video start"
+    },
+    {
+        "frame": "frame_218.jpg",
+        "frame_number": 218,
+        "elapsed_seconds": 7.241,
+        "timestamp": "7.241 seconds from video start"
+    },
+    {
+        "frame": "frame_219.jpg",
+        "frame_number": 219,
+        "elapsed_seconds": 7.274,
+        "timestamp": "7.274 seconds from video start"
+    },
+    {
+        "frame": "frame_220.jpg",
+        "frame_number": 220,
+        "elapsed_seconds": 7.307,
+        "timestamp": "7.307 seconds from video start"
+    },
+    {
+        "frame": "frame_221.jpg",
+        "frame_number": 221,
+        "elapsed_seconds": 7.341,
+        "timestamp": "7.341 seconds from video start"
+    },
+    {
+        "frame": "frame_222.jpg",
+        "frame_number": 222,
+        "elapsed_seconds": 7.374,
+        "timestamp": "7.374 seconds from video start"
+    },
+    {
+        "frame": "frame_223.jpg",
+        "frame_number": 223,
+        "elapsed_seconds": 7.407,
+        "timestamp": "7.407 seconds from video start"
+    },
+    {
+        "frame": "frame_224.jpg",
+        "frame_number": 224,
+        "elapsed_seconds": 7.441,
+        "timestamp": "7.441 seconds from video start"
+    },
+    {
+        "frame": "frame_225.jpg",
+        "frame_number": 225,
+        "elapsed_seconds": 7.474,
+        "timestamp": "7.474 seconds from video start"
+    },
+    {
+        "frame": "frame_226.jpg",
+        "frame_number": 226,
+        "elapsed_seconds": 7.508,
+        "timestamp": "7.508 seconds from video start"
+    },
+    {
+        "frame": "frame_227.jpg",
+        "frame_number": 227,
+        "elapsed_seconds": 7.541,
+        "timestamp": "7.541 seconds from video start"
+    },
+    {
+        "frame": "frame_228.jpg",
+        "frame_number": 228,
+        "elapsed_seconds": 7.574,
+        "timestamp": "7.574 seconds from video start"
+    },
+    {
+        "frame": "frame_229.jpg",
+        "frame_number": 229,
+        "elapsed_seconds": 7.608,
+        "timestamp": "7.608 seconds from video start"
+    },
+    {
+        "frame": "frame_230.jpg",
+        "frame_number": 230,
+        "elapsed_seconds": 7.641,
+        "timestamp": "7.641 seconds from video start"
+    },
+    {
+        "frame": "frame_231.jpg",
+        "frame_number": 231,
+        "elapsed_seconds": 7.674,
+        "timestamp": "7.674 seconds from video start"
+    },
+    {
+        "frame": "frame_232.jpg",
+        "frame_number": 232,
+        "elapsed_seconds": 7.708,
+        "timestamp": "7.708 seconds from video start"
+    },
+    {
+        "frame": "frame_233.jpg",
+        "frame_number": 233,
+        "elapsed_seconds": 7.741,
+        "timestamp": "7.741 seconds from video start"
+    },
+    {
+        "frame": "frame_234.jpg",
+        "frame_number": 234,
+        "elapsed_seconds": 7.774,
+        "timestamp": "7.774 seconds from video start"
+    },
+    {
+        "frame": "frame_235.jpg",
+        "frame_number": 235,
+        "elapsed_seconds": 7.808,
+        "timestamp": "7.808 seconds from video start"
+    },
+    {
+        "frame": "frame_236.jpg",
+        "frame_number": 236,
+        "elapsed_seconds": 7.841,
+        "timestamp": "7.841 seconds from video start"
+    },
+    {
+        "frame": "frame_237.jpg",
+        "frame_number": 237,
+        "elapsed_seconds": 7.875,
+        "timestamp": "7.875 seconds from video start"
+    },
+    {
+        "frame": "frame_238.jpg",
+        "frame_number": 238,
+        "elapsed_seconds": 7.908,
+        "timestamp": "7.908 seconds from video start"
+    },
+    {
+        "frame": "frame_239.jpg",
+        "frame_number": 239,
+        "elapsed_seconds": 7.941,
+        "timestamp": "7.941 seconds from video start"
+    },
+    {
+        "frame": "frame_240.jpg",
+        "frame_number": 240,
+        "elapsed_seconds": 7.975,
+        "timestamp": "7.975 seconds from video start"
+    },
+    {
+        "frame": "frame_241.jpg",
+        "frame_number": 241,
+        "elapsed_seconds": 8.008,
+        "timestamp": "8.008 seconds from video start"
+    },
+    {
+        "frame": "frame_242.jpg",
+        "frame_number": 242,
+        "elapsed_seconds": 8.041,
+        "timestamp": "8.041 seconds from video start"
+    },
+    {
+        "frame": "frame_243.jpg",
+        "frame_number": 243,
+        "elapsed_seconds": 8.075,
+        "timestamp": "8.075 seconds from video start"
+    },
+    {
+        "frame": "frame_244.jpg",
+        "frame_number": 244,
+        "elapsed_seconds": 8.108,
+        "timestamp": "8.108 seconds from video start"
+    },
+    {
+        "frame": "frame_245.jpg",
+        "frame_number": 245,
+        "elapsed_seconds": 8.141,
+        "timestamp": "8.141 seconds from video start"
+    },
+    {
+        "frame": "frame_246.jpg",
+        "frame_number": 246,
+        "elapsed_seconds": 8.175,
+        "timestamp": "8.175 seconds from video start"
+    },
+    {
+        "frame": "frame_247.jpg",
+        "frame_number": 247,
+        "elapsed_seconds": 8.208,
+        "timestamp": "8.208 seconds from video start"
+    },
+    {
+        "frame": "frame_248.jpg",
+        "frame_number": 248,
+        "elapsed_seconds": 8.242,
+        "timestamp": "8.242 seconds from video start"
+    },
+    {
+        "frame": "frame_249.jpg",
+        "frame_number": 249,
+        "elapsed_seconds": 8.275,
+        "timestamp": "8.275 seconds from video start"
+    },
+    {
+        "frame": "frame_250.jpg",
+        "frame_number": 250,
+        "elapsed_seconds": 8.308,
+        "timestamp": "8.308 seconds from video start"
+    },
+    {
+        "frame": "frame_251.jpg",
+        "frame_number": 251,
+        "elapsed_seconds": 8.342,
+        "timestamp": "8.342 seconds from video start"
+    },
+    {
+        "frame": "frame_252.jpg",
+        "frame_number": 252,
+        "elapsed_seconds": 8.375,
+        "timestamp": "8.375 seconds from video start"
+    },
+    {
+        "frame": "frame_253.jpg",
+        "frame_number": 253,
+        "elapsed_seconds": 8.408,
+        "timestamp": "8.408 seconds from video start"
+    },
+    {
+        "frame": "frame_254.jpg",
+        "frame_number": 254,
+        "elapsed_seconds": 8.442,
+        "timestamp": "8.442 seconds from video start"
+    },
+    {
+        "frame": "frame_255.jpg",
+        "frame_number": 255,
+        "elapsed_seconds": 8.475,
+        "timestamp": "8.475 seconds from video start"
+    },
+    {
+        "frame": "frame_256.jpg",
+        "frame_number": 256,
+        "elapsed_seconds": 8.508,
+        "timestamp": "8.508 seconds from video start"
+    },
+    {
+        "frame": "frame_257.jpg",
+        "frame_number": 257,
+        "elapsed_seconds": 8.542,
+        "timestamp": "8.542 seconds from video start"
+    },
+    {
+        "frame": "frame_258.jpg",
+        "frame_number": 258,
+        "elapsed_seconds": 8.575,
+        "timestamp": "8.575 seconds from video start"
+    },
+    {
+        "frame": "frame_259.jpg",
+        "frame_number": 259,
+        "elapsed_seconds": 8.609,
+        "timestamp": "8.609 seconds from video start"
+    },
+    {
+        "frame": "frame_260.jpg",
+        "frame_number": 260,
+        "elapsed_seconds": 8.642,
+        "timestamp": "8.642 seconds from video start"
+    },
+    {
+        "frame": "frame_261.jpg",
+        "frame_number": 261,
+        "elapsed_seconds": 8.675,
+        "timestamp": "8.675 seconds from video start"
+    },
+    {
+        "frame": "frame_262.jpg",
+        "frame_number": 262,
+        "elapsed_seconds": 8.709,
+        "timestamp": "8.709 seconds from video start"
+    },
+    {
+        "frame": "frame_263.jpg",
+        "frame_number": 263,
+        "elapsed_seconds": 8.742,
+        "timestamp": "8.742 seconds from video start"
+    },
+    {
+        "frame": "frame_264.jpg",
+        "frame_number": 264,
+        "elapsed_seconds": 8.775,
+        "timestamp": "8.775 seconds from video start"
+    },
+    {
+        "frame": "frame_265.jpg",
+        "frame_number": 265,
+        "elapsed_seconds": 8.809,
+        "timestamp": "8.809 seconds from video start"
+    },
+    {
+        "frame": "frame_266.jpg",
+        "frame_number": 266,
+        "elapsed_seconds": 8.842,
+        "timestamp": "8.842 seconds from video start"
+    },
+    {
+        "frame": "frame_267.jpg",
+        "frame_number": 267,
+        "elapsed_seconds": 8.876,
+        "timestamp": "8.876 seconds from video start"
+    },
+    {
+        "frame": "frame_268.jpg",
+        "frame_number": 268,
+        "elapsed_seconds": 8.909,
+        "timestamp": "8.909 seconds from video start"
+    },
+    {
+        "frame": "frame_269.jpg",
+        "frame_number": 269,
+        "elapsed_seconds": 8.942,
+        "timestamp": "8.942 seconds from video start"
+    },
+    {
+        "frame": "frame_270.jpg",
+        "frame_number": 270,
+        "elapsed_seconds": 8.976,
+        "timestamp": "8.976 seconds from video start"
+    },
+    {
+        "frame": "frame_271.jpg",
+        "frame_number": 271,
+        "elapsed_seconds": 9.009,
+        "timestamp": "9.009 seconds from video start"
+    },
+    {
+        "frame": "frame_272.jpg",
+        "frame_number": 272,
+        "elapsed_seconds": 9.042,
+        "timestamp": "9.042 seconds from video start"
+    },
+    {
+        "frame": "frame_273.jpg",
+        "frame_number": 273,
+        "elapsed_seconds": 9.076,
+        "timestamp": "9.076 seconds from video start"
+    },
+    {
+        "frame": "frame_274.jpg",
+        "frame_number": 274,
+        "elapsed_seconds": 9.109,
+        "timestamp": "9.109 seconds from video start"
+    },
+    {
+        "frame": "frame_275.jpg",
+        "frame_number": 275,
+        "elapsed_seconds": 9.142,
+        "timestamp": "9.142 seconds from video start"
+    },
+    {
+        "frame": "frame_276.jpg",
+        "frame_number": 276,
+        "elapsed_seconds": 9.176,
+        "timestamp": "9.176 seconds from video start"
+    },
+    {
+        "frame": "frame_277.jpg",
+        "frame_number": 277,
+        "elapsed_seconds": 9.209,
+        "timestamp": "9.209 seconds from video start"
+    },
+    {
+        "frame": "frame_278.jpg",
+        "frame_number": 278,
+        "elapsed_seconds": 9.243,
+        "timestamp": "9.243 seconds from video start"
+    },
+    {
+        "frame": "frame_279.jpg",
+        "frame_number": 279,
+        "elapsed_seconds": 9.276,
+        "timestamp": "9.276 seconds from video start"
+    },
+    {
+        "frame": "frame_280.jpg",
+        "frame_number": 280,
+        "elapsed_seconds": 9.309,
+        "timestamp": "9.309 seconds from video start"
+    },
+    {
+        "frame": "frame_281.jpg",
+        "frame_number": 281,
+        "elapsed_seconds": 9.343,
+        "timestamp": "9.343 seconds from video start"
+    },
+    {
+        "frame": "frame_282.jpg",
+        "frame_number": 282,
+        "elapsed_seconds": 9.376,
+        "timestamp": "9.376 seconds from video start"
+    },
+    {
+        "frame": "frame_283.jpg",
+        "frame_number": 283,
+        "elapsed_seconds": 9.409,
+        "timestamp": "9.409 seconds from video start"
+    },
+    {
+        "frame": "frame_284.jpg",
+        "frame_number": 284,
+        "elapsed_seconds": 9.443,
+        "timestamp": "9.443 seconds from video start"
+    },
+    {
+        "frame": "frame_285.jpg",
+        "frame_number": 285,
+        "elapsed_seconds": 9.476,
+        "timestamp": "9.476 seconds from video start"
+    },
+    {
+        "frame": "frame_286.jpg",
+        "frame_number": 286,
+        "elapsed_seconds": 9.51,
+        "timestamp": "9.510 seconds from video start"
+    },
+    {
+        "frame": "frame_287.jpg",
+        "frame_number": 287,
+        "elapsed_seconds": 9.543,
+        "timestamp": "9.543 seconds from video start"
+    },
+    {
+        "frame": "frame_288.jpg",
+        "frame_number": 288,
+        "elapsed_seconds": 9.576,
+        "timestamp": "9.576 seconds from video start"
+    },
+    {
+        "frame": "frame_289.jpg",
+        "frame_number": 289,
+        "elapsed_seconds": 9.61,
+        "timestamp": "9.610 seconds from video start"
+    },
+    {
+        "frame": "frame_290.jpg",
+        "frame_number": 290,
+        "elapsed_seconds": 9.643,
+        "timestamp": "9.643 seconds from video start"
+    },
+    {
+        "frame": "frame_291.jpg",
+        "frame_number": 291,
+        "elapsed_seconds": 9.676,
+        "timestamp": "9.676 seconds from video start"
+    },
+    {
+        "frame": "frame_292.jpg",
+        "frame_number": 292,
+        "elapsed_seconds": 9.71,
+        "timestamp": "9.710 seconds from video start"
+    },
+    {
+        "frame": "frame_293.jpg",
+        "frame_number": 293,
+        "elapsed_seconds": 9.743,
+        "timestamp": "9.743 seconds from video start"
+    },
+    {
+        "frame": "frame_294.jpg",
+        "frame_number": 294,
+        "elapsed_seconds": 9.776,
+        "timestamp": "9.776 seconds from video start"
+    },
+    {
+        "frame": "frame_295.jpg",
+        "frame_number": 295,
+        "elapsed_seconds": 9.81,
+        "timestamp": "9.810 seconds from video start"
+    },
+    {
+        "frame": "frame_296.jpg",
+        "frame_number": 296,
+        "elapsed_seconds": 9.843,
+        "timestamp": "9.843 seconds from video start"
+    },
+    {
+        "frame": "frame_297.jpg",
+        "frame_number": 297,
+        "elapsed_seconds": 9.877,
+        "timestamp": "9.877 seconds from video start"
+    },
+    {
+        "frame": "frame_298.jpg",
+        "frame_number": 298,
+        "elapsed_seconds": 9.91,
+        "timestamp": "9.910 seconds from video start"
+    },
+    {
+        "frame": "frame_299.jpg",
+        "frame_number": 299,
+        "elapsed_seconds": 9.943,
+        "timestamp": "9.943 seconds from video start"
+    },
+    {
+        "frame": "frame_300.jpg",
+        "frame_number": 300,
+        "elapsed_seconds": 9.977,
+        "timestamp": "9.977 seconds from video start"
+    },
+    {
+        "frame": "frame_301.jpg",
+        "frame_number": 301,
+        "elapsed_seconds": 10.01,
+        "timestamp": "10.010 seconds from video start"
+    },
+    {
+        "frame": "frame_302.jpg",
+        "frame_number": 302,
+        "elapsed_seconds": 10.043,
+        "timestamp": "10.043 seconds from video start"
+    },
+    {
+        "frame": "frame_303.jpg",
+        "frame_number": 303,
+        "elapsed_seconds": 10.077,
+        "timestamp": "10.077 seconds from video start"
+    },
+    {
+        "frame": "frame_304.jpg",
+        "frame_number": 304,
+        "elapsed_seconds": 10.11,
+        "timestamp": "10.110 seconds from video start"
+    },
+    {
+        "frame": "frame_305.jpg",
+        "frame_number": 305,
+        "elapsed_seconds": 10.143,
+        "timestamp": "10.143 seconds from video start"
+    },
+    {
+        "frame": "frame_306.jpg",
+        "frame_number": 306,
+        "elapsed_seconds": 10.177,
+        "timestamp": "10.177 seconds from video start"
+    },
+    {
+        "frame": "frame_307.jpg",
+        "frame_number": 307,
+        "elapsed_seconds": 10.21,
+        "timestamp": "10.210 seconds from video start"
+    },
+    {
+        "frame": "frame_308.jpg",
+        "frame_number": 308,
+        "elapsed_seconds": 10.244,
+        "timestamp": "10.244 seconds from video start"
+    },
+    {
+        "frame": "frame_309.jpg",
+        "frame_number": 309,
+        "elapsed_seconds": 10.277,
+        "timestamp": "10.277 seconds from video start"
+    },
+    {
+        "frame": "frame_310.jpg",
+        "frame_number": 310,
+        "elapsed_seconds": 10.31,
+        "timestamp": "10.310 seconds from video start"
+    },
+    {
+        "frame": "frame_311.jpg",
+        "frame_number": 311,
+        "elapsed_seconds": 10.344,
+        "timestamp": "10.344 seconds from video start"
+    },
+    {
+        "frame": "frame_312.jpg",
+        "frame_number": 312,
+        "elapsed_seconds": 10.377,
+        "timestamp": "10.377 seconds from video start"
+    },
+    {
+        "frame": "frame_313.jpg",
+        "frame_number": 313,
+        "elapsed_seconds": 10.41,
+        "timestamp": "10.410 seconds from video start"
+    },
+    {
+        "frame": "frame_314.jpg",
+        "frame_number": 314,
+        "elapsed_seconds": 10.444,
+        "timestamp": "10.444 seconds from video start"
+    },
+    {
+        "frame": "frame_315.jpg",
+        "frame_number": 315,
+        "elapsed_seconds": 10.477,
+        "timestamp": "10.477 seconds from video start"
+    },
+    {
+        "frame": "frame_316.jpg",
+        "frame_number": 316,
+        "elapsed_seconds": 10.511,
+        "timestamp": "10.511 seconds from video start"
+    },
+    {
+        "frame": "frame_317.jpg",
+        "frame_number": 317,
+        "elapsed_seconds": 10.544,
+        "timestamp": "10.544 seconds from video start"
+    },
+    {
+        "frame": "frame_318.jpg",
+        "frame_number": 318,
+        "elapsed_seconds": 10.577,
+        "timestamp": "10.577 seconds from video start"
+    },
+    {
+        "frame": "frame_319.jpg",
+        "frame_number": 319,
+        "elapsed_seconds": 10.611,
+        "timestamp": "10.611 seconds from video start"
+    },
+    {
+        "frame": "frame_320.jpg",
+        "frame_number": 320,
+        "elapsed_seconds": 10.644,
+        "timestamp": "10.644 seconds from video start"
+    },
+    {
+        "frame": "frame_321.jpg",
+        "frame_number": 321,
+        "elapsed_seconds": 10.677,
+        "timestamp": "10.677 seconds from video start"
+    },
+    {
+        "frame": "frame_322.jpg",
+        "frame_number": 322,
+        "elapsed_seconds": 10.711,
+        "timestamp": "10.711 seconds from video start"
+    },
+    {
+        "frame": "frame_323.jpg",
+        "frame_number": 323,
+        "elapsed_seconds": 10.744,
+        "timestamp": "10.744 seconds from video start"
+    },
+    {
+        "frame": "frame_324.jpg",
+        "frame_number": 324,
+        "elapsed_seconds": 10.777,
+        "timestamp": "10.777 seconds from video start"
+    },
+    {
+        "frame": "frame_325.jpg",
+        "frame_number": 325,
+        "elapsed_seconds": 10.811,
+        "timestamp": "10.811 seconds from video start"
+    },
+    {
+        "frame": "frame_326.jpg",
+        "frame_number": 326,
+        "elapsed_seconds": 10.844,
+        "timestamp": "10.844 seconds from video start"
+    },
+    {
+        "frame": "frame_327.jpg",
+        "frame_number": 327,
+        "elapsed_seconds": 10.878,
+        "timestamp": "10.878 seconds from video start"
+    },
+    {
+        "frame": "frame_328.jpg",
+        "frame_number": 328,
+        "elapsed_seconds": 10.911,
+        "timestamp": "10.911 seconds from video start"
+    },
+    {
+        "frame": "frame_329.jpg",
+        "frame_number": 329,
+        "elapsed_seconds": 10.944,
+        "timestamp": "10.944 seconds from video start"
+    },
+    {
+        "frame": "frame_330.jpg",
+        "frame_number": 330,
+        "elapsed_seconds": 10.978,
+        "timestamp": "10.978 seconds from video start"
+    },
+    {
+        "frame": "frame_331.jpg",
+        "frame_number": 331,
+        "elapsed_seconds": 11.011,
+        "timestamp": "11.011 seconds from video start"
+    },
+    {
+        "frame": "frame_332.jpg",
+        "frame_number": 332,
+        "elapsed_seconds": 11.044,
+        "timestamp": "11.044 seconds from video start"
+    },
+    {
+        "frame": "frame_333.jpg",
+        "frame_number": 333,
+        "elapsed_seconds": 11.078,
+        "timestamp": "11.078 seconds from video start"
+    },
+    {
+        "frame": "frame_334.jpg",
+        "frame_number": 334,
+        "elapsed_seconds": 11.111,
+        "timestamp": "11.111 seconds from video start"
+    },
+    {
+        "frame": "frame_335.jpg",
+        "frame_number": 335,
+        "elapsed_seconds": 11.144,
+        "timestamp": "11.144 seconds from video start"
+    },
+    {
+        "frame": "frame_336.jpg",
+        "frame_number": 336,
+        "elapsed_seconds": 11.178,
+        "timestamp": "11.178 seconds from video start"
+    },
+    {
+        "frame": "frame_337.jpg",
+        "frame_number": 337,
+        "elapsed_seconds": 11.211,
+        "timestamp": "11.211 seconds from video start"
+    },
+    {
+        "frame": "frame_338.jpg",
+        "frame_number": 338,
+        "elapsed_seconds": 11.245,
+        "timestamp": "11.245 seconds from video start"
+    },
+    {
+        "frame": "frame_339.jpg",
+        "frame_number": 339,
+        "elapsed_seconds": 11.278,
+        "timestamp": "11.278 seconds from video start"
+    },
+    {
+        "frame": "frame_340.jpg",
+        "frame_number": 340,
+        "elapsed_seconds": 11.311,
+        "timestamp": "11.311 seconds from video start"
+    },
+    {
+        "frame": "frame_341.jpg",
+        "frame_number": 341,
+        "elapsed_seconds": 11.345,
+        "timestamp": "11.345 seconds from video start"
+    },
+    {
+        "frame": "frame_342.jpg",
+        "frame_number": 342,
+        "elapsed_seconds": 11.378,
+        "timestamp": "11.378 seconds from video start"
+    },
+    {
+        "frame": "frame_343.jpg",
+        "frame_number": 343,
+        "elapsed_seconds": 11.411,
+        "timestamp": "11.411 seconds from video start"
+    },
+    {
+        "frame": "frame_344.jpg",
+        "frame_number": 344,
+        "elapsed_seconds": 11.445,
+        "timestamp": "11.445 seconds from video start"
+    },
+    {
+        "frame": "frame_345.jpg",
+        "frame_number": 345,
+        "elapsed_seconds": 11.478,
+        "timestamp": "11.478 seconds from video start"
+    },
+    {
+        "frame": "frame_346.jpg",
+        "frame_number": 346,
+        "elapsed_seconds": 11.511,
+        "timestamp": "11.511 seconds from video start"
+    },
+    {
+        "frame": "frame_347.jpg",
+        "frame_number": 347,
+        "elapsed_seconds": 11.545,
+        "timestamp": "11.545 seconds from video start"
+    },
+    {
+        "frame": "frame_348.jpg",
+        "frame_number": 348,
+        "elapsed_seconds": 11.578,
+        "timestamp": "11.578 seconds from video start"
+    },
+    {
+        "frame": "frame_349.jpg",
+        "frame_number": 349,
+        "elapsed_seconds": 11.612,
+        "timestamp": "11.612 seconds from video start"
+    },
+    {
+        "frame": "frame_350.jpg",
+        "frame_number": 350,
+        "elapsed_seconds": 11.645,
+        "timestamp": "11.645 seconds from video start"
+    },
+    {
+        "frame": "frame_351.jpg",
+        "frame_number": 351,
+        "elapsed_seconds": 11.678,
+        "timestamp": "11.678 seconds from video start"
+    },
+    {
+        "frame": "frame_352.jpg",
+        "frame_number": 352,
+        "elapsed_seconds": 11.712,
+        "timestamp": "11.712 seconds from video start"
+    },
+    {
+        "frame": "frame_353.jpg",
+        "frame_number": 353,
+        "elapsed_seconds": 11.745,
+        "timestamp": "11.745 seconds from video start"
+    },
+    {
+        "frame": "frame_354.jpg",
+        "frame_number": 354,
+        "elapsed_seconds": 11.778,
+        "timestamp": "11.778 seconds from video start"
+    },
+    {
+        "frame": "frame_355.jpg",
+        "frame_number": 355,
+        "elapsed_seconds": 11.812,
+        "timestamp": "11.812 seconds from video start"
+    },
+    {
+        "frame": "frame_356.jpg",
+        "frame_number": 356,
+        "elapsed_seconds": 11.845,
+        "timestamp": "11.845 seconds from video start"
+    },
+    {
+        "frame": "frame_357.jpg",
+        "frame_number": 357,
+        "elapsed_seconds": 11.879,
+        "timestamp": "11.879 seconds from video start"
+    },
+    {
+        "frame": "frame_358.jpg",
+        "frame_number": 358,
+        "elapsed_seconds": 11.912,
+        "timestamp": "11.912 seconds from video start"
+    },
+    {
+        "frame": "frame_359.jpg",
+        "frame_number": 359,
+        "elapsed_seconds": 11.945,
+        "timestamp": "11.945 seconds from video start"
+    },
+    {
+        "frame": "frame_360.jpg",
+        "frame_number": 360,
+        "elapsed_seconds": 11.979,
+        "timestamp": "11.979 seconds from video start"
+    },
+    {
+        "frame": "frame_361.jpg",
+        "frame_number": 361,
+        "elapsed_seconds": 12.012,
+        "timestamp": "12.012 seconds from video start"
+    },
+    {
+        "frame": "frame_362.jpg",
+        "frame_number": 362,
+        "elapsed_seconds": 12.045,
+        "timestamp": "12.045 seconds from video start"
+    },
+    {
+        "frame": "frame_363.jpg",
+        "frame_number": 363,
+        "elapsed_seconds": 12.079,
+        "timestamp": "12.079 seconds from video start"
+    },
+    {
+        "frame": "frame_364.jpg",
+        "frame_number": 364,
+        "elapsed_seconds": 12.112,
+        "timestamp": "12.112 seconds from video start"
+    },
+    {
+        "frame": "frame_365.jpg",
+        "frame_number": 365,
+        "elapsed_seconds": 12.145,
+        "timestamp": "12.145 seconds from video start"
+    },
+    {
+        "frame": "frame_366.jpg",
+        "frame_number": 366,
+        "elapsed_seconds": 12.179,
+        "timestamp": "12.179 seconds from video start"
+    },
+    {
+        "frame": "frame_367.jpg",
+        "frame_number": 367,
+        "elapsed_seconds": 12.212,
+        "timestamp": "12.212 seconds from video start"
+    },
+    {
+        "frame": "frame_368.jpg",
+        "frame_number": 368,
+        "elapsed_seconds": 12.246,
+        "timestamp": "12.246 seconds from video start"
+    },
+    {
+        "frame": "frame_369.jpg",
+        "frame_number": 369,
+        "elapsed_seconds": 12.279,
+        "timestamp": "12.279 seconds from video start"
+    },
+    {
+        "frame": "frame_370.jpg",
+        "frame_number": 370,
+        "elapsed_seconds": 12.312,
+        "timestamp": "12.312 seconds from video start"
+    },
+    {
+        "frame": "frame_371.jpg",
+        "frame_number": 371,
+        "elapsed_seconds": 12.346,
+        "timestamp": "12.346 seconds from video start"
+    },
+    {
+        "frame": "frame_372.jpg",
+        "frame_number": 372,
+        "elapsed_seconds": 12.379,
+        "timestamp": "12.379 seconds from video start"
+    },
+    {
+        "frame": "frame_373.jpg",
+        "frame_number": 373,
+        "elapsed_seconds": 12.412,
+        "timestamp": "12.412 seconds from video start"
+    },
+    {
+        "frame": "frame_374.jpg",
+        "frame_number": 374,
+        "elapsed_seconds": 12.446,
+        "timestamp": "12.446 seconds from video start"
+    },
+    {
+        "frame": "frame_375.jpg",
+        "frame_number": 375,
+        "elapsed_seconds": 12.479,
+        "timestamp": "12.479 seconds from video start"
+    },
+    {
+        "frame": "frame_376.jpg",
+        "frame_number": 376,
+        "elapsed_seconds": 12.513,
+        "timestamp": "12.513 seconds from video start"
+    },
+    {
+        "frame": "frame_377.jpg",
+        "frame_number": 377,
+        "elapsed_seconds": 12.546,
+        "timestamp": "12.546 seconds from video start"
+    },
+    {
+        "frame": "frame_378.jpg",
+        "frame_number": 378,
+        "elapsed_seconds": 12.579,
+        "timestamp": "12.579 seconds from video start"
+    },
+    {
+        "frame": "frame_379.jpg",
+        "frame_number": 379,
+        "elapsed_seconds": 12.613,
+        "timestamp": "12.613 seconds from video start"
+    },
+    {
+        "frame": "frame_380.jpg",
+        "frame_number": 380,
+        "elapsed_seconds": 12.646,
+        "timestamp": "12.646 seconds from video start"
+    },
+    {
+        "frame": "frame_381.jpg",
+        "frame_number": 381,
+        "elapsed_seconds": 12.679,
+        "timestamp": "12.679 seconds from video start"
+    },
+    {
+        "frame": "frame_382.jpg",
+        "frame_number": 382,
+        "elapsed_seconds": 12.713,
+        "timestamp": "12.713 seconds from video start"
+    },
+    {
+        "frame": "frame_383.jpg",
+        "frame_number": 383,
+        "elapsed_seconds": 12.746,
+        "timestamp": "12.746 seconds from video start"
+    },
+    {
+        "frame": "frame_384.jpg",
+        "frame_number": 384,
+        "elapsed_seconds": 12.779,
+        "timestamp": "12.779 seconds from video start"
+    },
+    {
+        "frame": "frame_385.jpg",
+        "frame_number": 385,
+        "elapsed_seconds": 12.813,
+        "timestamp": "12.813 seconds from video start"
+    },
+    {
+        "frame": "frame_386.jpg",
+        "frame_number": 386,
+        "elapsed_seconds": 12.846,
+        "timestamp": "12.846 seconds from video start"
+    },
+    {
+        "frame": "frame_387.jpg",
+        "frame_number": 387,
+        "elapsed_seconds": 12.88,
+        "timestamp": "12.880 seconds from video start"
+    },
+    {
+        "frame": "frame_388.jpg",
+        "frame_number": 388,
+        "elapsed_seconds": 12.913,
+        "timestamp": "12.913 seconds from video start"
+    },
+    {
+        "frame": "frame_389.jpg",
+        "frame_number": 389,
+        "elapsed_seconds": 12.946,
+        "timestamp": "12.946 seconds from video start"
+    },
+    {
+        "frame": "frame_390.jpg",
+        "frame_number": 390,
+        "elapsed_seconds": 12.98,
+        "timestamp": "12.980 seconds from video start"
+    },
+    {
+        "frame": "frame_391.jpg",
+        "frame_number": 391,
+        "elapsed_seconds": 13.013,
+        "timestamp": "13.013 seconds from video start"
+    },
+    {
+        "frame": "frame_392.jpg",
+        "frame_number": 392,
+        "elapsed_seconds": 13.046,
+        "timestamp": "13.046 seconds from video start"
+    },
+    {
+        "frame": "frame_393.jpg",
+        "frame_number": 393,
+        "elapsed_seconds": 13.08,
+        "timestamp": "13.080 seconds from video start"
+    },
+    {
+        "frame": "frame_394.jpg",
+        "frame_number": 394,
+        "elapsed_seconds": 13.113,
+        "timestamp": "13.113 seconds from video start"
+    },
+    {
+        "frame": "frame_395.jpg",
+        "frame_number": 395,
+        "elapsed_seconds": 13.146,
+        "timestamp": "13.146 seconds from video start"
+    },
+    {
+        "frame": "frame_396.jpg",
+        "frame_number": 396,
+        "elapsed_seconds": 13.18,
+        "timestamp": "13.180 seconds from video start"
+    },
+    {
+        "frame": "frame_397.jpg",
+        "frame_number": 397,
+        "elapsed_seconds": 13.213,
+        "timestamp": "13.213 seconds from video start"
+    },
+    {
+        "frame": "frame_398.jpg",
+        "frame_number": 398,
+        "elapsed_seconds": 13.247,
+        "timestamp": "13.247 seconds from video start"
+    },
+    {
+        "frame": "frame_399.jpg",
+        "frame_number": 399,
+        "elapsed_seconds": 13.28,
+        "timestamp": "13.280 seconds from video start"
+    },
+    {
+        "frame": "frame_400.jpg",
+        "frame_number": 400,
+        "elapsed_seconds": 13.313,
+        "timestamp": "13.313 seconds from video start"
+    },
+    {
+        "frame": "frame_401.jpg",
+        "frame_number": 401,
+        "elapsed_seconds": 13.347,
+        "timestamp": "13.347 seconds from video start"
+    },
+    {
+        "frame": "frame_402.jpg",
+        "frame_number": 402,
+        "elapsed_seconds": 13.38,
+        "timestamp": "13.380 seconds from video start"
+    },
+    {
+        "frame": "frame_403.jpg",
+        "frame_number": 403,
+        "elapsed_seconds": 13.413,
+        "timestamp": "13.413 seconds from video start"
+    },
+    {
+        "frame": "frame_404.jpg",
+        "frame_number": 404,
+        "elapsed_seconds": 13.447,
+        "timestamp": "13.447 seconds from video start"
+    },
+    {
+        "frame": "frame_405.jpg",
+        "frame_number": 405,
+        "elapsed_seconds": 13.48,
+        "timestamp": "13.480 seconds from video start"
+    },
+    {
+        "frame": "frame_406.jpg",
+        "frame_number": 406,
+        "elapsed_seconds": 13.514,
+        "timestamp": "13.514 seconds from video start"
+    },
+    {
+        "frame": "frame_407.jpg",
+        "frame_number": 407,
+        "elapsed_seconds": 13.547,
+        "timestamp": "13.547 seconds from video start"
+    },
+    {
+        "frame": "frame_408.jpg",
+        "frame_number": 408,
+        "elapsed_seconds": 13.58,
+        "timestamp": "13.580 seconds from video start"
+    },
+    {
+        "frame": "frame_409.jpg",
+        "frame_number": 409,
+        "elapsed_seconds": 13.614,
+        "timestamp": "13.614 seconds from video start"
+    },
+    {
+        "frame": "frame_410.jpg",
+        "frame_number": 410,
+        "elapsed_seconds": 13.647,
+        "timestamp": "13.647 seconds from video start"
+    },
+    {
+        "frame": "frame_411.jpg",
+        "frame_number": 411,
+        "elapsed_seconds": 13.68,
+        "timestamp": "13.680 seconds from video start"
+    },
+    {
+        "frame": "frame_412.jpg",
+        "frame_number": 412,
+        "elapsed_seconds": 13.714,
+        "timestamp": "13.714 seconds from video start"
+    },
+    {
+        "frame": "frame_413.jpg",
+        "frame_number": 413,
+        "elapsed_seconds": 13.747,
+        "timestamp": "13.747 seconds from video start"
+    },
+    {
+        "frame": "frame_414.jpg",
+        "frame_number": 414,
+        "elapsed_seconds": 13.78,
+        "timestamp": "13.780 seconds from video start"
+    },
+    {
+        "frame": "frame_415.jpg",
+        "frame_number": 415,
+        "elapsed_seconds": 13.814,
+        "timestamp": "13.814 seconds from video start"
+    },
+    {
+        "frame": "frame_416.jpg",
+        "frame_number": 416,
+        "elapsed_seconds": 13.847,
+        "timestamp": "13.847 seconds from video start"
+    },
+    {
+        "frame": "frame_417.jpg",
+        "frame_number": 417,
+        "elapsed_seconds": 13.881,
+        "timestamp": "13.881 seconds from video start"
+    },
+    {
+        "frame": "frame_418.jpg",
+        "frame_number": 418,
+        "elapsed_seconds": 13.914,
+        "timestamp": "13.914 seconds from video start"
+    },
+    {
+        "frame": "frame_419.jpg",
+        "frame_number": 419,
+        "elapsed_seconds": 13.947,
+        "timestamp": "13.947 seconds from video start"
+    },
+    {
+        "frame": "frame_420.jpg",
+        "frame_number": 420,
+        "elapsed_seconds": 13.981,
+        "timestamp": "13.981 seconds from video start"
+    },
+    {
+        "frame": "frame_421.jpg",
+        "frame_number": 421,
+        "elapsed_seconds": 14.014,
+        "timestamp": "14.014 seconds from video start"
+    },
+    {
+        "frame": "frame_422.jpg",
+        "frame_number": 422,
+        "elapsed_seconds": 14.047,
+        "timestamp": "14.047 seconds from video start"
+    },
+    {
+        "frame": "frame_423.jpg",
+        "frame_number": 423,
+        "elapsed_seconds": 14.081,
+        "timestamp": "14.081 seconds from video start"
+    },
+    {
+        "frame": "frame_424.jpg",
+        "frame_number": 424,
+        "elapsed_seconds": 14.114,
+        "timestamp": "14.114 seconds from video start"
+    },
+    {
+        "frame": "frame_425.jpg",
+        "frame_number": 425,
+        "elapsed_seconds": 14.147,
+        "timestamp": "14.147 seconds from video start"
+    },
+    {
+        "frame": "frame_426.jpg",
+        "frame_number": 426,
+        "elapsed_seconds": 14.181,
+        "timestamp": "14.181 seconds from video start"
+    },
+    {
+        "frame": "frame_427.jpg",
+        "frame_number": 427,
+        "elapsed_seconds": 14.214,
+        "timestamp": "14.214 seconds from video start"
+    },
+    {
+        "frame": "frame_428.jpg",
+        "frame_number": 428,
+        "elapsed_seconds": 14.248,
+        "timestamp": "14.248 seconds from video start"
+    },
+    {
+        "frame": "frame_429.jpg",
+        "frame_number": 429,
+        "elapsed_seconds": 14.281,
+        "timestamp": "14.281 seconds from video start"
+    },
+    {
+        "frame": "frame_430.jpg",
+        "frame_number": 430,
+        "elapsed_seconds": 14.314,
+        "timestamp": "14.314 seconds from video start"
+    },
+    {
+        "frame": "frame_431.jpg",
+        "frame_number": 431,
+        "elapsed_seconds": 14.348,
+        "timestamp": "14.348 seconds from video start"
+    },
+    {
+        "frame": "frame_432.jpg",
+        "frame_number": 432,
+        "elapsed_seconds": 14.381,
+        "timestamp": "14.381 seconds from video start"
+    },
+    {
+        "frame": "frame_433.jpg",
+        "frame_number": 433,
+        "elapsed_seconds": 14.414,
+        "timestamp": "14.414 seconds from video start"
+    },
+    {
+        "frame": "frame_434.jpg",
+        "frame_number": 434,
+        "elapsed_seconds": 14.448,
+        "timestamp": "14.448 seconds from video start"
+    },
+    {
+        "frame": "frame_435.jpg",
+        "frame_number": 435,
+        "elapsed_seconds": 14.481,
+        "timestamp": "14.481 seconds from video start"
+    },
+    {
+        "frame": "frame_436.jpg",
+        "frame_number": 436,
+        "elapsed_seconds": 14.514,
+        "timestamp": "14.514 seconds from video start"
+    },
+    {
+        "frame": "frame_437.jpg",
+        "frame_number": 437,
+        "elapsed_seconds": 14.548,
+        "timestamp": "14.548 seconds from video start"
+    },
+    {
+        "frame": "frame_438.jpg",
+        "frame_number": 438,
+        "elapsed_seconds": 14.581,
+        "timestamp": "14.581 seconds from video start"
+    },
+    {
+        "frame": "frame_439.jpg",
+        "frame_number": 439,
+        "elapsed_seconds": 14.615,
+        "timestamp": "14.615 seconds from video start"
+    },
+    {
+        "frame": "frame_440.jpg",
+        "frame_number": 440,
+        "elapsed_seconds": 14.648,
+        "timestamp": "14.648 seconds from video start"
+    },
+    {
+        "frame": "frame_441.jpg",
+        "frame_number": 441,
+        "elapsed_seconds": 14.681,
+        "timestamp": "14.681 seconds from video start"
+    },
+    {
+        "frame": "frame_442.jpg",
+        "frame_number": 442,
+        "elapsed_seconds": 14.715,
+        "timestamp": "14.715 seconds from video start"
+    },
+    {
+        "frame": "frame_443.jpg",
+        "frame_number": 443,
+        "elapsed_seconds": 14.748,
+        "timestamp": "14.748 seconds from video start"
+    },
+    {
+        "frame": "frame_444.jpg",
+        "frame_number": 444,
+        "elapsed_seconds": 14.781,
+        "timestamp": "14.781 seconds from video start"
+    },
+    {
+        "frame": "frame_445.jpg",
+        "frame_number": 445,
+        "elapsed_seconds": 14.815,
+        "timestamp": "14.815 seconds from video start"
+    },
+    {
+        "frame": "frame_446.jpg",
+        "frame_number": 446,
+        "elapsed_seconds": 14.848,
+        "timestamp": "14.848 seconds from video start"
+    },
+    {
+        "frame": "frame_447.jpg",
+        "frame_number": 447,
+        "elapsed_seconds": 14.882,
+        "timestamp": "14.882 seconds from video start"
+    },
+    {
+        "frame": "frame_448.jpg",
+        "frame_number": 448,
+        "elapsed_seconds": 14.915,
+        "timestamp": "14.915 seconds from video start"
+    },
+    {
+        "frame": "frame_449.jpg",
+        "frame_number": 449,
+        "elapsed_seconds": 14.948,
+        "timestamp": "14.948 seconds from video start"
+    },
+    {
+        "frame": "frame_450.jpg",
+        "frame_number": 450,
+        "elapsed_seconds": 14.982,
+        "timestamp": "14.982 seconds from video start"
+    },
+    {
+        "frame": "frame_451.jpg",
+        "frame_number": 451,
+        "elapsed_seconds": 15.015,
+        "timestamp": "15.015 seconds from video start"
+    },
+    {
+        "frame": "frame_452.jpg",
+        "frame_number": 452,
+        "elapsed_seconds": 15.048,
+        "timestamp": "15.048 seconds from video start"
+    },
+    {
+        "frame": "frame_453.jpg",
+        "frame_number": 453,
+        "elapsed_seconds": 15.082,
+        "timestamp": "15.082 seconds from video start"
+    },
+    {
+        "frame": "frame_454.jpg",
+        "frame_number": 454,
+        "elapsed_seconds": 15.115,
+        "timestamp": "15.115 seconds from video start"
+    },
+    {
+        "frame": "frame_455.jpg",
+        "frame_number": 455,
+        "elapsed_seconds": 15.148,
+        "timestamp": "15.148 seconds from video start"
+    },
+    {
+        "frame": "frame_456.jpg",
+        "frame_number": 456,
+        "elapsed_seconds": 15.182,
+        "timestamp": "15.182 seconds from video start"
+    },
+    {
+        "frame": "frame_457.jpg",
+        "frame_number": 457,
+        "elapsed_seconds": 15.215,
+        "timestamp": "15.215 seconds from video start"
+    },
+    {
+        "frame": "frame_458.jpg",
+        "frame_number": 458,
+        "elapsed_seconds": 15.249,
+        "timestamp": "15.249 seconds from video start"
+    },
+    {
+        "frame": "frame_459.jpg",
+        "frame_number": 459,
+        "elapsed_seconds": 15.282,
+        "timestamp": "15.282 seconds from video start"
+    },
+    {
+        "frame": "frame_460.jpg",
+        "frame_number": 460,
+        "elapsed_seconds": 15.315,
+        "timestamp": "15.315 seconds from video start"
+    },
+    {
+        "frame": "frame_461.jpg",
+        "frame_number": 461,
+        "elapsed_seconds": 15.349,
+        "timestamp": "15.349 seconds from video start"
+    },
+    {
+        "frame": "frame_462.jpg",
+        "frame_number": 462,
+        "elapsed_seconds": 15.382,
+        "timestamp": "15.382 seconds from video start"
+    },
+    {
+        "frame": "frame_463.jpg",
+        "frame_number": 463,
+        "elapsed_seconds": 15.415,
+        "timestamp": "15.415 seconds from video start"
+    },
+    {
+        "frame": "frame_464.jpg",
+        "frame_number": 464,
+        "elapsed_seconds": 15.449,
+        "timestamp": "15.449 seconds from video start"
+    },
+    {
+        "frame": "frame_465.jpg",
+        "frame_number": 465,
+        "elapsed_seconds": 15.482,
+        "timestamp": "15.482 seconds from video start"
+    },
+    {
+        "frame": "frame_466.jpg",
+        "frame_number": 466,
+        "elapsed_seconds": 15.515,
+        "timestamp": "15.515 seconds from video start"
+    },
+    {
+        "frame": "frame_467.jpg",
+        "frame_number": 467,
+        "elapsed_seconds": 15.549,
+        "timestamp": "15.549 seconds from video start"
+    },
+    {
+        "frame": "frame_468.jpg",
+        "frame_number": 468,
+        "elapsed_seconds": 15.582,
+        "timestamp": "15.582 seconds from video start"
+    },
+    {
+        "frame": "frame_469.jpg",
+        "frame_number": 469,
+        "elapsed_seconds": 15.616,
+        "timestamp": "15.616 seconds from video start"
+    },
+    {
+        "frame": "frame_470.jpg",
+        "frame_number": 470,
+        "elapsed_seconds": 15.649,
+        "timestamp": "15.649 seconds from video start"
+    },
+    {
+        "frame": "frame_471.jpg",
+        "frame_number": 471,
+        "elapsed_seconds": 15.682,
+        "timestamp": "15.682 seconds from video start"
+    },
+    {
+        "frame": "frame_472.jpg",
+        "frame_number": 472,
+        "elapsed_seconds": 15.716,
+        "timestamp": "15.716 seconds from video start"
+    },
+    {
+        "frame": "frame_473.jpg",
+        "frame_number": 473,
+        "elapsed_seconds": 15.749,
+        "timestamp": "15.749 seconds from video start"
+    },
+    {
+        "frame": "frame_474.jpg",
+        "frame_number": 474,
+        "elapsed_seconds": 15.782,
+        "timestamp": "15.782 seconds from video start"
+    },
+    {
+        "frame": "frame_475.jpg",
+        "frame_number": 475,
+        "elapsed_seconds": 15.816,
+        "timestamp": "15.816 seconds from video start"
+    },
+    {
+        "frame": "frame_476.jpg",
+        "frame_number": 476,
+        "elapsed_seconds": 15.849,
+        "timestamp": "15.849 seconds from video start"
+    },
+    {
+        "frame": "frame_477.jpg",
+        "frame_number": 477,
+        "elapsed_seconds": 15.883,
+        "timestamp": "15.883 seconds from video start"
+    },
+    {
+        "frame": "frame_478.jpg",
+        "frame_number": 478,
+        "elapsed_seconds": 15.916,
+        "timestamp": "15.916 seconds from video start"
+    },
+    {
+        "frame": "frame_479.jpg",
+        "frame_number": 479,
+        "elapsed_seconds": 15.949,
+        "timestamp": "15.949 seconds from video start"
+    },
+    {
+        "frame": "frame_480.jpg",
+        "frame_number": 480,
+        "elapsed_seconds": 15.983,
+        "timestamp": "15.983 seconds from video start"
+    },
+    {
+        "frame": "frame_481.jpg",
+        "frame_number": 481,
+        "elapsed_seconds": 16.016,
+        "timestamp": "16.016 seconds from video start"
+    },
+    {
+        "frame": "frame_482.jpg",
+        "frame_number": 482,
+        "elapsed_seconds": 16.049,
+        "timestamp": "16.049 seconds from video start"
+    },
+    {
+        "frame": "frame_483.jpg",
+        "frame_number": 483,
+        "elapsed_seconds": 16.083,
+        "timestamp": "16.083 seconds from video start"
+    },
+    {
+        "frame": "frame_484.jpg",
+        "frame_number": 484,
+        "elapsed_seconds": 16.116,
+        "timestamp": "16.116 seconds from video start"
+    },
+    {
+        "frame": "frame_485.jpg",
+        "frame_number": 485,
+        "elapsed_seconds": 16.149,
+        "timestamp": "16.149 seconds from video start"
+    },
+    {
+        "frame": "frame_486.jpg",
+        "frame_number": 486,
+        "elapsed_seconds": 16.183,
+        "timestamp": "16.183 seconds from video start"
+    },
+    {
+        "frame": "frame_487.jpg",
+        "frame_number": 487,
+        "elapsed_seconds": 16.216,
+        "timestamp": "16.216 seconds from video start"
+    },
+    {
+        "frame": "frame_488.jpg",
+        "frame_number": 488,
+        "elapsed_seconds": 16.25,
+        "timestamp": "16.250 seconds from video start"
+    },
+    {
+        "frame": "frame_489.jpg",
+        "frame_number": 489,
+        "elapsed_seconds": 16.283,
+        "timestamp": "16.283 seconds from video start"
+    },
+    {
+        "frame": "frame_490.jpg",
+        "frame_number": 490,
+        "elapsed_seconds": 16.316,
+        "timestamp": "16.316 seconds from video start"
+    },
+    {
+        "frame": "frame_491.jpg",
+        "frame_number": 491,
+        "elapsed_seconds": 16.35,
+        "timestamp": "16.350 seconds from video start"
+    },
+    {
+        "frame": "frame_492.jpg",
+        "frame_number": 492,
+        "elapsed_seconds": 16.383,
+        "timestamp": "16.383 seconds from video start"
+    },
+    {
+        "frame": "frame_493.jpg",
+        "frame_number": 493,
+        "elapsed_seconds": 16.416,
+        "timestamp": "16.416 seconds from video start"
+    },
+    {
+        "frame": "frame_494.jpg",
+        "frame_number": 494,
+        "elapsed_seconds": 16.45,
+        "timestamp": "16.450 seconds from video start"
+    },
+    {
+        "frame": "frame_495.jpg",
+        "frame_number": 495,
+        "elapsed_seconds": 16.483,
+        "timestamp": "16.483 seconds from video start"
+    },
+    {
+        "frame": "frame_496.jpg",
+        "frame_number": 496,
+        "elapsed_seconds": 16.517,
+        "timestamp": "16.517 seconds from video start"
+    },
+    {
+        "frame": "frame_497.jpg",
+        "frame_number": 497,
+        "elapsed_seconds": 16.55,
+        "timestamp": "16.550 seconds from video start"
+    },
+    {
+        "frame": "frame_498.jpg",
+        "frame_number": 498,
+        "elapsed_seconds": 16.583,
+        "timestamp": "16.583 seconds from video start"
+    },
+    {
+        "frame": "frame_499.jpg",
+        "frame_number": 499,
+        "elapsed_seconds": 16.617,
+        "timestamp": "16.617 seconds from video start"
+    },
+    {
+        "frame": "frame_500.jpg",
+        "frame_number": 500,
+        "elapsed_seconds": 16.65,
+        "timestamp": "16.650 seconds from video start"
+    },
+    {
+        "frame": "frame_501.jpg",
+        "frame_number": 501,
+        "elapsed_seconds": 16.683,
+        "timestamp": "16.683 seconds from video start"
+    },
+    {
+        "frame": "frame_502.jpg",
+        "frame_number": 502,
+        "elapsed_seconds": 16.717,
+        "timestamp": "16.717 seconds from video start"
+    },
+    {
+        "frame": "frame_503.jpg",
+        "frame_number": 503,
+        "elapsed_seconds": 16.75,
+        "timestamp": "16.750 seconds from video start"
+    },
+    {
+        "frame": "frame_504.jpg",
+        "frame_number": 504,
+        "elapsed_seconds": 16.783,
+        "timestamp": "16.783 seconds from video start"
+    },
+    {
+        "frame": "frame_505.jpg",
+        "frame_number": 505,
+        "elapsed_seconds": 16.817,
+        "timestamp": "16.817 seconds from video start"
+    },
+    {
+        "frame": "frame_506.jpg",
+        "frame_number": 506,
+        "elapsed_seconds": 16.85,
+        "timestamp": "16.850 seconds from video start"
+    },
+    {
+        "frame": "frame_507.jpg",
+        "frame_number": 507,
+        "elapsed_seconds": 16.884,
+        "timestamp": "16.884 seconds from video start"
+    },
+    {
+        "frame": "frame_508.jpg",
+        "frame_number": 508,
+        "elapsed_seconds": 16.917,
+        "timestamp": "16.917 seconds from video start"
+    },
+    {
+        "frame": "frame_509.jpg",
+        "frame_number": 509,
+        "elapsed_seconds": 16.95,
+        "timestamp": "16.950 seconds from video start"
+    },
+    {
+        "frame": "frame_510.jpg",
+        "frame_number": 510,
+        "elapsed_seconds": 16.984,
+        "timestamp": "16.984 seconds from video start"
+    },
+    {
+        "frame": "frame_511.jpg",
+        "frame_number": 511,
+        "elapsed_seconds": 17.017,
+        "timestamp": "17.017 seconds from video start"
+    },
+    {
+        "frame": "frame_512.jpg",
+        "frame_number": 512,
+        "elapsed_seconds": 17.05,
+        "timestamp": "17.050 seconds from video start"
+    },
+    {
+        "frame": "frame_513.jpg",
+        "frame_number": 513,
+        "elapsed_seconds": 17.084,
+        "timestamp": "17.084 seconds from video start"
+    },
+    {
+        "frame": "frame_514.jpg",
+        "frame_number": 514,
+        "elapsed_seconds": 17.117,
+        "timestamp": "17.117 seconds from video start"
+    },
+    {
+        "frame": "frame_515.jpg",
+        "frame_number": 515,
+        "elapsed_seconds": 17.15,
+        "timestamp": "17.150 seconds from video start"
+    },
+    {
+        "frame": "frame_516.jpg",
+        "frame_number": 516,
+        "elapsed_seconds": 17.184,
+        "timestamp": "17.184 seconds from video start"
+    },
+    {
+        "frame": "frame_517.jpg",
+        "frame_number": 517,
+        "elapsed_seconds": 17.217,
+        "timestamp": "17.217 seconds from video start"
+    },
+    {
+        "frame": "frame_518.jpg",
+        "frame_number": 518,
+        "elapsed_seconds": 17.251,
+        "timestamp": "17.251 seconds from video start"
+    },
+    {
+        "frame": "frame_519.jpg",
+        "frame_number": 519,
+        "elapsed_seconds": 17.284,
+        "timestamp": "17.284 seconds from video start"
+    },
+    {
+        "frame": "frame_520.jpg",
+        "frame_number": 520,
+        "elapsed_seconds": 17.317,
+        "timestamp": "17.317 seconds from video start"
+    },
+    {
+        "frame": "frame_521.jpg",
+        "frame_number": 521,
+        "elapsed_seconds": 17.351,
+        "timestamp": "17.351 seconds from video start"
+    },
+    {
+        "frame": "frame_522.jpg",
+        "frame_number": 522,
+        "elapsed_seconds": 17.384,
+        "timestamp": "17.384 seconds from video start"
+    },
+    {
+        "frame": "frame_523.jpg",
+        "frame_number": 523,
+        "elapsed_seconds": 17.417,
+        "timestamp": "17.417 seconds from video start"
+    },
+    {
+        "frame": "frame_524.jpg",
+        "frame_number": 524,
+        "elapsed_seconds": 17.451,
+        "timestamp": "17.451 seconds from video start"
+    },
+    {
+        "frame": "frame_525.jpg",
+        "frame_number": 525,
+        "elapsed_seconds": 17.484,
+        "timestamp": "17.484 seconds from video start"
+    },
+    {
+        "frame": "frame_526.jpg",
+        "frame_number": 526,
+        "elapsed_seconds": 17.518,
+        "timestamp": "17.518 seconds from video start"
+    },
+    {
+        "frame": "frame_527.jpg",
+        "frame_number": 527,
+        "elapsed_seconds": 17.551,
+        "timestamp": "17.551 seconds from video start"
+    },
+    {
+        "frame": "frame_528.jpg",
+        "frame_number": 528,
+        "elapsed_seconds": 17.584,
+        "timestamp": "17.584 seconds from video start"
+    },
+    {
+        "frame": "frame_529.jpg",
+        "frame_number": 529,
+        "elapsed_seconds": 17.618,
+        "timestamp": "17.618 seconds from video start"
+    },
+    {
+        "frame": "frame_530.jpg",
+        "frame_number": 530,
+        "elapsed_seconds": 17.651,
+        "timestamp": "17.651 seconds from video start"
+    },
+    {
+        "frame": "frame_531.jpg",
+        "frame_number": 531,
+        "elapsed_seconds": 17.684,
+        "timestamp": "17.684 seconds from video start"
+    },
+    {
+        "frame": "frame_532.jpg",
+        "frame_number": 532,
+        "elapsed_seconds": 17.718,
+        "timestamp": "17.718 seconds from video start"
+    },
+    {
+        "frame": "frame_533.jpg",
+        "frame_number": 533,
+        "elapsed_seconds": 17.751,
+        "timestamp": "17.751 seconds from video start"
+    },
+    {
+        "frame": "frame_534.jpg",
+        "frame_number": 534,
+        "elapsed_seconds": 17.784,
+        "timestamp": "17.784 seconds from video start"
+    },
+    {
+        "frame": "frame_535.jpg",
+        "frame_number": 535,
+        "elapsed_seconds": 17.818,
+        "timestamp": "17.818 seconds from video start"
+    },
+    {
+        "frame": "frame_536.jpg",
+        "frame_number": 536,
+        "elapsed_seconds": 17.851,
+        "timestamp": "17.851 seconds from video start"
+    },
+    {
+        "frame": "frame_537.jpg",
+        "frame_number": 537,
+        "elapsed_seconds": 17.885,
+        "timestamp": "17.885 seconds from video start"
+    },
+    {
+        "frame": "frame_538.jpg",
+        "frame_number": 538,
+        "elapsed_seconds": 17.918,
+        "timestamp": "17.918 seconds from video start"
+    },
+    {
+        "frame": "frame_539.jpg",
+        "frame_number": 539,
+        "elapsed_seconds": 17.951,
+        "timestamp": "17.951 seconds from video start"
+    },
+    {
+        "frame": "frame_540.jpg",
+        "frame_number": 540,
+        "elapsed_seconds": 17.985,
+        "timestamp": "17.985 seconds from video start"
+    },
+    {
+        "frame": "frame_541.jpg",
+        "frame_number": 541,
+        "elapsed_seconds": 18.018,
+        "timestamp": "18.018 seconds from video start"
+    },
+    {
+        "frame": "frame_542.jpg",
+        "frame_number": 542,
+        "elapsed_seconds": 18.051,
+        "timestamp": "18.051 seconds from video start"
+    },
+    {
+        "frame": "frame_543.jpg",
+        "frame_number": 543,
+        "elapsed_seconds": 18.085,
+        "timestamp": "18.085 seconds from video start"
+    },
+    {
+        "frame": "frame_544.jpg",
+        "frame_number": 544,
+        "elapsed_seconds": 18.118,
+        "timestamp": "18.118 seconds from video start"
+    },
+    {
+        "frame": "frame_545.jpg",
+        "frame_number": 545,
+        "elapsed_seconds": 18.151,
+        "timestamp": "18.151 seconds from video start"
+    },
+    {
+        "frame": "frame_546.jpg",
+        "frame_number": 546,
+        "elapsed_seconds": 18.185,
+        "timestamp": "18.185 seconds from video start"
+    },
+    {
+        "frame": "frame_547.jpg",
+        "frame_number": 547,
+        "elapsed_seconds": 18.218,
+        "timestamp": "18.218 seconds from video start"
+    },
+    {
+        "frame": "frame_548.jpg",
+        "frame_number": 548,
+        "elapsed_seconds": 18.252,
+        "timestamp": "18.252 seconds from video start"
+    },
+    {
+        "frame": "frame_549.jpg",
+        "frame_number": 549,
+        "elapsed_seconds": 18.285,
+        "timestamp": "18.285 seconds from video start"
+    },
+    {
+        "frame": "frame_550.jpg",
+        "frame_number": 550,
+        "elapsed_seconds": 18.318,
+        "timestamp": "18.318 seconds from video start"
+    },
+    {
+        "frame": "frame_551.jpg",
+        "frame_number": 551,
+        "elapsed_seconds": 18.352,
+        "timestamp": "18.352 seconds from video start"
+    },
+    {
+        "frame": "frame_552.jpg",
+        "frame_number": 552,
+        "elapsed_seconds": 18.385,
+        "timestamp": "18.385 seconds from video start"
+    },
+    {
+        "frame": "frame_553.jpg",
+        "frame_number": 553,
+        "elapsed_seconds": 18.418,
+        "timestamp": "18.418 seconds from video start"
+    },
+    {
+        "frame": "frame_554.jpg",
+        "frame_number": 554,
+        "elapsed_seconds": 18.452,
+        "timestamp": "18.452 seconds from video start"
+    },
+    {
+        "frame": "frame_555.jpg",
+        "frame_number": 555,
+        "elapsed_seconds": 18.485,
+        "timestamp": "18.485 seconds from video start"
+    },
+    {
+        "frame": "frame_556.jpg",
+        "frame_number": 556,
+        "elapsed_seconds": 18.518,
+        "timestamp": "18.518 seconds from video start"
+    },
+    {
+        "frame": "frame_557.jpg",
+        "frame_number": 557,
+        "elapsed_seconds": 18.552,
+        "timestamp": "18.552 seconds from video start"
+    },
+    {
+        "frame": "frame_558.jpg",
+        "frame_number": 558,
+        "elapsed_seconds": 18.585,
+        "timestamp": "18.585 seconds from video start"
+    },
+    {
+        "frame": "frame_559.jpg",
+        "frame_number": 559,
+        "elapsed_seconds": 18.619,
+        "timestamp": "18.619 seconds from video start"
+    },
+    {
+        "frame": "frame_560.jpg",
+        "frame_number": 560,
+        "elapsed_seconds": 18.652,
+        "timestamp": "18.652 seconds from video start"
+    },
+    {
+        "frame": "frame_561.jpg",
+        "frame_number": 561,
+        "elapsed_seconds": 18.685,
+        "timestamp": "18.685 seconds from video start"
+    },
+    {
+        "frame": "frame_562.jpg",
+        "frame_number": 562,
+        "elapsed_seconds": 18.719,
+        "timestamp": "18.719 seconds from video start"
+    },
+    {
+        "frame": "frame_563.jpg",
+        "frame_number": 563,
+        "elapsed_seconds": 18.752,
+        "timestamp": "18.752 seconds from video start"
+    },
+    {
+        "frame": "frame_564.jpg",
+        "frame_number": 564,
+        "elapsed_seconds": 18.785,
+        "timestamp": "18.785 seconds from video start"
+    },
+    {
+        "frame": "frame_565.jpg",
+        "frame_number": 565,
+        "elapsed_seconds": 18.819,
+        "timestamp": "18.819 seconds from video start"
+    },
+    {
+        "frame": "frame_566.jpg",
+        "frame_number": 566,
+        "elapsed_seconds": 18.852,
+        "timestamp": "18.852 seconds from video start"
+    },
+    {
+        "frame": "frame_567.jpg",
+        "frame_number": 567,
+        "elapsed_seconds": 18.886,
+        "timestamp": "18.886 seconds from video start"
+    },
+    {
+        "frame": "frame_568.jpg",
+        "frame_number": 568,
+        "elapsed_seconds": 18.919,
+        "timestamp": "18.919 seconds from video start"
+    },
+    {
+        "frame": "frame_569.jpg",
+        "frame_number": 569,
+        "elapsed_seconds": 18.952,
+        "timestamp": "18.952 seconds from video start"
+    },
+    {
+        "frame": "frame_570.jpg",
+        "frame_number": 570,
+        "elapsed_seconds": 18.986,
+        "timestamp": "18.986 seconds from video start"
+    },
+    {
+        "frame": "frame_571.jpg",
+        "frame_number": 571,
+        "elapsed_seconds": 19.019,
+        "timestamp": "19.019 seconds from video start"
+    },
+    {
+        "frame": "frame_572.jpg",
+        "frame_number": 572,
+        "elapsed_seconds": 19.052,
+        "timestamp": "19.052 seconds from video start"
+    },
+    {
+        "frame": "frame_573.jpg",
+        "frame_number": 573,
+        "elapsed_seconds": 19.086,
+        "timestamp": "19.086 seconds from video start"
+    },
+    {
+        "frame": "frame_574.jpg",
+        "frame_number": 574,
+        "elapsed_seconds": 19.119,
+        "timestamp": "19.119 seconds from video start"
+    },
+    {
+        "frame": "frame_575.jpg",
+        "frame_number": 575,
+        "elapsed_seconds": 19.152,
+        "timestamp": "19.152 seconds from video start"
+    },
+    {
+        "frame": "frame_576.jpg",
+        "frame_number": 576,
+        "elapsed_seconds": 19.186,
+        "timestamp": "19.186 seconds from video start"
+    },
+    {
+        "frame": "frame_577.jpg",
+        "frame_number": 577,
+        "elapsed_seconds": 19.219,
+        "timestamp": "19.219 seconds from video start"
+    },
+    {
+        "frame": "frame_578.jpg",
+        "frame_number": 578,
+        "elapsed_seconds": 19.253,
+        "timestamp": "19.253 seconds from video start"
+    }
+]
